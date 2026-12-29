@@ -1,0 +1,283 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#device {
+  --rw-dial-size: 84rem;
+  --rw-ink-inset: 4.6rem;
+  --rw-halo-width: 176rem;
+  --rw-halo-height: 116rem;
+  margin-top: -3rem;
+}
+
+.toasts {
+  top: .6rem;
+}
+
+.toast {
+  max-width: 120rem;
+}
+
+#device > .ink::after {
+  content: "";
+  position: absolute;
+  top: 9%;
+  right: 9%;
+  bottom: 9%;
+  left: 9%;
+  border-radius: 50%;
+  opacity: .65;
+  background:
+    radial-gradient(.14rem .14rem at 14% 38%, #fff, transparent),
+    radial-gradient(.1rem .1rem at 22% 66%, #fff, transparent),
+    radial-gradient(.16rem .16rem at 31% 12%, var(--rw-gold-light), transparent),
+    radial-gradient(.1rem .1rem at 43% 86%, #fff, transparent),
+    radial-gradient(.12rem .12rem at 58% 7%, #fff, transparent),
+    radial-gradient(.1rem .1rem at 67% 91%, var(--rw-gold-light), transparent),
+    radial-gradient(.16rem .16rem at 79% 22%, #fff, transparent),
+    radial-gradient(.1rem .1rem at 88% 52%, #fff, transparent),
+    radial-gradient(.12rem .12rem at 83% 74%, var(--rw-gold-light), transparent),
+    radial-gradient(.1rem .1rem at 9% 54%, var(--rw-gold-light), transparent),
+    radial-gradient(.1rem .1rem at 50% 95%, #fff, transparent),
+    radial-gradient(.12rem .12rem at 70% 5%, #fff, transparent);
+}
+
+#limbus .band {
+  fill: none;
+  stroke: rgb(var(--rw-gold-rgb) / .06);
+  stroke-width: 24;
+}
+
+#limbus > .stroke {
+  stroke: var(--rw-gold-deep);
+}
+
+#rune-ring {
+  transform: rotate(var(--turn, 0deg));
+  transition: transform 760ms var(--rw-soft);
+}
+
+#pointer {
+  transform: rotate(var(--turn, 0deg));
+  transition: transform 620ms var(--rw-soft);
+}
+
+#pointer .gleam-arc {
+  fill: none;
+  stroke: var(--rw-gleam);
+  stroke-width: 3.4;
+  stroke-linecap: round;
+}
+
+#pointer .needle {
+  fill: var(--rw-gold-light);
+}
+
+#tabs {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.station {
+  position: absolute;
+  left: calc(50% + var(--x) * .1rem);
+  top: calc(50% + var(--y) * .1rem);
+  width: 6rem;
+  height: 6rem;
+  margin: -3rem 0 0 -3rem;
+  border-radius: 50%;
+  pointer-events: auto;
+  transition: box-shadow 220ms ease-out;
+}
+
+.station:hover {
+  box-shadow: 0 0 1.8rem rgb(var(--rw-gold-rgb) / .35);
+}
+
+.station[aria-current="true"] {
+  box-shadow: 0 0 2.6rem rgb(var(--rw-gold-rgb) / .5), 0 0 .7rem rgb(var(--rw-gold-rgb) / .55);
+}
+
+.seal {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.seal-face {
+  fill: var(--rw-ground);
+  stroke: var(--rw-gold);
+  stroke-width: 1.4;
+  transition: stroke 220ms;
+}
+
+.seal-light {
+  fill: var(--tint, var(--rw-gold));
+  opacity: .14;
+  transition: opacity 320ms;
+}
+
+.seal-wreath {
+  fill: none;
+  stroke: var(--rw-gold-deep);
+  stroke-dasharray: 2 3.81;
+  transition: transform 700ms var(--rw-soft), stroke 220ms;
+}
+
+.seal-rune {
+  fill: none;
+  stroke: var(--rw-gold);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: stroke 220ms;
+}
+
+.station:hover .seal-wreath {
+  stroke: var(--rw-gold);
+  transform: rotate(90deg);
+}
+
+.station:hover .seal-rune,
+.station[aria-current="true"] .seal-rune {
+  stroke: var(--rw-gleam);
+}
+
+.station[aria-current="true"] .seal-face {
+  stroke: var(--rw-gold-light);
+  stroke-width: 2;
+}
+
+.station[aria-current="true"] .seal-light {
+  opacity: .42;
+}
+
+.station.dim {
+  opacity: .5;
+}
+
+.station.dim:hover,
+.station.dim[aria-current="true"] {
+  opacity: 1;
+}
+
+.station[aria-current="true"] .seal-wreath {
+  stroke: var(--rw-gold-light);
+}
+
+.station-name {
+  position: absolute;
+  top: 50%;
+  color: var(--rw-paper);
+  font: 600 2.1rem/1 var(--rw-engraved);
+  letter-spacing: .07em;
+  white-space: nowrap;
+  text-shadow: 0 0 .9rem #000, 0 .1rem .3rem #000;
+  transform: translateY(-50%);
+  transition: color 220ms, text-shadow 220ms;
+}
+
+.station.left .station-name {
+  right: calc(100% + 1.4rem);
+}
+
+.station.right .station-name {
+  left: calc(100% + 1.4rem);
+}
+
+.station:hover .station-name {
+  color: #fff;
+}
+
+.station[aria-current="true"] .station-name {
+  color: var(--rw-gold-light);
+  text-shadow: 0 0 1.6rem rgb(var(--rw-gold-rgb) / .65), 0 0 .8rem #000;
+}
+
+.side-dial {
+  --rw-dial-size: 25rem;
+  --rw-ink-inset: .9rem;
+  position: absolute;
+  left: calc(50% + var(--x) * .1rem);
+  top: calc(50% + var(--y) * .1rem);
+  margin: -12.5rem 0 0 -12.5rem;
+}
+
+#left-dial {
+  --x: -355;
+  --y: 277;
+}
+
+#right-dial {
+  --x: 355;
+  --y: 277;
+}
+
+.side-dial .ink {
+  background: radial-gradient(circle, var(--rw-dial-ground) 0, var(--rw-ground-deep) 100%);
+  box-shadow: 0 0 3rem rgb(0 0 0 / .7), inset 0 0 3rem rgb(0 0 0 / .5);
+}
+
+#footer {
+  position: absolute;
+  left: 50%;
+  top: calc(100% + .8rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  width: 110rem;
+  height: 4.8rem;
+  margin-left: -55rem;
+  text-shadow: 0 0 .8rem #000, 0 .1rem .3rem #000;
+}
+
+#footer .cloud {
+  top: -2.2rem;
+  right: 8rem;
+  bottom: -2.2rem;
+  left: 8rem;
+}
+
+#footer .remark,
+#footer kbd,
+#footer .button {
+  position: relative;
+}
+
+#footer .remark {
+  margin-right: 3rem;
+  color: var(--rw-paper);
+}
+
+.open #rune-ring > svg {
+  animation: twist-in calc(900ms * var(--rw-t)) var(--rw-soft) both;
+}
+
+#limbus .band {
+  animation: fade-in calc(360ms * var(--rw-t)) ease-out both;
+  animation-delay: calc(300ms * var(--rw-t));
+}
+
+.open > #pointer {
+  animation: fade-in 300ms ease-out both;
+  animation-delay: calc(480ms * var(--rw-t));
+}
+
+.open .station,
+.open > .side-dial {
+  animation: set-in calc(420ms * var(--rw-t)) var(--rw-spring) backwards;
+  animation-delay: calc((220ms + var(--i, 4) * 60ms) * var(--rw-t));
+}
+
+.open > #footer {
+  animation: fade-in 400ms ease-out both;
+  animation-delay: calc(500ms * var(--rw-t));
+}
+
+.running > @keyframes set-in {
+  from { transform: scale(.2); opacity: 0; }
+}

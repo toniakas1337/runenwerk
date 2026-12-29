@@ -1,0 +1,182 @@
+{
+  "unknownName": "Unknown",
+  "window": {
+    "name": "Owl post",
+    "about": "Read letters and write your own."
+  },
+  "notice": {
+    "title": "Owl post",
+    "letter": "An owl lands on your shoulder and holds out a letter from {name}. You will find it in the radial menu under Personal.",
+    "howler": "An owl drops a red envelope and makes itself scarce. It is smoking already. Better open it yourself before it does.",
+    "several": {
+      "one": "There is {count} new letter in your mailbox.",
+      "other": "There are {count} new letters in your mailbox. You will find them in the radial menu under Personal."
+    },
+    "reported": "Somebody has reported a letter to us. You will find it in the owl post under “Reported”.",
+    "suspended": "The staff have read a reported letter of yours. Our owls will not take any post from you until {date}.",
+    "lifted": "Our owls take your post again."
+  },
+  "sent": {
+    "letter": {
+      "one": "The owl is on its way. It will reach {name} in about {count} minute.",
+      "other": "The owl is on its way. It will reach {name} in about {count} minutes."
+    },
+    "howler": {
+      "one": "The howler is on its way. It will reach {name} in about {count} minute.",
+      "other": "The howler is on its way. It will reach {name} in about {count} minutes."
+    }
+  },
+  "done": {
+    "kept": "The letter stays with you until you throw it away.",
+    "unkept": "The letter is back with the others.",
+    "discarded": "The letter went into the fire.",
+    "blocked": "From now on we send back any post from {name}.",
+    "unblocked": "Post from there reaches you again.",
+    "reported": "The letter is with the staff now. Thank you for telling us."
+  },
+  "review": {
+    "gone": "Somebody has already taken care of that.",
+    "dismissed": "The report is closed, the letter was fine.",
+    "suspended": {
+      "one": "This person cannot send any post for {count} day.",
+      "other": "This person cannot send any post for {count} days."
+    },
+    "lifted": "The suspension is lifted."
+  },
+  "errors": {
+    "noCharacter": "Choose a character first.",
+    "tooFast": "Slow down, the owl cannot keep up.",
+    "failed": "That did not work. Try again in a moment.",
+    "empty": "There is nothing on the parchment yet.",
+    "tooLong": "The owl will not carry more than {max} characters.",
+    "noName": "Say who the letter is for.",
+    "noSuchName": "None of our owls knows that name. Write it the way the character is called, first and last name.",
+    "ambiguousName": "Several characters share that name, so the owl does not know where to go. Answer a letter from the right person and it will find the way.",
+    "self": "The owl gives you a puzzled look. You cannot write to yourself.",
+    "blocked": "{name} does not accept post from you.",
+    "suspended": "Our owls will not take any post from you until {date}. If you have questions, open a ticket on Discord.",
+    "tooMany": "The owls need a rest. You can write again in an hour.",
+    "tooManyToOne": "{name} has had enough post from you for now. Wait for an answer first.",
+    "mailboxFull": "The mailbox of {name} is overflowing. Nothing more fits in.",
+    "howlerCooldown": {
+      "one": "Your last howler is still ringing in our ears. You can send another in {count} minute.",
+      "other": "Your last howler is still ringing in our ears. You can send another in {count} minutes."
+    },
+    "insufficient": {
+      "one": "Postage is {count} galleon, and your pouch does not hold that much.",
+      "other": "Postage is {count} galleons, and your pouch does not hold that much."
+    },
+    "letterGone": "This letter no longer exists.",
+    "howlerStays": "You cannot throw that one away. It has to shout first.",
+    "downed": "It is hard to read while unconscious. Wait until your character is awake again.",
+    "keptFull": {
+      "one": "You cannot keep more than {count} letter.",
+      "other": "You cannot keep more than {count} letters. Put one back first."
+    },
+    "alreadyReported": "You have already reported this letter.",
+    "tooManyReports": "We already have several reports from you. If it is urgent, open a ticket on Discord."
+  },
+  "setup": {
+    "desk": {
+      "group": "What players write and found",
+      "name": "Reported letters",
+      "about": "Read the letters players have reported to us and close the reports."
+    }
+  },
+  "page": {
+    "title": "Owl post",
+    "close": "Close",
+    "purse": {
+      "one": "{amount} galleon in your pouch",
+      "other": "{amount} galleons in your pouch"
+    },
+    "tabs": {
+      "label": "Sections",
+      "mailbox": "Mailbox",
+      "writing": "Write",
+      "review": "Reported"
+    },
+    "kinds": {
+      "letter": "Letter",
+      "howler": "Howler"
+    },
+    "mailbox": {
+      "count": "{count} of {max} letters",
+      "empty": "No post yet. Perhaps you write the first letter.",
+      "choose": "Pick a letter on the left.",
+      "from": "From {name}",
+      "howlerFrom": "Howler from {name}",
+      "waiting": "Smoking and trembling",
+      "kept": "kept",
+      "reported": "reported",
+      "howlerWarning": "The envelope is hot and getting louder. If you open it, everybody near you hears what it says. If you wait too long, it goes off by itself.",
+      "greeting": "To {name}",
+      "blocks": "You take no post from",
+      "unblock": "Accept again"
+    },
+    "actions": {
+      "open": "Open the howler",
+      "answer": "Answer",
+      "keep": "Keep",
+      "unkeep": "Put back",
+      "discard": "Throw away",
+      "report": "Report",
+      "block": "Block",
+      "sure": "Really?"
+    },
+    "writing": {
+      "to": "Who is it for?",
+      "toHint": "First and last name",
+      "kind": "What shall it be?",
+      "price": {
+        "one": "{count} galleon",
+        "other": "{count} galleons"
+      },
+      "letterHint": "Only the person who gets the letter can read it.",
+      "howlerHint": "The howler shouts your text, and everybody nearby hears it. It comes with your name.",
+      "placeholder": "Write here …",
+      "howlerPlaceholder": "What should it shout?",
+      "counter": "{count} of {max} characters",
+      "send": "Send the owl",
+      "sendHowler": "Send the howler",
+      "flying": "On the wing",
+      "soon": "almost there",
+      "rules": "What is not allowed in the game does not belong in a letter either. The staff read reported letters.",
+      "remaining": {
+        "one": "{count} minute left",
+        "other": "{count} minutes left"
+      }
+    },
+    "review": {
+      "empty": "There are no reports right now.",
+      "choose": "Pick a report on the left.",
+      "fromTo": "{from} to {to}",
+      "reportedAt": "reported {date}",
+      "sentAt": "Written {date}",
+      "earlier": {
+        "one": "suspended {count} time",
+        "other": "suspended {count} times"
+      },
+      "dismiss": "It is fine",
+      "suspend": {
+        "one": "Suspend for {count} day",
+        "other": "Suspend for {count} days"
+      },
+      "suspensions": "Without owl post",
+      "until": "until {date}",
+      "lift": "Lift"
+    },
+    "howler": {
+      "title": "Howler",
+      "for": "Howler for {to}",
+      "forMe": "Howler for you",
+      "from": "from {from}"
+    }
+  },
+  "preview": {
+    "letter": "Dear Elspeth,\n\nI waited for you in the library yesterday until the librarian swept me out with a broom. You owe me an explanation and at least two pumpkin pasties.\n\nIf you want to make up for it: tomorrow after dinner at the boathouse. Bring a lantern and do not tell Barnaby, he has never kept a secret for longer than one flight of stairs.",
+    "short": "Your cauldron is mended. Come and get it before the cat moves in.",
+    "howler": "Elspeth Marlowe! Who gave you permission to hang my best cloak on a scarecrow? It is back by tonight, and it is ironed!",
+    "bad": "Do not think you can show your face in the common room again. We are all waiting for you."
+  }
+}

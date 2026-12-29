@@ -1,0 +1,135 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+body {
+  pointer-events: none;
+}
+
+.backdrop {
+  background: linear-gradient(#9fb6cf, #d9c7a6 46%, #5d6f4c 47%, #33402f);
+}
+
+#howler {
+  position: fixed;
+  left: 50%;
+  top: 9rem;
+  display: grid;
+  justify-items: center;
+  width: 110rem;
+  margin-left: -55rem;
+  text-align: center;
+  animation: burst-in 520ms var(--rw-spring) both;
+}
+
+#howler .cloud {
+  left: -26rem;
+  right: -26rem;
+  top: -18rem;
+  bottom: -20rem;
+}
+
+#howler > :not(.cloud) {
+  position: relative;
+}
+
+#mouth {
+  width: 26rem;
+  height: 20rem;
+  overflow: visible;
+  filter: drop-shadow(0 0 2.6rem rgb(255 110 60 / .75));
+  animation: rage 300ms linear infinite;
+}
+
+.flap {
+  fill: #b02c20;
+  stroke: #ff9d74;
+  stroke-width: 2;
+}
+
+.throat {
+  fill: #240404;
+}
+
+.tongue {
+  fill: #e2553d;
+  transform-origin: 0 -8px;
+  animation: wag 260ms ease-in-out infinite alternate;
+}
+
+.teeth {
+  fill: #f6e6c0;
+}
+
+.front {
+  fill: #c9372a;
+  stroke: #ff9d74;
+  stroke-width: 2;
+}
+
+.crease {
+  fill: none;
+  stroke: rgb(90 14 10 / .8);
+  stroke-width: 2;
+}
+
+.eye {
+  fill: #ffe08a;
+}
+
+#address {
+  margin-top: .6rem;
+  color: var(--rw-gold-light);
+  font: italic 400 2.6rem/1.2 var(--rw-ornate);
+  text-shadow: 0 0 .8rem #000, 0 .1rem .3rem #000;
+}
+
+#shout {
+  min-height: 5.4rem;
+  margin-top: .8rem;
+  color: #ffe3cf;
+  font: 800 4.2rem/1.24 var(--rw-engraved);
+  overflow-wrap: anywhere;
+  text-shadow: 0 0 2.4rem rgb(255 90 40 / .9), 0 0 .6rem #300, 0 .2rem .4rem #000;
+  text-transform: uppercase;
+}
+
+#shout span {
+  display: inline-block;
+  margin: 0 .28em 0 0;
+  animation: bark 260ms var(--rw-spring) backwards;
+}
+
+#signature {
+  margin-top: .8rem;
+  color: var(--rw-paper);
+  font: italic 400 2.4rem/1.2 var(--rw-ornate);
+  text-shadow: 0 0 .8rem #000, 0 .1rem .3rem #000;
+}
+
+#howler.burnt {
+  animation: burn-up 700ms ease-in both;
+}
+
+@keyframes burst-in {
+  from { transform: translateY(-6rem) scale(.3); opacity: 0; }
+}
+
+@keyframes rage {
+  0%, 100% { transform: translate(0, 0) rotate(0); }
+  25% { transform: translate(-.4rem, .2rem) rotate(-2deg); }
+  50% { transform: translate(.3rem, -.3rem) rotate(1.4deg); }
+  75% { transform: translate(-.2rem, -.2rem) rotate(-1deg); }
+}
+
+@keyframes wag {
+  from { transform: scaleY(.8); }
+  to { transform: scaleY(1.12) skewX(5deg); }
+}
+
+@keyframes bark {
+  from { transform: scale(2); opacity: 0; }
+}
+
+@keyframes burn-up {
+  40% { transform: scale(1.08); opacity: 1; filter: brightness(1.8); }
+  100% { transform: scale(.7) translateY(-3rem); opacity: 0; filter: brightness(3); }
+}

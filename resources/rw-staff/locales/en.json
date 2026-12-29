@@ -1,0 +1,24 @@
+{
+  "forbidden": "This command is reserved for the staff.",
+  "travel": {
+    "destinations": "Destinations: {destinations}",
+    "hint": "Or a fast travel id of the game directly, for example /travel FT_HW_TrophyRoom",
+    "unknown": "The game does not know this destination. /travel shows the list."
+  },
+  "role": {
+    "list": "Your staff roles: {roles}",
+    "none": "You have no staff role."
+  },
+  "account": {
+    "id": "Your account id: {id}",
+    "none": "There is no verified account id for you."
+  },
+  "roles": {
+    "lead": "Project Lead",
+    "administration": "Administration",
+    "moderation": "Moderation",
+    "support": "Support",
+    "gamemaster": "Game Master",
+    "development": "Development"
+  }
+}

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/book.css" />
+    <link rel="stylesheet" href="book.css" />
+    <link rel="stylesheet" href="writing.css" />
+    <link rel="stylesheet" href="gazette.css" />
+  </head>
+  <body>
+    <main class="stage" id="desk-stage" data-t-aria-label="title" hidden>
+      <div class="book" id="book">
+        <section class="spread" data-spread="issues" data-t-aria-label="sections.issues" hidden>
+          <div class="page">
+            <header class="page-head"><h2 class="page-title" data-t="issues.title"></h2></header>
+            <div class="page-scroll fills" id="issue-list"></div>
+          </div>
+          <div class="page" id="issue-sheet"></div>
+        </section>
+
+        <section class="spread" data-spread="mine" data-t-aria-label="sections.mine" hidden>
+          <div class="page">
+            <header class="page-head"><h2 class="page-title" data-t="mine.title"></h2></header>
+            <div class="page-scroll fills" id="mine-list"></div>
+            <div class="page-band"><div class="page-actions"><button class="button" id="write-new" type="button" data-t="mine.create"></button></div></div>
+          </div>
+          <div class="page" id="mine-sheet"></div>
+        </section>
+
+        <section class="spread" data-spread="write" data-t-aria-label="write.title" hidden>
+          <form class="page" id="write-form" novalidate>
+            <header class="page-head"><h2 class="page-title" id="write-title"></h2></header>
+            <div class="page-scroll fills">
+              <p id="write-remark"></p>
+              <label class="input wide"><span data-t="write.headline"></span><input id="write-headline" autocomplete="off" spellcheck="false" /></label>
+              <h3 class="page-sub" data-t="write.section"></h3>
+              <div id="write-sections" role="radiogroup" data-t-aria-label="write.section"></div>
+              <div id="write-byline">
+                <h3 class="page-sub" data-t="write.byline"></h3>
+                <label class="input wide"><span data-t="write.penName"></span><input id="write-pen" autocomplete="off" spellcheck="false" /></label>
+                <p class="remark" id="write-honest"></p>
+              </div>
+            </div>
+            <div class="page-band"><div class="page-actions">
+              <button class="button" id="write-submit" type="submit"></button>
+              <button class="button quiet" id="write-back" type="button" data-t="back"></button>
+            </div></div>
+          </form>
+          <div class="page">
+            <div class="writing-paper"><textarea id="write-body" spellcheck="false" data-t-aria-label="write.body" data-t-placeholder="write.placeholder"></textarea></div>
+            <p id="write-state"><span id="write-count"></span><span id="write-saved" aria-live="polite"></span></p>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="desk" data-t-aria-label="sections.desk" hidden>
+          <div class="page">
+            <header class="page-head"><h2 class="page-title" data-t="desk.title"></h2></header>
+            <div class="page-scroll fills" id="pile-list"></div>
+          </div>
+          <div class="page" id="pile-sheet"></div>
+        </section>
+
+        <section class="spread" data-spread="plan" data-t-aria-label="sections.plan" hidden>
+          <div class="page">
+            <header class="page-head"><h2 class="page-title" id="plan-title"></h2><p class="remark" id="plan-hint"></p></header>
+            <ol class="page-scroll fills" id="plan-list"></ol>
+            <div class="page-band">
+              <p id="plan-wait"></p>
+              <div class="page-actions">
+                <button class="button" id="plan-publish" type="button" data-key="publish" data-t="plan.publish"></button>
+                <button class="button quiet" id="plan-preview" type="button" data-t="plan.preview"></button>
+              </div>
+            </div>
+          </div>
+          <div class="page">
+            <header class="page-head"><h2 class="page-title" data-t="plan.free"></h2></header>
+            <ul class="page-scroll fills" id="free-list"></ul>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="office" data-t-aria-label="sections.office" hidden>
+          <div class="page">
+            <header class="page-head"><h2 class="page-title" data-t="office.title"></h2><p class="remark" id="office-hint"></p></header>
+            <ul class="page-scroll fills" id="team-list"></ul>
+          </div>
+          <div class="page">
+            <div class="page-scroll fills">
+              <div id="office-forms"></div>
+              <div id="office-rules"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="texts" data-t-aria-label="sections.texts" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="texts.title"></h2>
+              <label class="input wide"><span data-t="texts.search"></span><input id="texts-search" maxlength="80" autocomplete="off" spellcheck="false" /></label>
+            </header>
+            <div class="page-scroll fills" id="text-list"></div>
+          </div>
+          <div class="page" id="text-sheet"></div>
+        </section>
+
+        <section class="spread" data-spread="stands" data-t-aria-label="sections.stands" hidden>
+          <div class="page">
+            <header class="page-head"><h2 class="page-title" data-t="stands.title"></h2></header>
+            <div class="page-scroll fills" id="stand-list"></div>
+          </div>
+          <div class="page" id="stand-sheet"></div>
+        </section>
+
+        <header class="book-foot"><h1 class="ornate" id="paper-name"></h1></header>
+        <footer class="book-foot"><p id="hint" data-t="hint"></p><button class="button quiet" id="leave" type="button" data-t="close"></button></footer>
+      </div>
+    </main>
+
+    <main class="stage" id="reading" data-t-aria-label="reader.label" hidden>
+      <div class="broadsheet">
+        <div class="halo"></div>
+        <div class="newsprint" id="newsprint"></div>
+        <svg class="rod" id="rod" viewBox="0 0 60 880" aria-hidden="true"></svg>
+        <nav class="reader-foot">
+          <div class="reader-ways">
+            <button class="button quiet" id="reader-issues" type="button" data-t="reader.issues"></button>
+            <button class="button quiet" id="reader-write" type="button" data-t="reader.write"></button>
+            <button class="button quiet" id="reader-report" type="button" data-t="reader.report"></button>
+          </div>
+          <div class="reader-turn">
+            <button class="leaf-arrow back" id="reader-back" type="button" data-t-aria-label="reader.back"></button>
+            <p id="reader-page" aria-live="polite"></p>
+            <button class="leaf-arrow forward" id="reader-forward" type="button" data-t-aria-label="reader.forward"></button>
+          </div>
+          <div class="reader-ways">
+            <p id="reader-note"></p>
+            <button class="button quiet" id="reader-leave" type="button" data-t="reader.leave"></button>
+          </div>
+        </nav>
+      </div>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="kit/pages.js"></script>
+    <script src="kit/book.js"></script>
+    <script src="common.js"></script>
+    <script src="typeset.js"></script>
+    <script src="gazette.js"></script>
+    <script src="issues.js"></script>
+    <script src="drafts.js"></script>
+    <script src="writing.js"></script>
+    <script src="desk.js"></script>
+    <script src="plan.js"></script>
+    <script src="office.js"></script>
+    <script src="texts.js"></script>
+    <script src="stands.js"></script>
+    <script src="paper.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "name": "rw-school",
+  "version": "0.2.0",
+  "private": true,
+  "description": "School: years, the teachers' timetable, learning in lessons and at the study desk, exams, reports and promotion in one shared school calendar.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/school.css",
+      "page/fields.css",
+      "page/overview.css",
+      "page/timetable.css",
+      "page/teaching.css",
+      "page/fields.js",
+      "page/book.js",
+      "page/overview.js",
+      "page/reports.js",
+      "page/timetable.js",
+      "page/desks.js",
+      "page/teaching.js",
+      "page/lesson.js",
+      "page/staff.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [
+      { "name": "rw-core", "version": "0.3.0" }
+    ],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "school": ["year", "knows", "learned", "teaches", "calendar", "inClass", "next", "running", "rooms", "subjects", "grades", "file", "setYear", "setTopic", "setTeaching"] },
+    "requires": ["characters", "db", "notify", "spells", "world"],
+    "optional": ["permissions", "inventory", "house", "meta", "homework"]
+  }
+}

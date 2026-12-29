@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/book.css" />
+    <link rel="stylesheet" href="housing.css" />
+  </head>
+  <body>
+    <main class="stage" id="house" data-t-aria-label="title" hidden>
+      <div class="book" id="book">
+        <section class="spread" data-spread="mine" data-t-aria-label="sections.mine" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="mine.title"></h2>
+              <p class="remark" id="purse"></p>
+            </header>
+            <div class="page-scroll fills" id="mine-list"></div>
+          </div>
+          <div class="page">
+            <div id="mine-head"></div>
+            <div class="page-scroll fills" id="mine-body"></div>
+            <div class="page-band"><div class="page-actions" id="mine-deeds"></div></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="free" data-t-aria-label="sections.free" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="free.title"></h2>
+              <p class="remark" data-t="free.hint"></p>
+            </header>
+            <div class="page-scroll fills" id="free-list"></div>
+          </div>
+          <div class="page">
+            <div id="free-head"></div>
+            <div class="page-scroll fills" id="free-body"></div>
+            <div class="page-band" id="free-band"><div class="page-actions" id="free-deeds"></div></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="stored" data-t-aria-label="sections.stored" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="stored.title"></h2>
+              <p class="remark" data-t="stored.hint"></p>
+            </header>
+            <div class="page-scroll fills" id="stored-list"></div>
+          </div>
+          <div class="page">
+            <div id="stored-head"></div>
+            <p id="stored-note" data-t="stored.where"></p>
+            <form class="deal" id="stored-deal"></form>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="offer" data-t-aria-label="sections.offer" hidden>
+          <div class="page">
+            <div id="offer-head"></div>
+            <dl class="facts" id="offer-facts"></dl>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="offer.title"></h2>
+            </header>
+            <div class="page-scroll fills" id="offer-terms"></div>
+            <div class="page-band">
+              <div id="offer-bill"></div>
+              <p id="obstacle"></p>
+              <div class="page-actions" id="offer-deeds"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="chest" data-t-aria-label="sections.chest" hidden>
+          <div class="page">
+            <div id="chest-head"></div>
+            <div class="page-scroll fills" id="chest-list"></div>
+            <form class="page-band deal" id="take-deal"></form>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="chest.bag"></h2>
+              <p class="remark" data-t="chest.bagHint"></p>
+            </header>
+            <div class="page-scroll fills" id="bag-list"></div>
+            <form class="page-band deal" id="put-deal"></form>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="lodgings" data-t-aria-label="sections.lodgings" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="lodgings.title"></h2>
+              <p class="remark" id="lodgings-sum"></p>
+            </header>
+            <div class="page-scroll fills" id="lodging-list"></div>
+          </div>
+          <div class="page">
+            <div id="lodging-head"></div>
+            <div class="page-scroll fills" id="lodging-body"></div>
+            <div class="page-band" id="lodging-band"><div class="page-actions" id="lodging-deeds"></div></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="rooms" data-t-aria-label="sections.rooms" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="rooms.title"></h2>
+              <p class="remark" data-t="rooms.hint"></p>
+            </header>
+            <div class="page-scroll fills" id="room-list"></div>
+          </div>
+          <div class="page">
+            <div id="room-head"></div>
+            <div class="page-scroll fills" id="room-body"></div>
+            <div class="page-band" id="room-band"><div class="page-actions" id="room-deeds"></div></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="inspection" data-t-aria-label="sections.inspection" hidden>
+          <div class="page">
+            <div id="inspection-head"></div>
+            <div class="page-scroll fills" id="inspection-body"></div>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="inspection.log"></h2>
+            </header>
+            <div class="page-scroll fills" id="inspection-log"></div>
+            <div class="page-band"><div class="page-actions" id="inspection-deeds"></div></div>
+          </div>
+        </section>
+
+        <header class="book-foot"><h1 class="ornate" data-t="title"></h1></header>
+        <footer class="book-foot"><p data-t="hint"></p><button class="button quiet" id="leave" type="button" data-t="close"></button></footer>
+      </div>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="kit/pages.js"></script>
+    <script src="kit/book.js"></script>
+    <script src="kit/forms.js"></script>
+    <script src="common.js"></script>
+    <script src="home.js"></script>
+    <script src="keys.js"></script>
+    <script src="offer.js"></script>
+    <script src="chest.js"></script>
+    <script src="staff.js"></script>
+    <script src="rooms.js"></script>
+    <script src="inspection.js"></script>
+    <script src="housing.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

@@ -1,0 +1,207 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+:root {
+  --rw-stage-width: 146;
+}
+
+#kit {
+  --rw-halo-width: 178rem;
+  --rw-halo-height: 124rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6rem;
+}
+
+#bomb {
+  --rw-dial-size: 52rem;
+}
+
+#fuse .cord,
+#fuse .burnt {
+  fill: none;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+}
+
+#fuse .cord {
+  stroke: rgb(var(--rw-gold-rgb) / .28);
+  stroke-dasharray: 3 2.4;
+}
+
+#fuse .burnt {
+  stroke: var(--rw-ember);
+  filter: drop-shadow(0 0 3px rgb(var(--rw-ember-rgb) / .8));
+}
+
+#fuse .ember {
+  fill: var(--rw-gleam);
+  filter: drop-shadow(0 0 5px var(--rw-ember));
+  animation: flicker 420ms ease-in-out infinite alternate;
+}
+
+#rank {
+  margin: .6rem 0 1.8rem;
+  font-size: 4.6rem;
+  line-height: 1.05;
+  text-shadow: 0 0 2.6rem rgb(var(--rw-ember-rgb) / .5);
+  text-wrap: balance;
+}
+
+#fame-count {
+  color: var(--rw-paper);
+  font: 400 2.8rem/1.2 var(--rw-ornate);
+}
+
+#sheet {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 76rem;
+  height: 84rem;
+}
+
+[data-mode="shop"] #sheet,
+[data-mode="staff"] #sheet {
+  width: 96rem;
+}
+
+#sheet h1 {
+  font-size: 5rem;
+  text-shadow: 0 0 2.6rem rgb(var(--rw-gold-rgb) / .35);
+}
+
+#tabs,
+#tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem 4rem;
+  margin-top: 1.2rem;
+}
+
+#tabs .button[aria-selected="true"] {
+  color: var(--rw-gold-light);
+}
+
+#tabs .button[aria-selected="true"]::after {
+  background: var(--rw-gold-light);
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+#lead {
+  margin-top: 1.4rem;
+  color: var(--rw-paper);
+  font: 400 2.9rem/1.25 var(--rw-ornate);
+}
+
+#note {
+  margin-top: .6rem;
+}
+
+#list {
+  flex: 1;
+  min-height: 0;
+}
+
+.entry {
+  animation: gather 240ms var(--rw-soft) backwards;
+  animation-delay: calc(var(--n) * 30ms);
+}
+
+.entry .what {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.entry strong {
+  display: block;
+  overflow-wrap: anywhere;
+  color: var(--rw-paper);
+  font: italic 400 2.7rem/1.2 var(--rw-ornate);
+}
+
+.entry > .button,
+.entry .offer,
+.entry .title,
+.entry .gain,
+.entry .loss {
+  flex: none;
+}
+
+.entry .leader {
+  min-width: 3rem;
+}
+
+.offer {
+  display: flex;
+  align-items: center;
+  gap: 2.6rem;
+}
+
+.offer em,
+.entry .title {
+  color: var(--rw-gold-light);
+  font: 400 2.3rem/1 var(--rw-ornate);
+  white-space: nowrap;
+}
+
+.entry .gain,
+.entry .loss {
+  color: var(--rw-green);
+  font: 400 2.8rem/1 var(--rw-ornate);
+}
+
+.entry .loss {
+  color: var(--rw-ember);
+}
+
+.rows > .famous {
+  padding-left: 5.4rem;
+}
+
+.rows > .famous::before {
+  content: attr(data-place);
+  top: 50%;
+  left: 0;
+  width: 4rem;
+  height: auto;
+  margin: 0;
+  border: 0;
+  background: none !important;
+  box-shadow: none !important;
+  color: var(--rw-gold-light);
+  font: 400 2.8rem/1 var(--rw-ornate);
+  text-align: right;
+  transform: translateY(-50%);
+}
+
+.famous:first-child strong {
+  color: var(--rw-gold-light);
+  font-size: 3.4rem;
+}
+
+#empty {
+  padding: 4rem 6rem;
+  color: var(--rw-paper-muted);
+  text-align: center;
+  text-wrap: balance;
+}
+
+#foot {
+  display: flex;
+  flex: none;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+#kit.busy button {
+  cursor: progress;
+}
+
+@keyframes flicker {
+  from { opacity: .7; }
+  to { opacity: 1; }
+}

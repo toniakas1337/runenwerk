@@ -1,0 +1,86 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#sheet {
+  position: absolute;
+  top: 7rem;
+  left: 7.4rem;
+  width: 131.2rem;
+  height: 73.2rem;
+  overflow: hidden;
+  padding: 0 .6rem;
+}
+
+#flow {
+  width: 130rem;
+  height: 72rem;
+  column-width: 59.5rem;
+  column-gap: 11rem;
+  column-fill: auto;
+  transform: translateX(calc(var(--leaf, 0) * -141rem));
+  user-select: text;
+}
+
+#chapter-head {
+  break-inside: avoid;
+  padding-bottom: 2.4rem;
+}
+
+#chapter-head .page-title {
+  margin-top: .4rem;
+  font-size: 4.2rem;
+  text-wrap: balance;
+}
+
+#chapter-text p {
+  color: var(--rw-paper);
+  font: 400 2.5rem/3.6rem var(--rw-ornate);
+  orphans: 2;
+  widows: 2;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+#chapter-text p + p {
+  text-indent: 2.8rem;
+}
+
+#chapter-text p:first-child::first-letter {
+  color: var(--rw-gold-light);
+  font-size: 4.6rem;
+  line-height: 1;
+}
+
+#chapter-end {
+  break-inside: avoid;
+  padding-top: 2.4rem;
+}
+
+#chapter-end .divider {
+  display: block;
+  margin: 0 0 2rem;
+}
+
+#chapter-state {
+  color: var(--rw-paper-muted);
+}
+
+#chapter-state.known {
+  color: var(--rw-gold-light);
+}
+
+#chapter-next {
+  height: auto;
+  min-height: 4.8rem;
+  max-width: 100%;
+  margin-top: .8rem;
+  line-height: 1.3;
+  text-align: left;
+  white-space: normal;
+}
+
+#leaf-turner {
+  display: flex;
+  gap: 1.2rem;
+  margin-left: auto;
+  padding: 0 2.4rem;
+}

@@ -1,0 +1,25 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.book-cover[data-house] {
+    --rw-book-cover: var(--rw-house-cover);
+}
+
+.crest-store {
+    position: absolute;
+    width: 0;
+    height: 0;
+}
+
+.crest-ground {
+    fill: var(--rw-house-deep);
+    stroke: var(--rw-house);
+    stroke-width: 3;
+}
+
+.crest-sign {
+    fill: none;
+    stroke: var(--rw-house-light);
+    stroke-width: 5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}

@@ -1,0 +1,343 @@
+{
+  "title": "Bibliothek",
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "tooFast": "Das ging zu schnell. Warte einen Moment.",
+  "notReady": "Die Bibliothek wird noch aufgeschlossen. Versuch es gleich noch einmal.",
+  "noCharacter": "Dafür musst du mit einer Figur im Spiel sein.",
+  "notAllowed": "Das darfst du nicht.",
+  "shelves": {
+    "spot": {
+      "open": "Am Regal stöbern",
+      "forbidden": "Das verbotene Regal ansehen"
+    },
+    "gone": "Dieses Regal steht nicht mehr hier.",
+    "left": "Du stehst nicht mehr am Regal.",
+    "badTitle": "Der Name braucht zwischen {min} und {max} Zeichen.",
+    "badKind": "Wähle, ob das Regal offen oder verboten ist.",
+    "tooMany": "Mehr als {max} Regale sind nicht möglich.",
+    "noArea": "Hier lässt sich kein Regal aufstellen. Geh ein paar Schritte weiter.",
+    "saved": "Das Regal „{title}“ steht jetzt hier.",
+    "removed": "Das Regal „{title}“ ist weggeräumt.",
+    "wrongBook": "Dieses Buch gehört nicht in dieses Regal.",
+    "full": "In ein Regal passen höchstens {max} Bücher."
+  },
+  "reading": {
+    "noBook": "Dieses Buch steht nicht in diesem Regal.",
+    "occupied": "In diesem Buch liest gerade jemand anderes.",
+    "known": "Was hier steht, kannst du schon.",
+    "chained": "Tagsüber liegen die Ketten fest um das Regal. Erst in der Sperrstunde geben sie nach.",
+    "downed": "In deinem Zustand liest du gar nichts.",
+    "tooDark": "Das Buch lässt sich nicht öffnen. Lies zuerst eines zu Ende, das weniger gefährlich ist.",
+    "enoughTonight": "Für diese Nacht hast du genug gelesen. Komm in einer anderen Nacht wieder.",
+    "rests": "Das Buch rührt sich noch nicht wieder. Lass ihm etwas Zeit.",
+    "tooQuick": "Du hast es nur überflogen. Lies in Ruhe zu Ende.",
+    "left": "Du hast „{title}“ offen liegen lassen. Diese Nacht zählt nicht.",
+    "failed": "„{title}“ ist mit einem Knall zugeschlagen. Das hat bestimmt jemand gehört.",
+    "passed": {
+      "one": "Du stellst „{title}“ leise zurück. Noch eine Nacht, dann hast du es durch.",
+      "other": "Du stellst „{title}“ leise zurück. Noch {count} Nächte, dann hast du es durch."
+    },
+    "learned": "Du hast „{title}“ zu Ende gelesen. Den Zauber findest du jetzt im Zaubermenü.",
+    "understood": "Du hast „{title}“ zu Ende gelesen."
+  },
+  "noise": {
+    "near": "Ganz in der Nähe schlägt etwas mit einem Knall zu. Papier flattert, dann ist es still.",
+    "hint": "Die Porträts tuscheln: In der Bibliothek rührt sich etwas."
+  },
+  "traces": {
+    "unknown": "Unbekannte Figur",
+    "nothing": "Hier gibt es nichts mehr zu nehmen.",
+    "taken": "Was in „{title}“ stand, ist vergessen."
+  },
+  "chronicle": {
+    "firstForbidden": "In der Verbotenen Abteilung „{title}“ zu Ende gelesen. Niemand muss davon wissen."
+  },
+  "books": {
+    "dittany": {
+      "title": "Diptam und andere Freunde",
+      "about": "Ein Büchlein mit grünen Fingerabdrücken auf jeder Seite.",
+      "page1": "Diptam ist kein Kraut für Eilige. Es wächst langsam, riecht nach Zitrone und Rauch und lässt sich an warmen Abenden sogar anzünden, ohne dass die Pflanze Schaden nimmt.",
+      "page2": "Such es dort, wo Licht hinkommt und Wasser nicht stehen bleibt: am Rand von Wegen, an sonnigen Hängen, neben altem Mauerwerk. Im tiefen Wald verschwendest du deine Zeit.",
+      "page3": "Nimm nie die ganze Pflanze. Wer nur die oberen Blätter schneidet, findet beim nächsten Mal wieder welche. Und wer im Krankenflügel aushilft, wird nach dem Saft früher fragen, als ihm lieb ist."
+    },
+    "horklump": {
+      "title": "Was unter dem Rasen wohnt",
+      "about": "Handbuch eines Gärtners, der den Kampf verloren hat.",
+      "page1": "Man hält den Horklump für einen Pilz, bis man daran zieht. Er ist rosa, borstig und hat an diesem Ort mehr Verwandtschaft als jede alte Familie.",
+      "page2": "Er mag feuchte Erde und Schatten. Wo es nach Regen lange nass bleibt, unter Bäumen und an Bachrändern, sitzt er in kleinen Gruppen und tut nichts, und das den ganzen Tag.",
+      "page3": "Sein Saft ist zäh und riecht nach Keller, aber in manchem Trank ist er nicht zu ersetzen. Trag Handschuhe. Nicht weil er gefährlich wäre, sondern weil du den Geruch sonst bis Sonntag hast."
+    },
+    "houses": {
+      "title": "Vier Tische, ein Dach",
+      "about": "Über die Häuser, geschrieben von jemandem, der sein eigenes nicht verrät.",
+      "page1": "Vier Leute haben diese Schule gegründet, und sie waren sich in fast nichts einig. Dass wir trotzdem unter einem Dach sitzen, ist vielleicht ihr größter Zauber.",
+      "page2": "Gryffindor wollte die Mutigen, Ravenclaw die Neugierigen, Slytherin die Ehrgeizigen. Hufflepuff nahm die, die blieben, und bekam damit die Zuverlässigsten von allen.",
+      "page3": "Ein Haus sagt, was jemand an dir gesehen hat, als du elf warst. Es sagt nicht, was du daraus machst. Wer das vergisst, sitzt sieben Jahre lang am selben Tisch und lernt nie die anderen drei kennen."
+    },
+    "staircases": {
+      "title": "Von Treppen, die es besser wissen",
+      "about": "Die Ränder sind voller Notizen aus vielen Schuljahren.",
+      "page1": "Die Treppen dieses Schlosses bewegen sich nicht aus Bosheit. Sie sind alt, und alte Dinge haben Gewohnheiten.",
+      "page2": "Bleib stehen, wenn es ruckt, und halte dich fest. Die meisten kommen wieder zurück, wenn man sie nicht drängt. Wer springt, landet im Krankenflügel und erklärt dort, warum.",
+      "page3": "Eine Notiz am Rand, in blasser Tinte: Grüß die Porträts auf dem Absatz. Sie sehen alles, sie reden gern, und nachts reden sie am liebsten."
+    },
+    "duelling": {
+      "title": "Verbeugen, bevor es knallt",
+      "about": "Ein schmaler Band über Anstand mit erhobenem Zauberstab.",
+      "page1": "Ein Duell beginnt nicht mit dem ersten Zauber, sondern mit der Verbeugung. Wer sie auslässt, hat vielleicht gewonnen, aber kein Duell.",
+      "page2": "Fordere laut und nimm eine Absage hin. Wer in die Knie geht, ist besiegt, und danach senkst du den Stab. Alles, was dann noch kommt, fällt auf dich zurück.",
+      "page3": "Der beste Schutz ist nicht der schnellste Arm. Es ist ein ruhiger Blick auf die Schultern des anderen. Sie verraten den Zauber, bevor der Mund ihn sagt."
+    },
+    "owls": {
+      "title": "Der Umgang mit Eulen",
+      "about": "An den Ecken angeknabbert, vermutlich vom Thema selbst.",
+      "page1": "Eine Eule ist kein Laufbursche. Sie trägt deinen Brief, weil sie es so beschlossen hat, und sie merkt sich, wie du sie das letzte Mal empfangen hast.",
+      "page2": "Warte nach dem Absenden nicht am Fenster. Der Weg dauert, und bei schlechtem Wetter dauert er länger. Einen Keks bei der Ankunft vergisst sie dir nicht.",
+      "page3": "Schreib nichts, was du nicht auch laut sagen würdest. Eulen sind verschwiegen. Wer neben dir am Frühstückstisch sitzt, ist es selten."
+    },
+    "register": {
+      "title": "Das Nachtregister",
+      "about": "Namen, Daten, durchgestrichene Zeilen. Der letzte Eintrag ist noch feucht.",
+      "page1": "Hier haben sie eingetragen, wer nachts am Regal stand. Nicht die Lehrer. Das Buch selbst. Die ältesten Namen kann niemand mehr lesen, und trotzdem bewegen sie sich, wenn du länger hinsiehst.",
+      "page2": "Hinter manchen Namen steht, was derjenige suchte. Macht, steht da oft. Eine Antwort, noch öfter. Hinter deinem ist die Spalte leer, und die Tinte wartet."
+    },
+    "cutting": {
+      "title": "Vom sauberen Schnitt",
+      "about": "Der Einband hat eine Kerbe, die jede Nacht an einer anderen Stelle sitzt.",
+      "page1": "Der Schneider beginnt mit Stoff, schreibt der Verfasser, und ein Schüler sollte dort auch aufhören. Die folgenden dreißig Seiten handeln von allem, was kein Stoff ist.",
+      "page2": "Eine Klinge braucht Kraft. Dieser Zauber braucht nur die Gewissheit, wo etwas endet und etwas anderes beginnt. Du ertappst dich dabei, überall solche Linien zu sehen."
+    },
+    "blasting": {
+      "title": "Funken und Asche",
+      "about": "Es ist warm, obwohl der Raum es nicht ist.",
+      "page1": "Man hat mir gesagt, ich solle warten, bis die Schüler reif dafür sind, beginnt das Vorwort. Der Rest des Satzes ist verkohlt.",
+      "page2": "Ein Feuer, das du legst, fragt dich nach nichts. Ein Feuer, das du wirfst, fragt dich einmal, und zwar vorher: Willst du das wirklich? Wer beim Antworten zögert, verbrennt sich selbst die Finger."
+    },
+    "shattering": {
+      "title": "Über das Brechen fester Dinge",
+      "about": "Jemand hat die Schließe schon einmal gesprengt und wieder geflickt.",
+      "page1": "Stein hält, weil er noch nie darüber nachgedacht hat, es nicht zu tun. Der Verfasser verbringt viele Seiten damit, ihm Zweifel einzureden, und klingt dabei erschreckend vernünftig.",
+      "page2": "Am Rand steht in fremder Schrift: Zweiter Stock, das Loch in der Wand, das war ich. Darunter, kleiner: Es tut mir leid um die Rüstung."
+    },
+    "cursedfire": {
+      "title": "Das Feuer, das Hunger hat",
+      "about": "Es liegt unter Glas. Das Glas ist von innen beschlagen.",
+      "page1": "Gewöhnliches Feuer frisst, was da ist. Dieses hier sucht. Es hat Gesichter, und wer es ruft, erkennt manchmal eines davon wieder.",
+      "page2": "Drei Zauberer haben an diesem Kapitel geschrieben, jeder hört mitten im Satz auf. Der vierte schreibt nur: Löschen ist schwerer als rufen. Lies das bitte zweimal."
+    },
+    "puppets": {
+      "title": "An unsichtbaren Fäden",
+      "about": "Du hast es aus dem Regal gezogen. Oder war das nicht deine Idee?",
+      "page1": "Es ist nicht das Befehlen, das diesen Fluch unverzeihlich macht. Es ist, wie leicht der andere dabei lächelt.",
+      "page2": "Blättere um, steht unten auf der Seite. Du hast längst umgeblättert. Blättere um, steht auch hier, und deine Hand liegt schon am Papier."
+    },
+    "torment": {
+      "title": "Die Schule der Schmerzen",
+      "about": "Der Einband zuckt, wenn man ihn berührt.",
+      "page1": "Zorn genügt nicht, heißt es gleich im ersten Satz, und das ganze Buch hofft, dass du an dieser Stelle weiterliest. Es kennt Leute, die es getan haben. Es ist stolz auf sie.",
+      "page2": "Zwischen den Seiten liegt ein Taschentuch, sorgfältig gefaltet, mit eingesticktem Namen. Du liest den Namen nicht. Du klappst es wieder zusammen und merkst, dass deine Hände zittern."
+    },
+    "lastlight": {
+      "title": "Das letzte Licht",
+      "about": "Ein dünnes Buch. Es braucht nicht viele Worte.",
+      "page1": "Hier steht keine Warnung. Der Verfasser hielt das für unnötig, denn wer bis zu diesem Regal kommt und dieses Buch aufschlägt, hat alle Warnungen schon hinter sich gelassen.",
+      "page2": "Auf der letzten Seite ist nur Grün, eine einzige Farbe von Rand zu Rand. Wenn du lange genug hinsiehst, wird sie heller. Sieh nicht lange genug hin."
+    },
+    "silence": {
+      "title": "Die Kunst, andere schweigen zu lassen",
+      "about": "Beim Aufschlagen hörst du deinen eigenen Atem nicht mehr.",
+      "page1": "Ein Zauberer ohne Stimme ist ein Mensch mit einem Stock, schreibt die Verfasserin. Sie hat es an ihren Brüdern erprobt und bereut nichts.",
+      "page2": "Auf dieser Seite steht nichts. Du brauchst eine Weile, bis du begreifst, dass sie dir trotzdem etwas gesagt hat."
+    },
+    "confusion": {
+      "title": "Links ist das neue Oben",
+      "about": "Die Seitenzahlen stimmen nicht, und sie wissen es.",
+      "page1": "Kapitel drei folgt auf Kapitel neun, und beide behaupten, das erste zu sein. Wer hier sicher weiterliest, hat schon halb verstanden, worum es geht.",
+      "page2": "Man nimmt dem anderen nicht den Verstand, man stellt ihm nur die Möbel um. Wo war noch gleich die Tür?"
+    },
+    "ropes": {
+      "title": "Knoten für Unwillige",
+      "about": "Es ist mit einer Schnur verschlossen, die sich selbst nachzieht.",
+      "page1": "Ein Seil aus Luft hält besser als eines aus Hanf, denn niemand kommt auf die Idee, es durchzuschneiden. Dazu elf Abbildungen, auf denen niemand glücklich aussieht.",
+      "page2": "Je mehr du ziehst, desto enger wird es. Das gilt für den Knoten, sagt das Buch, und schließt sich ein wenig um deine Finger."
+    },
+    "forgetting": {
+      "title": "Weiße Stellen",
+      "about": "Hast du dieses Buch nicht schon einmal in der Hand gehabt?",
+      "page1": "Eine Erinnerung lässt sich herausziehen wie ein Faden. Das Schwere ist, dass an jedem Faden ein zweiter hängt. Hier hat jemand zu viel gezogen: Die halbe Seite fehlt.",
+      "page2": "Unten steht deine Handschrift. Lies das nicht noch einmal, hast du geschrieben. Du kannst dich nicht daran erinnern."
+    },
+    "own": "Deine Bücher",
+    "notHere": "Dieses Buch liegt hier nicht.",
+    "noChapter": "Dieses Kapitel gibt es nicht.",
+    "all": {
+      "textbook": "Alle Schulbücher",
+      "history": "Alle Bücher über Geschichte und Sagen",
+      "reference": "Alle Nachschlagewerke",
+      "story": "Alle Bücher zur Unterhaltung"
+    }
+  },
+  "setup": {
+    "title": "Bibliothek",
+    "label": "Name am Regal",
+    "empty": "Noch ohne Bücher: {titles}. Die Bücher suchst du unter „Alles Weitere“ aus.",
+    "books": {
+      "one": "{count} Buch",
+      "other": "{count} Bücher"
+    },
+    "open": {
+      "name": "Gewöhnliche Regale",
+      "about": "Hier lesen alle. Welche Bücher im Regal stehen, stellst du unter „Alles Weitere“ ein.",
+      "missing": "Es gibt noch kein gewöhnliches Regal, in der Bibliothek ist nichts zu lesen."
+    },
+    "forbidden": {
+      "name": "Verbotene Regale",
+      "about": "Hier stehen die verbotenen Bücher. Tagsüber sind sie angekettet. Welche es sind, stellst du unter „Alles Weitere“ ein.",
+      "missing": "Es gibt noch kein verbotenes Regal. An die dunklen Künste kommt über die Bibliothek niemand."
+    },
+    "desk": {
+      "group": "Im Dorf und im Schloss",
+      "name": "Bibliothek",
+      "about": "Hier stellst du Regale auf, suchst die Bücher dafür aus und siehst, wer nachts an den verbotenen war."
+    }
+  },
+  "page": {
+    "title": "Bibliothek",
+    "close": "Schließen",
+    "back": "Zurück ans Regal",
+    "steps": {
+      "0": "Für jedermann",
+      "1": "Anrüchig",
+      "2": "Gefährlich",
+      "3": "Dunkel",
+      "4": "Unverzeihlich"
+    },
+    "shelf": {
+      "chained": "Die Ketten halten bis zur Sperrstunde.",
+      "awake": "Die Ketten hängen lose. Hier drinnen flüstert es.",
+      "open": "Nimm dir ein Buch heraus.",
+      "empty": "In diesem Regal steht noch kein Buch.",
+      "pick": "Such dir einen Buchrücken aus.",
+      "lying": "Aufgeschlagen liegen geblieben: {titles}",
+      "isRead": "Gerade liest jemand in: {titles}",
+      "read": "Aufschlagen",
+      "again": "Noch einmal lesen",
+      "teaches": "Lehrt einen Zauber",
+      "tells": "Erzählt, was andere verschweigen",
+      "done": "Zu Ende gelesen",
+      "nights": {
+        "one": "Braucht eine Nacht",
+        "other": "Braucht {count} Nächte"
+      },
+      "progress": "{done} von {needed} Nächten gelesen"
+    },
+    "tome": {
+      "finish": "Zuklappen und merken",
+      "wait": "Lies in Ruhe",
+      "isDone": "Dieses Buch kennst du schon."
+    },
+    "trial": {
+      "night": "Nacht {night} von {needed}",
+      "calm": "Du liest. Bleib wachsam.",
+      "resist": "Das Buch will zuschlagen",
+      "resistHint": "Halte {key} gedrückt, bis der Ring geschlossen ist.",
+      "whisper": "Das Buch flüstert",
+      "whisperListen": "Hör zu und merk dir, welche Runen leuchten.",
+      "whisperHint": "Berühre die Runen in derselben Reihenfolge.",
+      "snap": "Das Buch schnappt nach dir",
+      "snapHint": "Drück {key} genau dann, wenn der Ring die Rune berührt.",
+      "space": "Leertaste",
+      "held": "Es gibt nach.",
+      "slipped": "Es entgleitet dir.",
+      "lastChance": "Noch ein Fehler, und es schlägt zu.",
+      "passed": "Für heute hält es still",
+      "failed": "Zugeschlagen",
+      "left": "Liegen gelassen",
+      "done": "Zu Ende gelesen"
+    },
+    "list": {
+      "remark": "Nur du siehst diese Liste.",
+      "forbidden": "Aus der Verbotenen Abteilung",
+      "open": "Aus den offenen Regalen",
+      "noneForbidden": "Hier steht nichts. Dabei kann es auch bleiben.",
+      "noneOpen": "Du hast noch kein Buch zu Ende gelesen. Die Regale in der Bibliothek stehen jedem offen."
+    },
+    "staff": {
+      "shelves": "Regale",
+      "readers": "Spuren",
+      "newShelf": "Neues Regal",
+      "newRemark": "Es entsteht genau dort, wo deine Figur steht.",
+      "name": "Name des Regals",
+      "open": "Offenes Regal",
+      "forbidden": "Verbotenes Regal",
+      "create": "Hier aufstellen",
+      "remove": "Wegräumen",
+      "sure": "Wirklich?",
+      "noShelves": "Es steht noch kein Regal in der Welt.",
+      "books": "Bücher in „{title}“",
+      "booksRemark": "{count} von {max} Plätzen belegt",
+      "readersRemark": "Wer in der Verbotenen Abteilung gelesen hat, die neuesten zuerst.",
+      "noReaders": "Bisher hat niemand ein verbotenes Buch aufgeschlagen.",
+      "reading": "liest, {done} von {needed} Nächten",
+      "done": "zu Ende gelesen",
+      "taken": "wieder vergessen",
+      "take": "Vergessen lassen",
+      "nameMissing": "Gib dem Regal einen Namen."
+    },
+    "books": {
+      "sections": {
+        "textbook": "Schulbücher",
+        "history": "Geschichte",
+        "reference": "Nachschlagen",
+        "story": "Unterhaltung",
+        "leaflet": "Kleine Bände",
+        "begun": "Angelesen",
+        "nights": "Verboten",
+        "sheet": "Im Buch"
+      },
+      "about": {
+        "textbook": "Ein Buch für jedes Fach und jede Klasse, für jede Schulwoche ein Kapitel.",
+        "history": "Was früher war und was man sich darüber erzählt.",
+        "reference": "Zum Nachsehen, wenn man es genau wissen will.",
+        "story": "Für den Abend, an dem alles andere warten kann.",
+        "leaflet": "Schmale Bände, die man an einem Stück liest.",
+        "begun": "Diese Bücher stehen in der Bibliothek.",
+        "nights": "Nur du siehst diese Liste."
+      },
+      "subjects": {
+        "charms": "Zauberkunst",
+        "defence": "Verteidigung gegen die dunklen Künste",
+        "transfiguration": "Verwandlung",
+        "potions": "Zaubertränke",
+        "herbology": "Kräuterkunde",
+        "flying": "Flugunterricht"
+      },
+      "subjectAndClass": "{subject}, Klasse {year}",
+      "class": "Klasse {year}",
+      "classes": "Klasse wählen",
+      "none": "Hier liegt noch kein Buch für dich.",
+      "whole": "gelesen",
+      "part": "{done} von {count}",
+      "mark": "Hier steckt dein Lesezeichen",
+      "read": "gelesen",
+      "atShelf": "Weiterlesen kannst du an einem Regal in der Bibliothek.",
+      "open": "Aufschlagen",
+      "goOn": "Weiterlesen",
+      "contents": "Inhalt",
+      "chapter": "Kapitel {number}",
+      "chapterEnd": "Hier endet das Kapitel.",
+      "chapterRead": "Dieses Kapitel hast du gelesen.",
+      "next": "Weiter mit „{title}“",
+      "toTask": "Zurück zu den Hausaufgaben",
+      "leaf": "Blatt {leaf} von {count}",
+      "back": "Zurückblättern",
+      "forward": "Weiterblättern"
+    },
+    "preview": {
+      "shelf": "Lesesaal, langes Regal",
+      "own": "Deine Bücher",
+      "night": "Vom sauberen Schnitt",
+      "nightAbout": "Der Einband hat eine Kerbe, die jede Nacht an einer anderen Stelle sitzt."
+    }
+  }
+}

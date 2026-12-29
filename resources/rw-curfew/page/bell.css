@@ -1,0 +1,69 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#call {
+  position: fixed;
+  top: 9rem;
+  left: 50%;
+  max-width: 96rem;
+  padding: 2.4rem 11rem;
+  background: linear-gradient(90deg, transparent, rgb(var(--rw-ink-rgb) / .86) 22%, rgb(var(--rw-ink-rgb) / .86) 78%, transparent);
+  transform: translateX(-50%);
+  animation: appear 600ms var(--rw-soft) both;
+}
+
+#call-title {
+  font-size: 4rem;
+}
+
+#call-text {
+  font-size: 2.2rem;
+}
+
+#chime {
+  width: 5.6rem;
+  height: 6rem;
+  fill: none;
+  stroke: var(--rw-gold-light);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transform-origin: 50% 10%;
+  animation: swing 2400ms 300ms ease-in-out both;
+}
+
+#hint {
+  position: fixed;
+  bottom: 21rem;
+  left: 50%;
+  padding: 1.4rem 7rem;
+  background: radial-gradient(closest-side, rgb(var(--rw-ink-rgb) / .8), transparent);
+  color: var(--rw-paper);
+  text-align: center;
+  text-shadow: 0 0 .8rem #000;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  animation: appear 900ms ease-out both;
+}
+
+.leaving {
+  opacity: 0;
+  transition: opacity 500ms ease-in;
+}
+
+#call.leaving,
+#hint.leaving {
+  animation: none;
+}
+
+@keyframes appear {
+  from { opacity: 0; }
+}
+
+@keyframes swing {
+  0%, 100% { transform: rotate(0); }
+  12% { transform: rotate(16deg); }
+  30% { transform: rotate(-13deg); }
+  48% { transform: rotate(9deg); }
+  66% { transform: rotate(-6deg); }
+  84% { transform: rotate(3deg); }
+}

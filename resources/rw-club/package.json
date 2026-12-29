@@ -1,0 +1,33 @@
+{
+  "name": "rw-club",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Duelling club: a ranking over the season from the duels that were fought, the houses compared, and club evenings with a tournament.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/club.css",
+      "page/board.css",
+      "page/evening.css",
+      "page/tree.css",
+      "page/board.js",
+      "page/tree.js",
+      "page/evening.js",
+      "page/club.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters", "groups", "db", "notify"],
+    "optional": ["permissions", "house", "school", "housepoints", "chronicle"]
+  }
+}

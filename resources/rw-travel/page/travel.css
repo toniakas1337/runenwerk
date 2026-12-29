@@ -1,0 +1,323 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+:root {
+  --floo: #7ee2a0;
+  --floo-rgb: 92 214 138;
+}
+
+#hearth {
+  --rw-halo-width: 180rem;
+  --rw-halo-height: 118rem;
+  position: relative;
+  display: grid;
+  grid-template-columns: 34.5rem 56rem 34.5rem;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  height: 80rem;
+}
+
+#hearth > .dial {
+  --rw-dial-size: 56rem;
+  --rw-ink-inset: 1.4rem;
+}
+
+#hearth h1 {
+  max-width: 100%;
+  font: 400 4rem/1.08 var(--rw-ornate);
+  text-wrap: balance;
+}
+
+.toasts {
+  top: 1rem;
+}
+
+.wing {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-height: 76rem;
+  min-width: 0;
+}
+
+#left-wing {
+  grid-column: 1;
+}
+
+#center {
+  grid-column: 2;
+}
+
+#right-wing {
+  grid-column: 3;
+}
+
+.wing h2 {
+  font-size: 3rem;
+}
+
+.wing > .remark {
+  margin-top: .3rem;
+  text-wrap: balance;
+}
+
+.wing > .scroll {
+  min-height: 0;
+  max-height: 62rem;
+  margin-top: 1.4rem;
+}
+
+[data-mode="floo"] #left-wing,
+[data-mode="stop"] #left-wing {
+  text-align: right;
+}
+
+.goal {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  width: 100%;
+  min-height: 7.4rem;
+  text-align: left;
+  transition: color 180ms, transform 280ms var(--rw-spring);
+}
+
+#left-rows .goal {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.goal .label {
+  flex: 1;
+  display: grid;
+  min-width: 0;
+}
+
+.goal strong {
+  color: var(--rw-gold-light);
+  font: 400 2.6rem/1.2 var(--rw-ornate);
+  overflow-wrap: anywhere;
+}
+
+.goal .ember {
+  flex: none;
+  width: 3.2rem;
+  height: 4.2rem;
+  overflow: visible;
+}
+
+.ember path {
+  fill: rgb(var(--floo-rgb) / .28);
+  stroke: var(--floo);
+  stroke-width: 1.4;
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  transition: fill 200ms, transform 300ms var(--rw-spring);
+}
+
+.ember circle {
+  fill: none;
+  stroke: var(--rw-gold);
+  stroke-width: 1.4;
+}
+
+.goal:hover,
+.goal[aria-pressed="true"] {
+  color: #fff;
+}
+
+.goal:hover strong,
+.goal[aria-pressed="true"] strong {
+  color: #fff;
+}
+
+.goal[aria-pressed="true"] .ember path {
+  fill: rgb(var(--floo-rgb) / .85);
+  transform: scale(1.25);
+}
+
+.goal[aria-pressed="true"] .ember circle {
+  stroke: var(--rw-gleam);
+  stroke-width: 2.4;
+}
+
+#threads path {
+  fill: none;
+  stroke: rgb(var(--rw-gold-rgb) / .3);
+  stroke-width: 1;
+  transition: stroke 200ms;
+}
+
+#threads path.chosen {
+  stroke: var(--rw-gleam);
+  stroke-width: 2;
+}
+
+[data-mode="floo"] #threads path.chosen {
+  stroke: var(--floo);
+}
+
+#network {
+  gap: .8rem;
+  text-shadow: 0 0 1rem #04110b, 0 0 .4rem #04110b;
+}
+
+#network .remark {
+  max-width: 34rem;
+  color: var(--rw-paper);
+  text-wrap: balance;
+}
+
+#network .button {
+  margin-top: 1.4rem;
+  text-shadow: none;
+}
+
+.tongue {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: lick 1900ms ease-in-out infinite alternate;
+  animation-delay: calc(var(--k) * -430ms);
+}
+
+.tongue.outer {
+  fill: rgb(var(--floo-rgb) / .13);
+}
+
+.tongue.inner {
+  fill: rgb(var(--floo-rgb) / .2);
+}
+
+.chosen-fire .tongue {
+  animation-duration: 900ms;
+}
+
+.wheel {
+  animation: roll 90s linear infinite;
+}
+
+.wheel path,
+.wheel circle {
+  fill: none;
+  stroke: rgb(var(--rw-gold-rgb) / .2);
+  stroke-width: 5;
+}
+
+.chosen-fire .wheel {
+  animation-duration: 24s;
+}
+
+#note {
+  position: absolute;
+  right: 0;
+  bottom: -3.2rem;
+  left: 0;
+  text-align: center;
+}
+
+#footer {
+  position: absolute;
+  top: calc(100% + 3.4rem);
+  right: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+[data-mode="staff"] .rows {
+  text-align: left;
+}
+
+.pick {
+  flex: 1;
+  display: grid;
+  min-width: 0;
+  text-align: left;
+}
+
+.pick span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pick span:first-child {
+  font-size: 2.1rem;
+}
+
+#office {
+  top: 9%;
+  right: 16%;
+  bottom: 9%;
+  left: 16%;
+}
+
+#office h1 {
+  font-size: 3.2rem;
+}
+
+#kinds {
+  width: 28rem;
+  margin-top: .8rem;
+}
+
+#office .input {
+  width: 30rem;
+  margin-top: .6rem;
+}
+
+#switches {
+  width: 34rem;
+  margin-top: .6rem;
+}
+
+#switches .switch {
+  height: 3.8rem;
+}
+
+#office .input-error,
+#line .input-error {
+  min-height: 2.5rem;
+  margin: .3rem 0;
+}
+
+#more {
+  margin-top: .2rem;
+}
+
+#line {
+  margin-top: 1rem;
+}
+
+.fields {
+  display: flex;
+  gap: 2.4rem;
+}
+
+.fields .input {
+  width: 100%;
+  margin-top: .4rem;
+}
+
+.open .dial > .ink {
+  animation: emerge calc(430ms * var(--rw-t)) var(--rw-soft) both;
+}
+
+.open .wing,
+.open #threads,
+.open #footer,
+.open #note {
+  animation: fade-in calc(420ms * var(--rw-t)) calc(260ms * var(--rw-t)) ease-out backwards;
+}
+
+@keyframes lick {
+  from { transform: scale(1, .86) skewX(-3deg); }
+  to { transform: scale(.94, 1.08) skewX(4deg); }
+}
+
+@keyframes roll {
+  to { transform: rotate(360deg); }
+}

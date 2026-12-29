@@ -1,0 +1,269 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#board {
+  --rw-halo-width: 206rem;
+  --rw-halo-height: 122rem;
+  position: relative;
+  width: 150rem;
+  height: 88rem;
+  text-align: left;
+}
+
+#board-frame {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 1.4rem 2.2rem rgb(0 0 0 / .6));
+}
+
+#board-frame svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.board-wood {
+  fill: var(--rw-book-cover);
+  stroke: var(--rw-book-cover-light);
+  stroke-width: 2.4;
+}
+
+.board-cloth {
+  fill: var(--rw-book-page);
+}
+
+.board-line {
+  fill: none;
+  stroke: var(--rw-gold);
+  stroke-width: 1.4;
+}
+
+.board-line.faint {
+  opacity: .4;
+}
+
+#board-head {
+  position: absolute;
+  top: 5.6rem;
+  left: 7.4rem;
+  width: 90rem;
+}
+
+#board-sheets {
+  position: absolute;
+  top: 14.6rem;
+  left: 7rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-content: start;
+  gap: 3.4rem 3rem;
+  width: 92rem;
+  height: 61rem;
+  margin: 0;
+  padding: 2.4rem 1.6rem 2.4rem 1.2rem;
+}
+
+.pinned,
+.scrap {
+  transform: rotate(var(--tilt, 0));
+}
+
+.pinned {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  height: 25rem;
+  padding: 2.8rem 2.2rem 1.6rem;
+  overflow: visible;
+  transition: transform 260ms var(--rw-spring);
+}
+
+.pinned:hover,
+.pinned:focus-visible {
+  transform: rotate(0deg) scale(1.03);
+}
+
+.pinned[aria-current="true"] {
+  filter: drop-shadow(0 0 1rem rgb(var(--rw-gold-rgb) / .75));
+  transform: rotate(0deg);
+}
+
+.pinned .slip-pin,
+.scrap .slip-pin {
+  top: -1.3rem;
+  width: 3rem;
+  height: 3rem;
+  margin-left: -1.5rem;
+}
+
+.pinned .sheet-title,
+.pinned .sheet-text {
+  flex: none;
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+}
+
+.pinned .sheet-title {
+  margin-bottom: .5rem;
+  font-size: 2.3rem;
+  -webkit-line-clamp: 2;
+}
+
+.pinned .sheet-text {
+  font-size: 2rem;
+  line-height: 1.25;
+  -webkit-line-clamp: 4;
+}
+
+.pinned .sheet-name {
+  position: absolute;
+  right: 11rem;
+  bottom: 1.8rem;
+  left: 2.2rem;
+  overflow: hidden;
+  margin: 0;
+  color: var(--rw-paper-muted);
+  font: 400 var(--rw-small) / 1.2 var(--rw-text);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pinned .sheet-day {
+  position: absolute;
+  right: 2.2rem;
+  bottom: 1.8rem;
+  color: var(--rw-paper-muted);
+  line-height: 1.2;
+}
+
+.pinned .sheet-day.fresh {
+  color: var(--rw-green);
+  font-weight: 700;
+}
+
+.scrap {
+  position: relative;
+  align-self: start;
+  width: 16rem;
+  height: 5.6rem;
+  margin: 0 auto;
+}
+
+.scrap::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--rw-leaf-scrap);
+  clip-path: polygon(0 4%, 100% 0, 98% 46%, 88% 70%, 74% 52%, 61% 92%, 47% 62%, 33% 100%, 20% 58%, 8% 80%);
+}
+
+.scrap p {
+  position: absolute;
+  top: 6.6rem;
+  left: 50%;
+  width: 26rem;
+  color: var(--rw-paper-muted);
+  line-height: 1.25;
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+#board-side {
+  position: absolute;
+  top: 11.4rem;
+  right: 6rem;
+  display: flex;
+  flex-direction: column;
+  width: 39.4rem;
+  height: 64.2rem;
+}
+
+#board-read textarea {
+  height: 13rem;
+}
+
+#board-read .choice-row {
+  gap: 0 1.4rem;
+}
+
+#board-read .sheet {
+  margin: 1.6rem 1rem;
+}
+
+#board-deeds {
+  flex: none;
+}
+
+#board-foot {
+  position: absolute;
+  right: 6rem;
+  bottom: 4.6rem;
+  left: 7.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#board .button,
+#found .button {
+  text-shadow: none;
+}
+
+.inline-form {
+  margin-top: 1.6rem;
+}
+
+.inline-form .page-actions {
+  margin-top: 1.2rem;
+}
+
+.open > #board-frame {
+  animation: gather calc(420ms * var(--rw-t)) var(--rw-soft) backwards;
+}
+
+.open .pinned,
+.open .scrap {
+  animation: fade-in 320ms 160ms ease-out backwards;
+}
+
+#found {
+  --rw-halo-width: 156rem;
+  --rw-halo-height: 84rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 66rem;
+  max-height: 88rem;
+}
+
+#found > * {
+  position: relative;
+}
+
+#found > .halo {
+  position: absolute;
+}
+
+#found-sheet {
+  margin: 2rem 0 1rem;
+}
+
+#found-sheet .sheet {
+  padding: 4.4rem 4.6rem 3.4rem;
+}
+
+#found-sheet .sheet-text {
+  max-height: 46rem;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.open > #found-sheet {
+  animation: gather calc(420ms * var(--rw-t)) var(--rw-soft) backwards;
+}

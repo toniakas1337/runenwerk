@@ -1,0 +1,37 @@
+{
+  "name": "rw-homework",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Homework: chapters from the books of the library with questions the server checks and essays the teachers grade, set by teachers or by the school calendar.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/homework.css",
+      "page/answers.css",
+      "page/desk.css",
+      "page/words.js",
+      "page/open.js",
+      "page/answers.js",
+      "page/essay.js",
+      "page/done.js",
+      "page/desk.js",
+      "page/sheet.js",
+      "page/assign.js",
+      "page/homework.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "homework": ["results"] },
+    "requires": ["characters", "db", "notify", "school", "library"],
+    "optional": ["groups", "permissions", "housepoints", "chronicle"]
+  }
+}

@@ -1,0 +1,369 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.backdrop {
+  background:
+    radial-gradient(ellipse 34% 44% at 16% 64%, rgb(196 128 60 / .5), transparent 70%),
+    radial-gradient(ellipse 28% 48% at 84% 28%, rgb(96 130 170 / .46), transparent 70%),
+    radial-gradient(ellipse 50% 30% at 56% 98%, rgb(70 84 60 / .55), transparent 70%),
+    linear-gradient(#1b1e24, #0d0f13);
+}
+
+#cauldron {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 60rem;
+  height: 60rem;
+  margin: -30rem 0 0 -30rem;
+}
+
+#liquid {
+  position: absolute;
+  top: 3rem;
+  right: 3rem;
+  bottom: 3rem;
+  left: 3rem;
+  overflow: hidden;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(6 8 14) 0, rgb(6 8 14) 30%, rgb(5 7 13 / .66) 62%, rgb(5 7 13 / .22) 90%, transparent 100%), var(--tint);
+  box-shadow: inset 0 0 5rem rgb(0 0 0 / .8);
+}
+
+#liquid i {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: 50%;
+  background: conic-gradient(from 20deg, transparent 0, transparent 8%, rgb(255 255 255 / .7) 16%, transparent 27%, transparent 48%, var(--tint) 62%, transparent 74%);
+  -webkit-mask: radial-gradient(circle, transparent 55%, #000 63%, #000 66%, transparent 71%);
+  mask: radial-gradient(circle, transparent 55%, #000 63%, #000 66%, transparent 71%);
+  opacity: .5;
+  animation: swirl 26s linear infinite;
+}
+
+#liquid i:nth-child(2) {
+  top: 3rem;
+  right: 3rem;
+  bottom: 3rem;
+  left: 3rem;
+  opacity: .34;
+  animation-duration: 38s;
+  animation-direction: reverse;
+}
+
+#liquid i:nth-child(3) {
+  opacity: .26;
+  background: conic-gradient(from 200deg, transparent 0, transparent 20%, var(--tint) 34%, transparent 46%);
+  animation-duration: 17s;
+}
+
+.stirring #liquid i {
+  animation-duration: 3.4s;
+  animation-direction: normal;
+  opacity: .8;
+}
+
+.ready #liquid {
+  box-shadow: inset 0 0 5rem rgb(0 0 0 / .6), 0 0 4rem var(--tint);
+}
+
+#kettle .iron {
+  fill: none;
+  stroke: #14161c;
+  stroke-width: 20;
+}
+
+#kettle .sheen {
+  fill: none;
+  stroke: rgb(210 220 240 / .22);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+#kettle .lug {
+  fill: #14161c;
+  stroke: var(--rw-gold-deep);
+  stroke-width: 1.4;
+}
+
+#kettle .steep {
+  fill: none;
+  stroke: var(--rw-gleam);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+
+#brew {
+  position: absolute;
+  top: 0;
+  right: 9rem;
+  bottom: 0;
+  left: 9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-shadow: 0 0 .9rem #000, 0 0 .3rem #000;
+}
+
+#brew-name {
+  font: 400 4.8rem/1.08 var(--rw-ornate);
+  text-wrap: balance;
+}
+
+#brew-note {
+  min-height: 2.9rem;
+  margin-top: .4rem;
+}
+
+#needs {
+  width: 38rem;
+  margin-top: 1.4rem;
+}
+
+#needs li {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  font-size: 2.2rem;
+  line-height: 3.6rem;
+}
+
+#needs em {
+  color: var(--rw-ember);
+  font: 400 2.3rem/1 var(--rw-ornate);
+}
+
+#needs .enough em {
+  color: var(--rw-green);
+}
+
+#needs .leader {
+  border-bottom-color: rgb(var(--rw-gold-rgb) / .45);
+}
+
+#clock {
+  height: 9.6rem;
+  margin-top: 1.4rem;
+  color: var(--rw-gold-light);
+  font: 400 9rem/9.6rem var(--rw-ornate);
+  font-variant-numeric: tabular-nums;
+}
+
+#obstacle {
+  min-height: 2.5rem;
+  margin: 1.2rem 0 1.4rem;
+  color: var(--rw-paper);
+}
+
+#stirring .mark {
+  fill: none;
+  stroke: var(--tint);
+  stroke-width: 26;
+  opacity: .55;
+}
+
+#stirring .mark-core {
+  fill: #fff;
+}
+
+#stirring .mark-core.hit {
+  fill: var(--rw-green);
+}
+
+#stirring .spoon {
+  stroke: var(--rw-gleam);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+#stirring .spoon-tip {
+  fill: #fff;
+}
+
+.stirring #tabs,
+.stirring #pointer,
+.stirring .side-dial {
+  visibility: hidden;
+}
+
+.stirring {
+  cursor: pointer;
+}
+
+#panel {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 52rem;
+  height: 66rem;
+  margin: -33rem 0 0 -26rem;
+  padding-top: 6.4rem;
+}
+
+#panel-title {
+  color: var(--rw-gold-light);
+  font: 400 4.2rem/1.1 var(--rw-ornate);
+  text-align: center;
+}
+
+#panel-hint {
+  max-width: 44rem;
+  margin: .5rem 0 1.4rem;
+  text-wrap: balance;
+  color: var(--rw-paper-muted);
+}
+
+#panel-empty {
+  max-width: 40rem;
+  margin-top: 9rem;
+  font: italic 400 2.9rem/1.25 var(--rw-ornate);
+}
+
+#rows {
+  flex: 0 1 auto;
+  min-height: 0;
+  width: 46rem;
+  max-height: 45rem;
+}
+
+.with-order #rows {
+  max-height: 25.4rem;
+}
+
+.with-people #rows {
+  max-height: 16rem;
+}
+
+.pick {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  min-width: 0;
+  min-height: 3.4rem;
+  text-align: left;
+}
+
+.pick .label {
+  display: grid;
+  min-width: 0;
+  font-size: 2.1rem;
+  line-height: 1.2;
+}
+
+.pick .label span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pick .label .remark {
+  font-size: 1.9rem;
+  white-space: normal;
+}
+
+.pick em {
+  flex: none;
+  color: var(--rw-gold-light);
+  font: 400 2.3rem/1 var(--rw-ornate);
+  white-space: nowrap;
+}
+
+#rows .group {
+  min-height: 1.4rem;
+  padding: 0;
+  background: none;
+}
+
+#rows .group::before {
+  display: none;
+}
+
+#order {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+#people {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 2.4rem;
+  width: 46rem;
+  max-height: 11.4rem;
+  margin-top: 1rem;
+  overflow: hidden;
+}
+
+#people .level {
+  width: 21rem;
+}
+
+#people .level span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#people .leader,
+#people em {
+  display: none;
+}
+
+.fields {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.fields .input {
+  width: 16rem;
+}
+
+.side-dial .sum {
+  height: 5.4rem;
+  color: var(--rw-gold-light);
+  font: 400 4.8rem/5.4rem var(--rw-ornate);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.side-dial .sum.long {
+  font-size: 3.4rem;
+}
+
+#gather {
+  --rw-dial-size: 24rem;
+  --rw-ink-inset: .8rem;
+  position: fixed;
+  left: 50%;
+  bottom: 9rem;
+  margin-left: -12rem;
+}
+
+#gather .progress {
+  fill: none;
+  stroke: var(--rw-gleam);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+
+.open #cauldron,
+.open #panel {
+  animation: gather 260ms var(--rw-soft) backwards;
+  animation-delay: calc(140ms * var(--rw-t));
+}
+
+@keyframes swirl {
+  to { transform: rotate(360deg); }
+}

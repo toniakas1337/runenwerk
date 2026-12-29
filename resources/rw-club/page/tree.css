@@ -1,0 +1,193 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#tree {
+  pointer-events: none;
+}
+
+.tree-head .page-title {
+  display: -webkit-box;
+  overflow: hidden;
+  margin-bottom: 0;
+  padding-bottom: 0;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.tree-head .page-head {
+  padding-bottom: 0;
+}
+
+#call-clock {
+  margin-top: .4rem;
+}
+
+.tree-foot {
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+  min-height: 4.8rem;
+  margin-top: auto;
+}
+
+.tree-foot .page-actions {
+  margin-top: 0;
+}
+
+.tree-foot p {
+  flex: 1;
+  line-height: 1.25;
+}
+
+.opening-place {
+  flex: 1;
+}
+
+.paths {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.path,
+.comet {
+  fill: none;
+  stroke: rgb(var(--rw-gold-rgb) / .3);
+  stroke-width: 1.4;
+}
+
+.path.won {
+  stroke: var(--rw-gold-light);
+  stroke-width: 2.4;
+}
+
+.path.live {
+  stroke: var(--rw-ember);
+  stroke-width: 2.4;
+}
+
+.comet {
+  stroke: var(--rw-gleam);
+  stroke-width: 3.4;
+  stroke-linecap: round;
+  stroke-dasharray: .08 1;
+  animation: run-along 2.2s linear infinite;
+}
+
+.round-name,
+.fighter {
+  position: absolute;
+  left: calc(var(--x) * 1rem);
+  top: calc(var(--y) * 1rem);
+  width: calc(var(--w) * 1rem);
+  padding: 0 .6rem 0 1rem;
+}
+
+.round-name {
+  color: var(--rw-paper-muted);
+  white-space: nowrap;
+}
+
+.fighter {
+  display: flex;
+  gap: .9rem;
+  padding-bottom: .4rem;
+  font: 400 2.3rem/1.1 var(--rw-ornate);
+  overflow-wrap: anywhere;
+  pointer-events: auto;
+  transform: translateY(-100%);
+}
+
+.crowded .fighter {
+  font: 400 var(--rw-small) / 1.08 var(--rw-text);
+}
+
+.fighter span {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.crowded .fighter.opening span {
+  -webkit-line-clamp: 2;
+}
+
+.round-name.first,
+.fighter.first {
+  padding-left: 0;
+}
+
+.fighter .hue {
+  width: .8rem;
+  height: .8rem;
+  margin: .75rem 0 0 .1rem;
+}
+
+.fighter.won {
+  color: var(--rw-gold-light);
+}
+
+.fighter.live,
+.fighter .clock {
+  color: var(--rw-ember);
+  font-variant-numeric: tabular-nums;
+}
+
+.fighter.lost,
+.fighter .bye {
+  color: rgb(var(--rw-paper-muted-rgb) / .72);
+}
+
+.fighter.lost {
+  text-decoration: line-through;
+  text-decoration-color: rgb(var(--rw-ember-rgb) / .7);
+}
+
+.fighter.lost .hue {
+  opacity: .5;
+}
+
+.fighter.mine {
+  background: rgb(var(--rw-gold-rgb) / .12);
+}
+
+#crown {
+  position: absolute;
+  left: 65rem;
+  top: calc(var(--y) * 1rem);
+  width: 8rem;
+  height: 8rem;
+  margin: -4rem 0 0 -4rem;
+}
+
+#crown svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.wands path {
+  fill: none;
+  stroke: var(--rw-gold);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.wands.live path {
+  stroke: var(--rw-ember);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .comet {
+    display: none;
+  }
+}
+
+@keyframes run-along {
+  from { stroke-dashoffset: .08; }
+  to { stroke-dashoffset: -1; }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/crests.css" />
+    <link rel="stylesheet" href="pause.css" />
+    <link rel="stylesheet" href="envelope.css" />
+  </head>
+  <body>
+    <main class="stage" id="pause" data-t-aria-label="title" hidden>
+      <div id="desk">
+        <section id="envelope">
+          <p id="full-name"></p>
+          <p id="address"></p>
+          <p id="whereabouts"></p>
+          <p id="online"></p>
+          <div id="stamp"></div>
+          <svg id="postmark" viewBox="0 0 430 170" aria-hidden="true">
+            <path d="M8 50q22 -14 44 0t44 0t44 0t44 0t44 0M8 78q22 -14 44 0t44 0t44 0t44 0t44 0M8 106q22 -14 44 0t44 0t44 0t44 0t44 0" />
+            <circle cx="336" cy="84" r="76" />
+            <circle class="thin" cx="336" cy="84" r="54" />
+            <text x="336" y="96"></text>
+          </svg>
+        </section>
+        <section id="slip">
+          <p id="restart"></p>
+          <p id="lesson"></p>
+          <p id="purse"></p>
+        </section>
+        <section id="letter">
+          <img id="logo" src="art/logo.webp" alt="" />
+          <p id="dateline"></p>
+          <h1 id="greeting"></h1>
+          <p id="question" data-t="question"></p>
+          <nav id="list"></nav>
+          <figure id="wash">
+            <img id="picture" alt="" />
+            <figcaption id="about" aria-live="polite"></figcaption>
+          </figure>
+          <p id="postscript" data-t="postscript"></p>
+          <button class="choice" id="resume" data-id="resume" type="button">
+            <span class="name" data-t="resume.name"></span>
+            <img src="art/seal.webp" alt="" />
+          </button>
+        </section>
+        <section id="note" role="alertdialog" aria-labelledby="note-title" aria-describedby="note-text" hidden>
+          <h2 id="note-title" data-t="quit.title"></h2>
+          <p id="note-text" data-t="quit.text"></p>
+          <button class="choice" data-id="stay" type="button"><span class="name" data-t="quit.stay"></span></button>
+          <button class="choice" data-id="leave" type="button"><span class="name" data-t="quit.leave"></span></button>
+        </section>
+        <div id="pen" aria-hidden="true">
+          <svg id="rule" viewBox="0 0 100 10"><path /></svg>
+          <img id="quill" src="art/quill.webp" alt="" />
+        </div>
+      </div>
+    </main>
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/crests.js"></script>
+    <script src="motifs.js"></script>
+    <script src="live.js"></script>
+    <script src="letter.js"></script>
+    <script src="pause.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

@@ -1,0 +1,101 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.figure {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+
+.figure-line {
+  fill: none;
+  stroke: rgb(var(--rw-gold-rgb) / .2);
+  stroke-width: 1;
+  stroke-dasharray: 2 4;
+  transition: stroke 700ms;
+}
+
+.figure-line.lit {
+  stroke: var(--rw-house-light);
+  stroke-width: 1.5;
+  stroke-dasharray: none;
+}
+
+.figure-star circle {
+  fill: var(--rw-book-page);
+  stroke: rgb(var(--rw-gold-rgb) / .5);
+  stroke-width: 1;
+}
+
+.figure-star path {
+  fill: #fff;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scale(0);
+  transition: opacity 400ms, transform 700ms var(--rw-spring);
+}
+
+.figure-star.lit circle {
+  fill: var(--rw-house);
+  stroke: var(--rw-house-light);
+}
+
+.figure-star.lit path {
+  opacity: 1;
+  transform: none;
+}
+
+.figure.whole {
+  filter: drop-shadow(0 0 .8rem rgb(var(--rw-house-rgb) / .9));
+}
+
+#sky {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0;
+}
+
+#sky .figure {
+  flex: 0 1 auto;
+  min-height: 0;
+}
+
+.sky-count {
+  display: flex;
+  flex: none;
+  align-items: baseline;
+  gap: 1.4rem;
+  margin: 2rem 0 1.4rem;
+}
+
+.sky-count strong {
+  color: var(--rw-gleam);
+  font: 400 3.6rem/1.15 var(--rw-ornate);
+}
+
+#others,
+#all-houses {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.4rem;
+}
+
+#all-houses {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4rem 3.4rem;
+}
+
+.small-sky .figure-line,
+.small-sky .figure-star circle {
+  stroke-width: 2;
+}
+
+.small-sky .entry-name {
+  margin-top: .8rem;
+}
+
+.small-sky .remark {
+  display: block;
+}

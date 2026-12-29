@@ -1,0 +1,52 @@
+{
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "noCharacter": "Wähle zuerst eine Figur.",
+  "none": "Deine Figur hat noch keinen Beruf. Berufe vergibt das Team, frag per Ticket im Discord nach.",
+  "gradeFallback": "Stufe {grade}",
+  "position": {
+    "onDuty": "{job}: {grade}, im Dienst. Mit /duty {id} meldest du dich an und ab.",
+    "offDuty": "{job}: {grade}, nicht im Dienst. Mit /duty {id} meldest du dich an und ab."
+  },
+  "duty": {
+    "unknownJob": "Diesen Beruf hat deine Figur nicht. /job zeigt, was sie hat.",
+    "noJob": "Deine Figur hat noch keinen Beruf.",
+    "on": "Du bist jetzt als {job} im Dienst. Gehalt gibt es nur für Zeit im Dienst.",
+    "off": "Du bist als {job} nicht mehr im Dienst."
+  },
+  "assign": {
+    "forbidden": "Berufe vergibt das Team. /job ohne Zusatz zeigt deine eigenen.",
+    "usage": "So geht es: /job <me, Name oder #Nummer> <{jobs}> <Stufe oder off>",
+    "grades": "Stufen bei {job}: {grades}",
+    "notHeld": "{name} hat diesen Beruf nicht.",
+    "hired": "{name} ist jetzt {job} ({grade}).",
+    "dismissed": "{name} ist nicht mehr {job}.",
+    "hiredTarget": "Deine Figur {name} ist jetzt {job} ({grade}).",
+    "dismissedTarget": "Deine Figur {name} ist nicht mehr {job}."
+  },
+  "paid": {
+    "one": "Dein Gehalt ist da: {count} Galleone liegt auf deinem Konto.",
+    "other": "Dein Gehalt ist da: {count} Galleonen liegen auf deinem Konto."
+  },
+  "jobs": {
+    "teacher": {
+      "name": "Lehrkraft",
+      "grades": { "0": "Lehrkraft", "10": "Schulleitung" }
+    },
+    "healer": {
+      "name": "Heiler",
+      "grades": { "0": "Heiler in Ausbildung", "5": "Heiler", "10": "Oberheiler" }
+    },
+    "alchemist": {
+      "name": "Alchemist",
+      "grades": { "0": "Lehrling", "5": "Alchemist", "10": "Meister" }
+    },
+    "innkeeper": {
+      "name": "Wirt",
+      "grades": { "0": "Aushilfe", "5": "Schankkraft", "10": "Wirt" }
+    },
+    "caretaker": {
+      "name": "Hausmeister",
+      "grades": { "0": "Aushilfe des Hausmeisters", "5": "Hausmeister", "10": "Schlossverwalter" }
+    }
+  }
+}

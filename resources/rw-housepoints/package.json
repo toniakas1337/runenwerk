@@ -1,0 +1,18 @@
+{
+  "name": "rw-housepoints",
+  "version": "0.3.0",
+  "private": true,
+  "description": "House points in roleplay: teachers award and deduct, prefects deduct, the standings are visible to everyone.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "housepoints": ["award"] },
+    "requires": ["characters", "groups", "house", "permissions"],
+    "optional": []
+  }
+}

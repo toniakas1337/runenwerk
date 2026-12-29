@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/book.css" />
+    <link rel="stylesheet" href="pets.css" />
+    <link rel="stylesheet" href="shop.css" />
+  </head>
+  <body>
+    <main class="stage" id="den" data-t-aria-label="title" hidden>
+      <div class="book" id="book">
+        <section class="spread" data-spread="pet" data-t-aria-label="sections.pet" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" id="pet-name"></h2>
+              <p class="remark" id="pet-kind"></p>
+            </header>
+            <div id="bearing">
+              <svg id="medallion" viewBox="-108 -108 216 216" aria-hidden="true"></svg>
+              <div>
+                <p id="pet-state"></p>
+                <p id="pet-mood"></p>
+              </div>
+            </div>
+            <div class="page-actions">
+              <button class="button" id="company" type="button"></button>
+              <button class="button quiet" id="waiting" type="button"></button>
+            </div>
+            <div id="place">
+              <h3 class="page-sub" data-t="home.place"></h3>
+              <div id="places" role="radiogroup" data-t-aria-label="home.place"></div>
+            </div>
+            <div class="page-band">
+              <div class="page-actions">
+                <button class="button quiet" id="introduce" type="button" data-t="home.introduce"></button>
+                <button class="button quiet" id="rename" type="button" data-key="rename" data-t="home.rename"></button>
+              </div>
+              <p class="remark" id="rename-hint"></p>
+            </div>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="home.food"></h2>
+              <p class="remark" id="food-hint"></p>
+            </header>
+            <div class="page-scroll fills" id="food"></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="none" data-t-aria-label="sections.pet" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="home.none"></h2>
+            </header>
+            <p class="page-empty" data-t="home.noneHint"></p>
+            <svg class="portrait" id="paw" viewBox="-60 -60 120 120" aria-hidden="true"></svg>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="home.near"></h2>
+            </header>
+            <div class="page-scroll fills" id="strangers"></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="near" data-t-aria-label="sections.near" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="home.give"></h2>
+              <p class="remark" id="give-hint"></p>
+            </header>
+            <div class="page-scroll fills" id="people"></div>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="home.near"></h2>
+            </header>
+            <div class="page-scroll fills" id="animals"></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="shop" data-t-aria-label="title" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" id="shop-title"></h2>
+              <p class="remark" id="purse"></p>
+            </header>
+            <div class="page-scroll fills" id="goods"></div>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" id="good-name"></h2>
+              <p class="price" id="good-price"></p>
+            </header>
+            <div class="page-scroll fills">
+              <svg class="portrait" id="good-picture" viewBox="-60 -60 120 120" aria-hidden="true"></svg>
+              <div id="looks">
+                <button class="leaf-arrow back" id="look-back" type="button" data-t-aria-label="shop.lookBack"></button>
+                <p id="look" aria-live="polite"></p>
+                <button class="leaf-arrow forward" id="look-forward" type="button" data-t-aria-label="shop.lookForward"></button>
+              </div>
+              <p id="good-text"></p>
+              <p id="good-note"></p>
+              <div id="treats">
+                <div class="counter">
+                  <button class="amount-step" id="treat-less" type="button" data-t-aria-label="shop.less">−</button>
+                  <strong id="treat-count" aria-live="polite"></strong>
+                  <button class="amount-step" id="treat-more" type="button" data-t-aria-label="shop.more">+</button>
+                </div>
+                <p id="treat-price"></p>
+                <button class="button" id="treat-buy" type="button" data-t="shop.buy"></button>
+              </div>
+              <div id="adoption"></div>
+              <button class="button quiet" id="hand-back" type="button" data-key="hand-back" data-t="shop.handBackDo"></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="stalls" data-t-aria-label="staff.shops" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="staff.shops"></h2>
+            </header>
+            <div class="page-scroll fills" id="stall-list"></div>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" id="stall-name"></h2>
+              <p class="remark" id="stall-area"></p>
+            </header>
+            <p id="stall-hint"></p>
+            <div id="stall-new"></div>
+            <div class="page-actions" id="stall-old">
+              <button class="button quiet risky" id="stall-remove" type="button" data-key="stall-remove" data-t="staff.remove"></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="names" data-t-aria-label="staff.animals" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="staff.animals"></h2>
+              <p class="remark" data-t="staff.animalsHint"></p>
+              <label class="input wide"><span data-t="staff.search"></span><input id="search" maxlength="40" autocomplete="off" spellcheck="false" /></label>
+            </header>
+            <div class="page-scroll fills" id="name-list"></div>
+          </div>
+          <div class="page" id="name-sheet">
+            <header class="page-head">
+              <h2 class="page-title" id="animal-name"></h2>
+              <p class="remark" id="animal-owner"></p>
+            </header>
+            <p id="animal-hint"></p>
+            <div id="animal-form"></div>
+          </div>
+        </section>
+
+        <header class="book-foot"><h1 class="ornate" data-t="title"></h1></header>
+        <footer class="book-foot"><p id="hint" data-t="hint"></p><button class="button quiet" id="leave" type="button" data-t="close"></button></footer>
+      </div>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="kit/pages.js"></script>
+    <script src="kit/book.js"></script>
+    <script src="drawings.js"></script>
+    <script src="common.js"></script>
+    <script src="home.js"></script>
+    <script src="shop.js"></script>
+    <script src="staff.js"></script>
+    <script src="pets.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

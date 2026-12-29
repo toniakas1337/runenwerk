@@ -1,0 +1,297 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#wheel {
+  cursor: default;
+}
+
+#radial {
+  --rw-halo-width: 84rem;
+  --rw-halo-height: 84rem;
+  position: relative;
+  flex: none;
+  width: 60rem;
+  height: 60rem;
+}
+
+#ring .ground {
+  fill: rgb(var(--rw-ground-deep-rgb) / .93);
+}
+
+.track {
+  fill: none;
+}
+
+.quarter {
+  fill: rgb(var(--rw-wheel-quarter-rgb) / .6);
+  stroke: var(--rw-gold-deep);
+  stroke-width: 1;
+  transition: fill 160ms ease-out, stroke 160ms ease-out, transform 260ms var(--rw-spring);
+}
+
+.quarter.lit,
+.quarter-name.lit {
+  transform: translate(calc(var(--sx) * 1px), calc(var(--sy) * 1px));
+}
+
+.quarter.lit {
+  fill: rgb(var(--rw-ground-gleam-rgb) / .3);
+  stroke: var(--rw-gold-light);
+  stroke-width: 1.6;
+}
+
+.quarter-name {
+  fill: var(--rw-paper-muted);
+  font: 600 19px var(--rw-engraved);
+  letter-spacing: 1.6px;
+  transition: fill 160ms, transform 260ms var(--rw-spring);
+}
+
+.quarter-name.lit {
+  fill: var(--rw-gleam);
+}
+
+.wheel-thread {
+  fill: none;
+  stroke: rgb(var(--rw-gold-rgb) / .5);
+  stroke-width: 1;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  opacity: 0;
+}
+
+.wheel-thread.lit {
+  stroke-dashoffset: 0;
+  opacity: 1;
+  transition: stroke-dashoffset 320ms ease-out;
+}
+
+#wheel-runes {
+  transition: transform 520ms var(--rw-soft);
+  will-change: transform;
+}
+
+#needle {
+  will-change: transform;
+  transition: opacity 160ms;
+}
+
+#needle.resting {
+  opacity: 0;
+}
+
+#needle .tip {
+  fill: var(--rw-gleam);
+}
+
+#needle .gem {
+  fill: var(--rw-house-light);
+}
+
+#needle .gleam-arc {
+  fill: none;
+  stroke: var(--rw-gleam);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+#hub {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  width: 16.4rem;
+  height: 16.4rem;
+  margin: -8.2rem 0 0 -8.2rem;
+  border-radius: 50%;
+  text-align: center;
+}
+
+#hub-rune {
+  grid-area: 1 / 1;
+  width: 4.6rem;
+  height: 6rem;
+  overflow: visible;
+  opacity: 0;
+  transform: scale(.6);
+  transition: opacity 160ms, transform 260ms var(--rw-spring);
+}
+
+#hub-rune path {
+  fill: none;
+  stroke: var(--rw-gleam);
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#hub-text {
+  grid-area: 1 / 1;
+  max-width: 13rem;
+  color: var(--rw-paper-muted);
+  line-height: 1.15;
+  transition: opacity 160ms;
+}
+
+#hub.lit #hub-rune {
+  opacity: 1;
+  transform: none;
+}
+
+#hub.lit #hub-text {
+  opacity: 0;
+}
+
+#hub.chosen #hub-text {
+  color: var(--rw-gold-light);
+  font: italic 400 2.3rem/1.05 var(--rw-ornate);
+}
+
+#fans {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+}
+
+.fan {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  visibility: hidden;
+}
+
+.fan.lit {
+  visibility: visible;
+}
+
+#clouds .cloud {
+  left: calc(50% + 1rem);
+  top: calc(50% - 39rem);
+  width: 62rem;
+  height: 58rem;
+  opacity: 0;
+  transition: opacity 200ms;
+}
+
+#clouds .cloud.west {
+  left: calc(50% - 63rem);
+}
+
+#clouds .cloud.low {
+  top: calc(50% - 19rem);
+}
+
+#clouds .cloud.middle {
+  top: calc(50% - 29rem);
+}
+
+#clouds .cloud.lit {
+  opacity: 1;
+}
+
+.fan li {
+  position: absolute;
+  left: calc(var(--x) * .1rem);
+  top: calc(var(--y) * .1rem);
+  display: flex;
+  align-items: center;
+  width: 0;
+  height: 0;
+}
+
+.fan.west li {
+  flex-direction: row-reverse;
+}
+
+.choice {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  height: 4.4rem;
+  margin-left: -.5rem;
+  white-space: nowrap;
+  font-size: 2.2rem;
+  text-shadow: 0 0 .9rem #000, 0 .1rem .3rem #000;
+  transition: color 120ms;
+}
+
+.fan.west .choice {
+  flex-direction: row-reverse;
+  margin: 0 -.5rem 0 0;
+}
+
+.choice .twinkle {
+  transition: transform 220ms var(--rw-spring), box-shadow 220ms;
+}
+
+.choice span {
+  padding-bottom: .2rem;
+  background: linear-gradient(var(--rw-gold-light), var(--rw-gold-light)) no-repeat 0 100% / 0 var(--rw-hairline);
+  transition: background-size 220ms var(--rw-soft);
+}
+
+.fan.west .choice span {
+  background-position: 100% 100%;
+}
+
+.choice.on {
+  color: var(--rw-gleam);
+}
+
+.choice.on .twinkle {
+  box-shadow: 0 0 1.4rem .2rem rgb(var(--rw-gold-rgb) / .6);
+  transform: scale(1.9) rotate(45deg);
+}
+
+.choice.on span {
+  background-size: 100% var(--rw-hairline);
+}
+
+#wheel-notice,
+#wheel-hint {
+  position: absolute;
+  left: 50%;
+  width: 70rem;
+  margin-left: -35rem;
+  padding: .8rem 0;
+  background: radial-gradient(closest-side, rgb(var(--rw-ink-rgb) / .72), rgb(var(--rw-ink-rgb) / 0));
+  text-align: center;
+  text-shadow: 0 0 .8rem #000, 0 .1rem .3rem #000;
+}
+
+#wheel-notice {
+  bottom: calc(100% - 2.6rem);
+}
+
+#wheel-hint {
+  top: calc(100% - 2rem);
+}
+
+#radial.open #ring {
+  animation: emerge calc(380ms * var(--rw-t)) var(--rw-soft) both;
+}
+
+#radial.open #wheel-runes > svg {
+  animation: twist-in calc(700ms * var(--rw-t)) var(--rw-soft) both;
+}
+
+.fan.lit .twinkle {
+  animation: bud 260ms var(--rw-spring) backwards;
+  animation-delay: calc(var(--n) * 16ms);
+}
+
+.fan.lit .choice span {
+  --rw-from: -1.2rem;
+  animation: unfold 160ms var(--rw-soft) backwards;
+  animation-delay: calc(var(--n) * 16ms + 20ms);
+}
+
+.fan.lit.west .choice span {
+  --rw-from: 1.2rem;
+}

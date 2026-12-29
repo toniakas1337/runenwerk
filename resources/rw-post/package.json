@@ -1,0 +1,37 @@
+{
+  "name": "rw-post",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Owl post: letters between characters that an owl delivers after a while, howlers that shout themselves out, and a way to hand bad letters to the staff.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/post.css",
+      "page/sheet.css",
+      "page/lists.css",
+      "page/owl.js",
+      "page/sheet.js",
+      "page/mailbox.js",
+      "page/writing.js",
+      "page/review.js",
+      "page/post.js",
+      "page/preview.js",
+      "page/howler.html",
+      "page/howler.css",
+      "page/howler.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "post": ["registerCarrier"] },
+    "requires": ["characters", "db", "money", "notify"],
+    "optional": ["permissions", "downed"]
+  }
+}

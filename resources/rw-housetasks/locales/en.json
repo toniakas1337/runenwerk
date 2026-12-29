@@ -1,0 +1,252 @@
+{
+  "title": "Weekly task",
+  "failed": "That did not work. Try again in a moment.",
+  "notReady": "The weekly task is almost ready. Try again in a moment.",
+  "noCharacter": "Choose a character first.",
+  "tooFast": "One moment, that was too fast for us.",
+  "task": "This week's task: {title}. {text}",
+  "counted": {
+    "more": "That counts for “{title}”. {house} stands at {done} of {goal}.",
+    "dayFull": "That counts for “{title}”. {house} stands at {done} of {goal}. You have done enough for today, tomorrow you can add more.",
+    "weekFull": "That counts for “{title}”. {house} stands at {done} of {goal}. You cannot add more this week, now it is up to the others."
+  },
+  "reached": {
+    "one": "{house} has managed “{title}”. On {day} that brings {count} point. Do carry on, the house that gets furthest is rewarded once more.",
+    "other": "{house} has managed “{title}”. On {day} that brings {count} points. Do carry on, the house that gets furthest is rewarded once more."
+  },
+  "reachedPlain": "{house} has managed “{title}”. The count is on {day}.",
+  "closed": {
+    "reached": "“{title}” is over. Managed by: {houses}.",
+    "none": "“{title}” is over. No house managed all of it this time.",
+    "best": "Furthest of all: {houses}."
+  },
+  "result": {
+    "reachedPlain": "{house} managed “{title}” with {done} of {goal}.",
+    "missed": "“{title}” is over. {house} got to {done} of {goal}, not quite enough.",
+    "reached": {
+      "one": "{house} managed “{title}” and receives {count} point.",
+      "other": "{house} managed “{title}” and receives {count} points."
+    },
+    "best": {
+      "one": "{house} managed “{title}” and got furthest of all. That brings {count} point.",
+      "other": "{house} managed “{title}” and got furthest of all. That brings {count} points."
+    },
+    "onlyBest": {
+      "one": "{house} got to {done} of {goal} in “{title}”. No house got further, that brings {count} point.",
+      "other": "{house} got to {done} of {goal} in “{title}”. No house got further, that brings {count} points."
+    }
+  },
+  "rewards": {
+    "reason": "Weekly task: {title}"
+  },
+  "staff": {
+    "forbidden": "You cannot redraw the weekly task.",
+    "reason": "Add a reason of {min} to {max} characters.",
+    "changed": "Another task is running by now. Have another look.",
+    "noOther": "This task is not possible right now. Take another one.",
+    "redrawn": "The new task is running."
+  },
+  "chronicle": {
+    "first": "Helped with a weekly task of {house} for the first time: {title}.",
+    "reached": "Managed the weekly task with {house}: {title}.",
+    "best": "Got furthest of all houses in the weekly task with {house}: {title}."
+  },
+  "page": {
+    "title": "Weekly task",
+    "close": "Close",
+    "hint": "Esc closes the book",
+    "keep": "No, go back",
+    "unknown": "Unknown",
+    "member": "{name}, {house}",
+    "noHouse": "No house",
+    "amount": "{done} of {goal}",
+    "ways": {
+      "week": "Task",
+      "past": "Looking back",
+      "staff": "Staff"
+    },
+    "houses": {
+      "gryffindor": "Gryffindor",
+      "hufflepuff": "Hufflepuff",
+      "ravenclaw": "Ravenclaw",
+      "slytherin": "Slytherin"
+    },
+    "tasks": {
+      "lessons": {
+        "title": "No empty seats",
+        "text": "Go to your lessons and stay until the end."
+      },
+      "topics": {
+        "title": "One more thing learned",
+        "text": "Learn spells and topics you do not know yet."
+      },
+      "brewing": {
+        "title": "Light the cauldrons",
+        "text": "Brew potions. Any will do, as long as they turn out well."
+      },
+      "gathering": {
+        "title": "Back with full baskets",
+        "text": "Go outside and gather ingredients."
+      },
+      "duels": {
+        "title": "Bow, then wands up",
+        "text": "Fight duels. Whether you win or lose does not matter."
+      },
+      "evening": {
+        "title": "The duelling club calls",
+        "text": "Take part in the tournaments of the duelling club."
+      },
+      "letters": {
+        "title": "Ink on your fingers",
+        "text": "Write letters, and to as many different people as you can."
+      },
+      "reading": {
+        "title": "To the last page",
+        "text": "Read books in the library that you do not know yet."
+      },
+      "homework": {
+        "title": "Let the Ink Dry",
+        "text": "Read your chapters and hand in your homework before the week is over."
+      },
+      "meals": {
+        "title": "Everyone to the table",
+        "text": "Come to the meals in the Great Hall."
+      },
+      "pets": {
+        "title": "No empty bowls",
+        "text": "Look after your pets and feed them every day."
+      },
+      "journeys": {
+        "title": "Out of the castle",
+        "text": "Travel and see something new."
+      }
+    },
+    "units": {
+      "lesson": "lessons attended",
+      "topic": "topics learned",
+      "potion": "potions brewed",
+      "ingredient": "ingredients gathered",
+      "duel": "duels fought",
+      "evening": "tournaments joined",
+      "letter": "letters received",
+      "book": "books read",
+      "homework": "pieces of homework handed in",
+      "meal": "meals attended",
+      "pet": "pets fed",
+      "journey": "journeys made"
+    },
+    "rules": {
+      "lesson": "A lesson counts if you are there until the end.",
+      "topic": "Every new topic counts once, from a lesson or learned on your own.",
+      "potion": "Every finished potion counts.",
+      "ingredient": "Everything you gather outside yourself counts.",
+      "duel": "Only one duel with the same character counts this week, so keep looking for new opponents.",
+      "evening": "Every tournament you take part in counts once.",
+      "letter": "A letter counts once it has been opened, and only once per character this week.",
+      "book": "A book counts when you finish it for the first time.",
+      "homework": "Each piece of homework counts once, as soon as you hand it in.",
+      "meal": "Every meal counts once a day.",
+      "pet": "Every pet counts once a day.",
+      "journey": "Every destination counts once a day."
+    },
+    "stages": {
+      "none": "Nothing done yet",
+      "begun": "Has started",
+      "half": "About halfway",
+      "near": "Almost there",
+      "done": "At the goal"
+    },
+    "week": {
+      "noneTitle": "No task yet",
+      "none": "As soon as the next task is set, you will find it here.",
+      "until": "Until {time}",
+      "over": "Time is up, the count is about to start.",
+      "goalPoints": {
+        "one": "A house that manages the task receives {count} point.",
+        "other": "A house that manages the task receives {count} points."
+      },
+      "bestPoints": {
+        "one": "The house that gets furthest receives {count} more point.",
+        "other": "The house that gets furthest receives {count} more points."
+      },
+      "share": "Your share",
+      "today": "Today",
+      "whole": "This week",
+      "exempt": "This task belongs to the students. What you do yourself does not count.",
+      "helpers": "Who has helped",
+      "nobody": "Nobody so far. Make a start.",
+      "others": "How far the others are",
+      "houses": "The four houses",
+      "guest": "You belong to no house and only see how far the four are."
+    },
+    "past": {
+      "title": "Earlier tasks",
+      "none": "Nothing here yet. After the first week you will find the outcome here.",
+      "span": "{from} to {to}",
+      "best": "In front: {houses}",
+      "noBest": "No house got far enough",
+      "house": "House",
+      "done": "Standing",
+      "points": "Points",
+      "reached": "managed",
+      "furthest": "in front",
+      "unit": "What counted: {unit}.",
+      "share": "Your share: {amount}",
+      "noShare": "You were not part of this task."
+    },
+    "staff": {
+      "title": "This week",
+      "running": "“{title}” is running.",
+      "nothing": "No task is running.",
+      "house": "House",
+      "heads": "Active",
+      "done": "Standing",
+      "redrawnTitle": "Redrawn lately",
+      "redrawnBy": "{date}, {name}: {reason}",
+      "reason": "Why should it be another task?",
+      "reasonHint": "The reason is kept on record",
+      "reasonShort": {
+        "one": "Write at least {count} character.",
+        "other": "Write at least {count} characters."
+      },
+      "redraw": "Redraw",
+      "entry": "Counts {unit}. {state}",
+      "choose": "Which task comes next?",
+      "chooseHint": "Choose one or leave it to the lot.",
+      "lot": "The lot decides",
+      "lotHint": "It draws what has not come up for a while",
+      "ask": "A new task?",
+      "askText": "“{title}” ends at once. What the houses did for it no longer counts, and there are no points.",
+      "nextTask": "From now on “{next}” is running, until {time}.",
+      "nextLot": "The lot draws a new task at once, it runs until {time}.",
+      "yes": "Yes, redraw"
+    },
+    "states": {
+      "open": "Can be drawn.",
+      "recent": "Came up recently.",
+      "quiet": "Has not happened in the game for long, the lot leaves it out.",
+      "running": "Running now.",
+      "awaited": "The game does not report this yet.",
+      "missing": "The module for it is not running."
+    },
+    "preview": {
+      "leader": "Ambrose Thistlewood",
+      "reason": "The fireplace in the village has not been set up yet.",
+      "redrawn": "The new task is running.",
+      "longTitle": "Keep the greenhouses warm until the frost has passed again",
+      "longText": "The greenhouses are short of everything, and winter comes earlier than usual. Brew what you can, and tell those you never see in the dungeons.",
+      "names": {
+        "n0": "Elspeth Marlowe",
+        "n1": "Tobias Finch",
+        "n2": "Rosalind Ashcombe",
+        "n3": "Imogen Blackwood",
+        "n4": "Cassius Greenhalgh",
+        "n5": "Beatrix Penhallow",
+        "n6": "Linus Fairweather",
+        "n7": "Ottilie von Rabenau",
+        "n8": "Bartholomew Montgomery-Featherstone",
+        "n9": "Hester Quill"
+      }
+    }
+  }
+}

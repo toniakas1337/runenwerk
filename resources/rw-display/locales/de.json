@@ -1,0 +1,128 @@
+{
+  "title": "Warenmodelle",
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "tooFast": "Nicht so hastig. Einen Moment noch.",
+  "notAllowed": "Die Warenmodelle legt nur die Projektleitung fest.",
+  "badModel": "Mit diesen Angaben kann das Spiel nichts anfangen. Prüfe Modell, Größe und Höhe.",
+  "unknownGood": "Diese Ware gibt es in keinem Laden mehr.",
+  "saved": "{name} hat jetzt dieses Modell.",
+  "reset": "{name} ist wieder auf unsere Vorgabe gestellt.",
+  "setup": {
+    "desk": {
+      "group": "Im Dorf und im Schloss",
+      "name": "Warenmodelle",
+      "about": "Hier legst du fest, welcher Gegenstand des Spiels im Laden für welche Ware schwebt."
+    }
+  },
+  "page": {
+    "stage": {
+      "title": "Einkaufen",
+      "coins": {
+        "one": "{amount} Galleone",
+        "other": "{amount} Galleonen"
+      },
+      "free": "kostet nichts",
+      "total": "{amount} Stück für {coins}",
+      "payout": "Du bekommst {coins}",
+      "left": {
+        "one": "nur noch eins da",
+        "other": "noch {amount} da"
+      },
+      "pieces": {
+        "one": "1 Stück",
+        "other": "{amount} Stück"
+      },
+      "soldOut": "Ausverkauft",
+      "missing": {
+        "one": "Dir fehlt noch eine Galleone.",
+        "other": "Dir fehlen noch {amount} Galleonen."
+      },
+      "fromAccount": "Dein Beutel reicht nicht, bezahlt wird vom Konto.",
+      "pouch": "{coins} im Beutel",
+      "account": "{coins} auf dem Konto",
+      "buy": "Kaufen",
+      "take": "Nehmen",
+      "sure": "Ja, wirklich",
+      "look": "Aussehen {number} von {count}",
+      "lookBack": "Voriges Aussehen",
+      "lookForward": "Nächstes Aussehen",
+      "less": "Weniger",
+      "more": "Mehr",
+      "pages": "Seite {page} von {pages}",
+      "pageBack": "Vorige Seite",
+      "pageForward": "Nächste Seite",
+      "keys": {
+        "move": "A D",
+        "buy": "Enter",
+        "amount": "+ −",
+        "look": "Q E",
+        "way": "Tab",
+        "page": "Bild ↑↓",
+        "leave": "Esc"
+      },
+      "hints": {
+        "move": "Auswählen",
+        "buy": "Kaufen",
+        "amount": "Menge",
+        "look": "Aussehen",
+        "way": "Hier oder zum Mitnehmen",
+        "page": "Blättern",
+        "leave": "Weggehen"
+      }
+    },
+    "models": {
+      "title": "Warenmodelle",
+      "close": "Schließen",
+      "hint": "Esc schließt das Buch",
+      "goods": "Waren",
+      "goodsHint": "Such dir eine Ware aus. Ihr Modell schwebt dann links neben dem Buch.",
+      "search": "Ware suchen",
+      "noGoods": "Dazu gibt es keine Ware.",
+      "origins": {
+        "own": "von euch gewählt",
+        "preset": "unsere Vorgabe",
+        "none": "noch kein Modell"
+      },
+      "choose": "Links wählst du eine Ware aus.",
+      "none": "Noch kein Modell. Im Laden schwebt solange das Ersatzmodell.",
+      "change": "Modell aussuchen",
+      "size": "Größe",
+      "turn": "Drehung",
+      "lift": "Höhe",
+      "percent": "{amount} %",
+      "degrees": "{amount}°",
+      "centimetres": "{amount} cm",
+      "smaller": "{name} verringern",
+      "bigger": "{name} erhöhen",
+      "save": "Speichern",
+      "reset": "Zurück zur Vorgabe",
+      "back": "Zurück zur Ware",
+      "sources": {
+        "catalogue": "Katalog",
+        "near": "In der Nähe",
+        "path": "Pfad"
+      },
+      "find": "Modell suchen",
+      "findHint": "Die Namen kommen aus dem Spiel und sind englisch, zum Beispiel Book oder Pot.",
+      "reading": "Der Katalog wird gelesen.",
+      "found": {
+        "one": "Ein Modell",
+        "other": "{count} Modelle"
+      },
+      "nothing": "Dazu gibt es kein Modell.",
+      "nearHint": "Das alles steht im Umkreis von 15 Metern. Ganz oben ist das, worauf du beim Öffnen geschaut hast.",
+      "nearNothing": "Hier steht nichts, was wir nehmen können.",
+      "aimed": "Darauf hast du geschaut",
+      "metres": {
+        "one": "{count} Meter entfernt",
+        "other": "{count} Meter entfernt"
+      },
+      "pathLabel": "Pfad im Spiel",
+      "pathHint": "Der Pfad fängt mit /Game/ an und endet auf den Namen des Modells, zum Beispiel /Game/Ordner/Name.Name.",
+      "pathBad": "So sieht kein Pfad im Spiel aus.",
+      "try": "Ansehen",
+      "notShown": "Das Spiel kann dieses Modell nicht zeigen. Nimm ein anderes.",
+      "noRoom": "Hier ist kein Platz für die Vorschau. Stell dich freier hin und öffne das Buch noch einmal."
+    }
+  }
+}

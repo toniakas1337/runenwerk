@@ -1,0 +1,34 @@
+{
+  "name": "rw-pets",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A pet for every character: bought at a pet shop, carried on the shoulder or walking alongside, fed now and then, and an owl that takes the post.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "client/display.js",
+      "page/index.html",
+      "page/pets.css",
+      "page/shop.css",
+      "page/drawings.js",
+      "page/common.js",
+      "page/home.js",
+      "page/shop.js",
+      "page/staff.js",
+      "page/pets.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters", "db", "notify", "inventory", "money", "world"],
+    "optional": ["permissions", "post", "downed", "school", "chronicle", "display"]
+  }
+}

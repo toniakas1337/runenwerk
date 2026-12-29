@@ -1,0 +1,353 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+@import "theme.css";
+
+@font-face {
+    font-family: "IM Fell English";
+    src: url("fonts/im-fell-english-latin-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "IM Fell English";
+    src: url("fonts/im-fell-english-latin-400-italic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Cinzel";
+    src: url("fonts/cinzel-latin-wght-normal.woff2") format("woff2");
+    font-weight: 400 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Numerals";
+    src: url("fonts/alegreya-sans-latin-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+    font-feature-settings: "lnum";
+    size-adjust: 104%;
+    unicode-range: U+0030-0039;
+}
+
+@font-face {
+    font-family: "Alegreya Sans";
+    src: url("fonts/alegreya-sans-latin-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Alegreya Sans";
+    src: url("fonts/alegreya-sans-latin-700-normal.woff2") format("woff2");
+    font-weight: 700;
+    font-display: swap;
+}
+
+:root {
+    color-scheme: dark;
+
+    --rw-stage-height: 100;
+    --rw-stage-width: 134;
+
+    --rw-ornate: "Numerals", "IM Fell English", "Times New Roman", serif;
+    --rw-engraved: "Cinzel", "Times New Roman", serif;
+    --rw-text: "Alegreya Sans", "Segoe UI", sans-serif;
+    --rw-small: 1.9rem;
+
+    --rw-soft: cubic-bezier(.2, .75, .2, 1);
+    --rw-spring: cubic-bezier(.3, 1.5, .5, 1);
+    --rw-hairline: max(1px, .1rem);
+    --rw-t: 1;
+}
+
+[data-intro="short"] {
+    --rw-t: .42;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: min(calc(100vh / var(--rw-stage-height)), calc(100vw / var(--rw-stage-width)));
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    background: transparent;
+    color: var(--rw-paper);
+    font: 400 var(--rw-small) / 1.3 var(--rw-text);
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+figure {
+    margin: 0;
+    padding: 0;
+    font-weight: 400;
+    list-style: none;
+}
+
+button,
+input,
+textarea,
+select {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:focus-visible,
+[tabindex]:focus-visible {
+    outline: .2rem solid var(--rw-gold-light);
+    outline-offset: .5rem;
+}
+
+::selection {
+    background: var(--rw-gold-light);
+    color: var(--rw-ink);
+}
+
+.stage {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: grid;
+    place-items: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+.halo {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: var(--rw-halo-width, 156rem);
+    height: var(--rw-halo-height, 112rem);
+    margin: calc(var(--rw-halo-height, 112rem) / -2) 0 0 calc(var(--rw-halo-width, 156rem) / -2);
+    background: radial-gradient(closest-side, rgb(var(--rw-ink-rgb) / .66) 0, rgb(var(--rw-ink-rgb) / .6) 56%, rgb(var(--rw-ink-rgb) / .3) 76%, rgb(var(--rw-ink-rgb) / 0) 100%);
+    pointer-events: none;
+}
+
+.ink {
+    position: absolute;
+    top: var(--rw-ink-inset, 1rem);
+    right: var(--rw-ink-inset, 1rem);
+    bottom: var(--rw-ink-inset, 1rem);
+    left: var(--rw-ink-inset, 1rem);
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 32% 24%, rgb(var(--rw-house-rgb) / .2), transparent 46%),
+        radial-gradient(circle at 72% 80%, rgb(var(--rw-ground-gleam-rgb) / .1), transparent 42%),
+        radial-gradient(circle, rgb(var(--rw-ground-rgb) / .96) 0, rgb(var(--rw-ground-deep-rgb) / .94) 68%, rgb(var(--rw-ink-rgb) / .9) 100%);
+    box-shadow: 0 0 7rem rgb(0 0 0 / .65), inset 0 0 9rem rgb(0 0 0 / .5);
+}
+
+.cloud {
+    position: absolute;
+    background: radial-gradient(closest-side, rgb(var(--rw-ink-rgb) / .86) 0, rgb(var(--rw-ink-rgb) / .7) 50%, rgb(var(--rw-ink-rgb) / 0) 100%);
+    pointer-events: none;
+}
+
+.layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+}
+
+.layer > svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.stroke {
+    fill: none;
+    stroke: var(--rw-gold);
+    stroke-width: 1;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+}
+
+.stroke.strong {
+    stroke: var(--rw-gold-light);
+    stroke-width: 2;
+}
+
+.ticks {
+    fill: none;
+    stroke: var(--rw-gold);
+    stroke-width: .8;
+}
+
+.glint {
+    fill: var(--rw-gold-light);
+}
+
+.rune path {
+    fill: none;
+    stroke: var(--rw-rune);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.twinkle {
+    position: relative;
+    flex: none;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--rw-glint) 0, var(--rw-gold-light) 40%, rgb(var(--rw-gold-rgb) / 0) 74%);
+}
+
+.twinkle::before,
+.twinkle::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 2.8rem;
+    height: var(--rw-hairline);
+    margin: calc(var(--rw-hairline) / -2) 0 0 -1.4rem;
+    background: linear-gradient(90deg, transparent, rgb(var(--rw-gold-rgb) / .85), transparent);
+}
+
+.twinkle::after {
+    transform: rotate(90deg);
+}
+
+.flare {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 26rem;
+    height: 26rem;
+    margin: -13rem 0 0 -13rem;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgb(var(--rw-flare-rgb) / .95) 0, rgb(var(--rw-gold-rgb) / .5) 10%, rgb(var(--rw-gold-rgb) / .12) 34%, transparent 64%);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.sparks {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 40;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+}
+
+.open > .halo {
+    animation: fade-in calc(400ms * var(--rw-t)) ease-out both;
+}
+
+.open > .ink {
+    animation: emerge calc(430ms * var(--rw-t)) var(--rw-soft) both;
+}
+
+.open > .flare {
+    animation: ignite calc(620ms * var(--rw-t)) ease-out both;
+}
+
+.open .stroke {
+    animation: draw calc(600ms * var(--rw-t)) var(--rw-soft) both;
+    animation-delay: calc(var(--i, 0) * 80ms * var(--rw-t));
+}
+
+.open .ticks,
+.open .glint {
+    animation: fade-in calc(340ms * var(--rw-t)) ease-out both;
+    animation-delay: calc(280ms * var(--rw-t));
+}
+
+.open .part {
+    animation: gather 240ms var(--rw-soft) backwards;
+    animation-delay: calc((100ms + var(--n, 0) * 26ms) * var(--rw-t));
+}
+
+@keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes draw {
+    from { stroke-dashoffset: 1; }
+    to { stroke-dashoffset: 0; }
+}
+
+@keyframes emerge {
+    from { transform: scale(.06); opacity: 0; }
+    55% { opacity: 1; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes ignite {
+    0% { transform: scale(.02); opacity: 1; }
+    30% { transform: scale(.55); opacity: .9; }
+    100% { transform: scale(1.7); opacity: 0; }
+}
+
+@keyframes bud {
+    from { transform: scale(0); opacity: 0; }
+    55% { transform: scale(2.1); opacity: 1; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes gather {
+    from { transform: scale(.95); opacity: 0; }
+}
+
+@keyframes unfold {
+    from { transform: translateX(var(--rw-from, 0)); opacity: 0; }
+}
+
+@keyframes twist-in {
+    from { transform: rotate(-70deg); opacity: 0; }
+    35% { opacity: 1; }
+    to { transform: rotate(0deg); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 1ms !important;
+        animation-delay: 0ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 1ms !important;
+    }
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/book.css" />
+    <link rel="stylesheet" href="books.css" />
+    <link rel="stylesheet" href="sheet.css" />
+  </head>
+  <body>
+    <main class="stage" id="hall" data-t-aria-label="title" hidden>
+      <div class="book" id="book">
+        <section class="spread" data-spread="list">
+          <div class="page">
+            <div id="list-head"></div>
+            <div class="choice-row" id="classes" data-t-aria-label="books.classes" role="group"></div>
+            <div class="page-scroll fills" id="titles"></div>
+          </div>
+          <div class="page" id="chosen">
+            <div id="chosen-head"></div>
+            <p id="chosen-about"></p>
+            <div class="page-scroll fills" id="chapters"></div>
+            <p class="remark" id="chosen-place"></p>
+            <div class="page-actions" id="chosen-actions">
+              <button class="button" id="open-book" type="button"></button>
+            </div>
+          </div>
+          <div class="page" id="nothing-chosen" hidden></div>
+        </section>
+        <section class="spread" data-spread="sheet" hidden>
+          <div id="sheet">
+            <article id="flow">
+              <header id="chapter-head">
+                <p class="caption" id="chapter-number"></p>
+                <h2 class="page-title" id="chapter-title"></h2>
+              </header>
+              <div id="chapter-text"></div>
+              <footer id="chapter-end">
+                <i class="divider"></i>
+                <p id="chapter-state" role="status"></p>
+                <button class="button quiet" id="chapter-next" type="button"></button>
+              </footer>
+            </article>
+          </div>
+        </section>
+        <header class="book-foot">
+          <h1 class="ornate" id="foot-title"></h1>
+          <button class="button quiet" id="contents" type="button" data-t="books.contents"></button>
+        </header>
+        <footer class="book-foot">
+          <p id="foot-note"></p>
+          <div id="leaf-turner">
+            <button class="leaf-arrow back" id="leaf-back" type="button" data-t-aria-label="books.back"></button>
+            <button class="leaf-arrow forward" id="leaf-forward" type="button" data-t-aria-label="books.forward"></button>
+          </div>
+          <button class="button quiet" id="close" type="button" data-t="close"></button>
+        </footer>
+      </div>
+    </main>
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="kit/pages.js"></script>
+    <script src="kit/book.js"></script>
+    <script src="list.js"></script>
+    <script src="sheet.js"></script>
+    <script src="books.js"></script>
+    <script src="booksamples.js"></script>
+  </body>
+</html>

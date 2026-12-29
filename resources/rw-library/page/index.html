@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="library.css" />
+    <link rel="stylesheet" href="tome.css" />
+    <link rel="stylesheet" href="trial.css" />
+    <link rel="stylesheet" href="staff.css" />
+  </head>
+  <body>
+    <main class="stage" id="library" hidden>
+      <div id="case" hidden>
+        <div class="halo"></div>
+        <svg class="layer" id="case-frame" viewBox="0 0 1500 900" aria-hidden="true"></svg>
+        <div class="flare"></div>
+        <h1 class="ornate part" id="case-title"></h1>
+        <div id="boards"></div>
+        <svg class="layer" id="chains" viewBox="0 0 1500 900" aria-hidden="true"></svg>
+        <p class="remark" id="case-note"></p>
+        <aside id="slip">
+          <p class="caption" id="slip-step"></p>
+          <h2 class="ornate" id="slip-title"></h2>
+          <p class="told" id="slip-about"></p>
+          <div class="divider"></div>
+          <div id="slip-nights" aria-hidden="true"></div>
+          <p id="slip-progress"></p>
+          <p class="remark" id="slip-teaches"></p>
+          <button class="button" id="take-out" type="button"></button>
+          <p class="sentence" id="slip-reason"></p>
+        </aside>
+      </div>
+
+      <div id="tome" hidden>
+        <div class="halo"></div>
+        <svg class="layer" id="binding" viewBox="0 0 1500 900" aria-hidden="true"></svg>
+        <div class="flare"></div>
+
+        <section class="leaf-left" data-for="book">
+          <svg class="sigil" id="book-sigil" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+          <h1 class="ornate" id="book-title"></h1>
+          <p class="told" id="book-about"></p>
+          <p class="remark" id="book-known" data-t="tome.isDone"></p>
+        </section>
+        <section class="leaf-right" data-for="book">
+          <div class="scroll" id="book-text"></div>
+          <button class="button" id="finish" type="button"></button>
+        </section>
+
+        <section class="leaf-left" data-for="sitting">
+          <p class="caption" id="sitting-night"></p>
+          <h1 class="ornate" id="sitting-title"></h1>
+          <div class="divider"></div>
+          <p id="passage"></p>
+        </section>
+        <section class="leaf-right" data-for="sitting">
+          <h2 class="ornate" id="trial-title"></h2>
+          <p id="trial-hint"></p>
+          <div id="trial">
+            <svg class="layer" viewBox="-250 -250 500 500" aria-hidden="true"></svg>
+            <div id="stones"></div>
+          </div>
+          <p class="remark" id="trial-note" role="status"></p>
+        </section>
+        <section class="leaf-right" id="outcome" data-for="outcome">
+          <svg class="sigil" id="outcome-sigil" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+          <h2 class="ornate" id="outcome-title"></h2>
+          <p class="told" id="outcome-text"></p>
+        </section>
+
+        <section class="leaf-left" data-for="list">
+          <h1 class="ornate" data-t="list.forbidden"></h1>
+          <p class="remark" data-t="list.remark"></p>
+          <ul class="rows scroll" id="list-forbidden"></ul>
+          <p class="sentence" id="list-no-forbidden" data-t="list.noneForbidden"></p>
+        </section>
+        <section class="leaf-right" data-for="list">
+          <h2 class="ornate" data-t="list.open"></h2>
+          <ul class="rows scroll" id="list-open"></ul>
+          <p class="sentence" id="list-no-open" data-t="list.noneOpen"></p>
+        </section>
+
+        <section class="leaf-left" data-for="staff">
+          <div id="chapters">
+            <button class="button quiet" id="to-shelves" type="button" data-t="staff.shelves"></button>
+            <button class="button quiet" id="to-readers" type="button" data-t="staff.readers"></button>
+          </div>
+          <ul class="rows scroll" id="shelf-rows"></ul>
+          <p class="sentence" id="no-shelves" data-t="staff.noShelves"></p>
+          <form id="new-shelf" novalidate>
+            <h2 class="ornate" data-t="staff.newShelf"></h2>
+            <p class="remark" data-t="staff.newRemark"></p>
+            <label class="input wide" id="field-title"><span data-t="staff.name"></span><input id="shelf-title" maxlength="40" autocomplete="off" spellcheck="false" /></label>
+            <div id="kinds" role="radiogroup" data-t-aria-label="staff.newShelf"></div>
+            <button class="button" type="submit" data-t="staff.create"></button>
+          </form>
+          <p class="told" id="readers-remark" data-t="staff.readersRemark"></p>
+        </section>
+        <section class="leaf-right" data-for="staff">
+          <h2 class="ornate" id="staff-title"></h2>
+          <p class="remark" id="staff-remark"></p>
+          <div class="scroll" id="staff-rows"></div>
+          <p class="sentence" id="no-readers" data-t="staff.noReaders"></p>
+          <button class="button quiet" id="remove-shelf" type="button"></button>
+        </section>
+      </div>
+
+      <footer id="footer">
+        <button class="button quiet" id="back" type="button" data-t="back"></button>
+        <kbd>Esc</kbd>
+        <button class="button quiet" id="leave" type="button" data-t="close"></button>
+      </footer>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="preview.js"></script>
+    <script src="frame.js"></script>
+    <script src="shelf.js"></script>
+    <script src="tome.js"></script>
+    <script src="trial.js"></script>
+    <script src="staff.js"></script>
+    <script src="library.js"></script>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.ledger {
+  scrollbar-gutter: stable;
+}
+
+.columns {
+  flex: none;
+  display: flex;
+  gap: 1.2rem;
+  margin: 0 -1.6rem 0 -1rem;
+  padding: 0 1.6rem .6rem 1.2rem;
+  overflow: hidden;
+  color: var(--rw-paper-muted);
+  line-height: 1.25;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+}
+
+.columns span {
+  flex: none;
+  width: 10.4rem;
+  text-align: right;
+}
+
+.columns span:first-child {
+  flex: 1;
+  text-align: left;
+}
+
+.ledger .entry-value {
+  width: 10.4rem;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.ledger .page-empty {
+  padding-top: .6rem;
+}
+
+.bill-row .button {
+  min-width: 17rem;
+  justify-content: flex-end;
+}
+
+#buy-note.short {
+  color: var(--rw-ember);
+}
+
+#offer-note {
+  margin-top: 1.2rem;
+}
+
+#price-form .input-error,
+#back-form .input-error {
+  min-height: 0;
+  margin-top: .4rem;
+}
+
+.bill > .button {
+  margin-top: .8rem;
+}
+
+#till {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  min-height: 6.6rem;
+}
+
+#till .button {
+  flex: none;
+}
+
+#counter-form .remark {
+  flex: none;
+}
+
+#counter-form .page-sub {
+  margin-top: 1.4rem;
+}
+
+#owners {
+  margin-top: 1rem;
+}
+
+#counter-form .page-actions {
+  margin-top: .4rem;
+}
+
+#counter-form .input-error {
+  min-height: 2.5rem;
+  margin-top: 0;
+}

@@ -1,0 +1,37 @@
+{
+  "name": "rw-trade",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Trade between characters: goods and galleons from hand to hand in one shared window, and shop counters that sell for a character or a job while nobody stands behind them.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "client/display.js",
+      "page/index.html",
+      "page/trade.css",
+      "page/fields.css",
+      "page/bargain.css",
+      "page/ledger.css",
+      "page/orders.js",
+      "page/fields.js",
+      "page/people.js",
+      "page/bargain.js",
+      "page/counter.js",
+      "page/staff.js",
+      "page/trade.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters", "db", "notify", "inventory", "money", "world"],
+    "optional": ["jobs", "permissions", "alchemy", "display"]
+  }
+}

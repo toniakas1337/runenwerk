@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="duel.css" />
+  </head>
+  <body>
+    <main id="field">
+      <section class="card" id="card" hidden>
+        <p class="ornate" id="heading"></p>
+        <p id="name"></p>
+        <div id="fuse"><i class="strand"></i><i class="twinkle left"></i><i class="twinkle right"></i></div>
+        <div class="dial" id="clock">
+          <div class="ink"></div>
+          <svg class="layer" viewBox="-110 -110 220 220" aria-hidden="true"></svg>
+          <div class="flare"></div>
+          <p id="count"></p>
+        </div>
+        <p id="line"></p>
+      </section>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="duel.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

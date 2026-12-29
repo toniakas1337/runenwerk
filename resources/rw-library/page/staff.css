@@ -1,0 +1,120 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#chapters {
+  display: flex;
+  flex: none;
+  gap: 4rem;
+}
+
+#chapters [aria-pressed="true"] {
+  color: var(--rw-gold-light);
+}
+
+#chapters [aria-pressed="true"]::after {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+#shelf-rows {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  margin-top: 1rem;
+}
+
+#no-shelves {
+  margin: auto;
+}
+
+#shelf-rows .pick {
+  display: grid;
+  width: 100%;
+  padding: .3rem 0;
+  text-align: left;
+}
+
+#shelf-rows .pick strong {
+  overflow: hidden;
+  font: 400 2.5rem/1.2 var(--rw-ornate);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#shelf-rows .pick .remark {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#shelf-rows .pick:hover strong,
+#shelf-rows [aria-current="true"] strong {
+  color: var(--rw-gold-light);
+}
+
+#new-shelf {
+  flex: none;
+  width: 100%;
+  margin-top: 1.4rem;
+}
+
+#new-shelf .button {
+  margin-top: 1.4rem;
+}
+
+#kinds {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: .8rem;
+}
+
+#readers-remark {
+  margin: auto 3rem;
+}
+
+#staff-remark {
+  flex: none;
+}
+
+#staff-rows {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  margin-top: 1.4rem;
+}
+
+#no-readers {
+  margin: auto 4rem;
+}
+
+#staff-rows .reader {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 1.6rem;
+  padding: .8rem .4rem;
+  border-bottom: var(--rw-hairline) solid rgb(var(--rw-gold-rgb) / .16);
+  text-align: left;
+}
+
+#staff-rows .reader strong {
+  display: block;
+  font: 400 2.5rem/1.2 var(--rw-ornate);
+}
+
+#staff-rows .reader .remark {
+  display: block;
+}
+
+#staff-rows .reader .button {
+  height: 3.8rem;
+}
+
+.asks.button.quiet {
+  color: var(--rw-ember);
+}
+
+#remove-shelf {
+  flex: none;
+  margin-top: .8rem;
+}

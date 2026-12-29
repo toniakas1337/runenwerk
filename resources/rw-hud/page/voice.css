@@ -1,0 +1,195 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#voice {
+  --reach: .46;
+  position: fixed;
+  left: 50%;
+  bottom: 1.3rem;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  width: 80rem;
+  margin-left: -40rem;
+}
+
+#voice[data-tier="0"] {
+  --reach: .25;
+}
+
+#voice[data-tier="2"] {
+  --reach: .68;
+}
+
+.wing {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  padding: .9rem .2rem .9rem 6rem;
+  background: var(--haze);
+  white-space: nowrap;
+}
+
+.wing.left {
+  justify-self: end;
+}
+
+.wing.right {
+  flex-direction: row-reverse;
+  justify-self: start;
+  padding: .9rem 6rem .9rem .2rem;
+}
+
+.wing::after {
+  content: "";
+  flex: none;
+  width: 4.4rem;
+  height: var(--rw-hairline);
+  background: linear-gradient(90deg, rgb(var(--rw-gold-rgb) / 0), var(--rw-gold-light));
+}
+
+.wing.right::after {
+  background: linear-gradient(270deg, rgb(var(--rw-gold-rgb) / 0), var(--rw-gold-light));
+}
+
+#tier {
+  color: var(--rw-gold-light);
+  font: 600 1.9rem/1.2 var(--rw-engraved);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+#tier.changing {
+  --rw-from: 1.8rem;
+  animation: unfold 420ms var(--rw-soft);
+}
+
+.circles {
+  --rw-ink-inset: .4rem;
+  position: relative;
+  width: 8.4rem;
+  height: 8.4rem;
+}
+
+.circles::before {
+  content: "";
+  position: absolute;
+  left: -1.8rem;
+  top: -1.8rem;
+  width: 12rem;
+  height: 12rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(var(--rw-house-rgb) / .6) 38%, rgb(var(--rw-house-rgb) / 0) 70%);
+  opacity: 0;
+  transition: opacity 220ms ease-out;
+}
+
+.circles svg,
+.sound,
+.pulse {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.circles svg {
+  filter: drop-shadow(0 0 .25rem #000);
+}
+
+.scale {
+  fill: none;
+  stroke: var(--rw-gold);
+  stroke-width: 2;
+  stroke-dasharray: .5 5.7134;
+  stroke-dashoffset: .25;
+}
+
+.ring {
+  fill: none;
+  stroke: var(--rw-gold-light);
+  stroke-width: 1.4;
+  opacity: .3;
+  transition: opacity 260ms ease-out;
+}
+
+#voice[data-tier="0"] .ring:nth-of-type(1),
+#voice[data-tier="1"] .ring:nth-of-type(-n + 2),
+#voice[data-tier="2"] .ring {
+  opacity: 1;
+}
+
+.center {
+  fill: var(--rw-gold-light);
+}
+
+.muted {
+  fill: none;
+  stroke: var(--rw-ember);
+  stroke-width: 2;
+  stroke-linecap: round;
+  opacity: 0;
+}
+
+.sound,
+.pulse {
+  border: .22rem solid var(--rw-house-light);
+  transform: scale(.1);
+  opacity: 0;
+}
+
+.pulse {
+  border-color: var(--rw-gleam);
+}
+
+.pulse.pulsing {
+  animation: widen 700ms var(--rw-soft);
+}
+
+.talking .circles::before {
+  opacity: 1;
+}
+
+.talking .center {
+  fill: var(--rw-house-light);
+}
+
+.talking .sound {
+  animation: widen 1300ms ease-out infinite;
+}
+
+.talking .sound + .sound {
+  animation-delay: 650ms;
+}
+
+.talking #tier {
+  color: var(--rw-house-light);
+}
+
+#voice.no-microphone .ring,
+.no-microphone .center {
+  opacity: .28;
+}
+
+.no-microphone .muted {
+  opacity: 1;
+}
+
+.no-microphone #tier {
+  color: var(--rw-ember);
+}
+
+.intro .circles {
+  animation: emerge 520ms 240ms var(--rw-soft) backwards;
+}
+
+.intro .wing {
+  animation: fade-in 600ms 560ms ease-out backwards;
+}
+
+@keyframes widen {
+  from { transform: scale(.12); opacity: 1; }
+  60% { opacity: .75; }
+  to { transform: scale(var(--reach)); opacity: 0; }
+}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/crests.css" />
+    <link rel="stylesheet" href="kit/book.css" />
+    <link rel="stylesheet" href="club.css" />
+    <link rel="stylesheet" href="board.css" />
+    <link rel="stylesheet" href="evening.css" />
+    <link rel="stylesheet" href="tree.css" />
+  </head>
+  <body>
+    <main class="stage" id="hall" data-t-aria-label="title" hidden>
+      <div class="book" id="book">
+        <section class="spread" data-spread="board" data-t-aria-label="ways.board">
+          <div class="page">
+            <header class="page-head">
+              <div id="season">
+                <h2 class="page-title" data-t="ways.board"></h2>
+                <button class="leaf-arrow back" id="older" type="button" data-t-aria-label="season.older"></button>
+                <button class="leaf-arrow forward" id="newer" type="button" data-t-aria-label="season.newer"></button>
+              </div>
+              <p class="remark" id="season-span"></p>
+            </header>
+            <div class="ranks" id="columns">
+              <span class="number" data-t="board.place"></span>
+              <span data-t="board.name"></span>
+              <span data-t="board.house"></span>
+              <span class="number" data-t="board.rating"></span>
+              <span class="number" data-t="board.duelsShort"></span>
+            </div>
+            <div class="page-scroll fills" id="places"></div>
+            <div class="page-band">
+              <div class="ranks" id="own"></div>
+            </div>
+          </div>
+          <div class="page">
+            <div id="duellist-head"></div>
+            <div class="page-scroll fills" id="duellist"></div>
+            <div class="page-band">
+              <h3 class="page-sub" data-t="board.houses"></h3>
+              <ol id="houses"></ol>
+              <p class="remark" id="houses-hint"></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="none" data-t-aria-label="ways.evening" hidden>
+          <div class="page" id="none-page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="evening.noneTitle"></h2>
+              <p class="remark" data-t="evening.none"></p>
+            </header>
+            <div class="opening-place" id="none-place">
+              <form id="opening" autocomplete="off">
+                <label class="input wide"><span data-t="evening.titleLabel"></span><input id="evening-name" type="text" spellcheck="false" data-t-placeholder="evening.titleHint" /></label>
+                <button class="button" type="submit" data-t="evening.open"></button>
+              </form>
+            </div>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="steps.title"></h2>
+            </header>
+            <ol class="page-scroll fills" id="steps"></ol>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="signup" data-t-aria-label="ways.evening" hidden>
+          <div class="page" id="signup-page">
+            <div id="signup-head"></div>
+            <div id="signup-facts"></div>
+            <p id="signup-note"></p>
+            <div class="page-actions" id="signup-deeds"></div>
+            <div id="leading">
+              <h3 class="page-sub" data-t="evening.leading"></h3>
+              <p class="remark" data-t="evening.startHint"></p>
+              <div class="page-actions" id="leader-deeds"></div>
+            </div>
+          </div>
+          <div class="page">
+            <div id="list-head"></div>
+            <ol class="page-scroll fills" id="signed"></ol>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="tree" data-t-aria-label="ways.evening" hidden>
+          <div class="page">
+            <div class="tree-head" id="tree-head"></div>
+            <div class="tree-foot">
+              <div class="opening-place" id="tree-place" hidden></div>
+              <div class="page-actions" id="tree-deeds"></div>
+            </div>
+          </div>
+          <div class="page">
+            <div class="tree-head">
+              <div id="call-head"></div>
+              <p id="call-clock"></p>
+            </div>
+            <div class="tree-foot" id="call-foot"></div>
+          </div>
+          <div class="page-span" id="tree"></div>
+        </section>
+
+        <header class="book-foot">
+          <h1 class="ornate" data-t="title"></h1>
+          <p id="reader"></p>
+        </header>
+        <footer class="book-foot">
+          <p data-t="hint"></p>
+          <button class="button quiet" id="close" type="button" data-t="close"></button>
+        </footer>
+      </div>
+    </main>
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/crests.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="kit/pages.js"></script>
+    <script src="kit/book.js"></script>
+    <script src="board.js"></script>
+    <script src="tree.js"></script>
+    <script src="evening.js"></script>
+    <script src="club.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

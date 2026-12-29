@@ -1,0 +1,171 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#content {
+  position: absolute;
+  top: 1rem;
+  left: 80rem;
+  width: 72rem;
+  height: 90rem;
+  padding: 2.4rem 2.6rem 0 0;
+  scrollbar-width: auto;
+  scrollbar-color: auto;
+}
+
+#content::-webkit-scrollbar {
+  width: 1.2rem;
+}
+
+#content::-webkit-scrollbar-track {
+  background: linear-gradient(rgb(var(--rw-gold-rgb) / .28), rgb(var(--rw-gold-rgb) / .28)) no-repeat 50% 0 / var(--rw-hairline) 100%;
+}
+
+#content::-webkit-scrollbar-thumb {
+  border: solid transparent;
+  border-width: 0 .4rem;
+  border-radius: .6rem;
+  background: var(--rw-gold) padding-box;
+}
+
+#content::-webkit-scrollbar-thumb:hover {
+  background: var(--rw-gold-light) padding-box;
+}
+
+#book::before,
+#book::after {
+  content: "";
+  position: absolute;
+  left: 80rem;
+  z-index: 1;
+  width: 69rem;
+  height: 2.4rem;
+  pointer-events: none;
+}
+
+#book::before {
+  top: 1rem;
+  background: linear-gradient(rgb(var(--rw-ink-rgb) / .96), rgb(var(--rw-ink-rgb) / 0));
+}
+
+#book::after {
+  top: 88.6rem;
+  background: linear-gradient(rgb(var(--rw-ink-rgb) / 0), rgb(var(--rw-ink-rgb) / .96));
+}
+
+#content section {
+  padding-bottom: 5rem;
+}
+
+#content h1 {
+  text-shadow: 0 0 3.6rem rgb(var(--rw-gold-rgb) / .2);
+}
+
+#content section > * {
+  animation: fade-in 340ms 80ms ease-out backwards;
+}
+
+#content section > h1 {
+  --rw-from: -2rem;
+  animation: unfold 320ms var(--rw-soft) backwards;
+}
+
+#content h1::after {
+  content: "";
+  display: block;
+  height: var(--rw-hairline);
+  margin-top: 1.4rem;
+  background: linear-gradient(90deg, var(--rw-gold-light), var(--rw-gold) 28%, transparent);
+  transform-origin: 0 50%;
+  animation: stretch 680ms 120ms var(--rw-soft) backwards;
+}
+
+#content h1 + * {
+  margin-top: 2rem;
+}
+
+.stars li {
+  min-height: 5rem;
+  margin: 0;
+  padding: 1rem 0 1rem 6.4rem;
+}
+
+.stars li::before {
+  left: .4rem;
+  top: 1.1rem;
+  width: 2.8rem;
+  height: 2.8rem;
+  background:
+    radial-gradient(circle, var(--rw-glint) 0, var(--rw-gold-light) 14%, rgb(var(--rw-gold-rgb) / 0) 30%),
+    linear-gradient(90deg, transparent, rgb(var(--rw-gold-rgb) / .85), transparent) no-repeat 50% / 100% var(--rw-hairline),
+    linear-gradient(transparent, rgb(var(--rw-gold-rgb) / .85), transparent) no-repeat 50% / var(--rw-hairline) 100%;
+  transform: none;
+  animation: bud 420ms var(--rw-spring) backwards;
+  animation-delay: calc(var(--n, 0) * 28ms + 120ms);
+}
+
+.stars li:nth-child(even)::before {
+  left: 2.2rem;
+}
+
+.stars li::after {
+  --line: rgb(var(--rw-gold-rgb) / .42);
+  --half: calc(var(--rw-hairline) * .7);
+  content: "";
+  position: absolute;
+  left: 1.8rem;
+  top: 2.5rem;
+  width: 1.8rem;
+  height: 100%;
+  background: linear-gradient(to top right, transparent calc(50% - var(--half)), var(--line) calc(50% - var(--half)), var(--line) calc(50% + var(--half)), transparent calc(50% + var(--half)));
+}
+
+.stars li:nth-child(even)::after {
+  background: linear-gradient(to top left, transparent calc(50% - var(--half)), var(--line) calc(50% - var(--half)), var(--line) calc(50% + var(--half)), transparent calc(50% + var(--half)));
+}
+
+.stars li:last-child::after {
+  content: none;
+}
+
+.stars.pairs li {
+  display: grid;
+  grid-template-columns: 21rem 1fr;
+  align-items: start;
+  gap: 0 2rem;
+}
+
+.stars.pairs strong {
+  font: 600 2.1rem/1.42 var(--rw-engraved);
+  letter-spacing: .06em;
+}
+
+.combo {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  margin-top: -.4rem;
+}
+
+.combo i {
+  color: var(--rw-paper-muted);
+  font-style: normal;
+}
+
+#field {
+  margin-top: 2.2rem;
+}
+
+#field textarea {
+  height: 12.4rem;
+  padding: 1rem 1.2rem;
+  background: rgb(var(--rw-gold-rgb) / .05);
+}
+
+#send-row {
+  display: flex;
+  align-items: center;
+  gap: 2.6rem;
+}
+
+#counter {
+  color: var(--rw-paper-muted);
+}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="device.css" />
+    <link rel="stylesheet" href="bank.css" />
+  </head>
+  <body>
+    <main class="stage" id="hall" hidden>
+      <div class="dial" id="device">
+        <div class="halo"></div>
+        <div class="ink"></div>
+        <div class="layer" id="rune-ring"><svg viewBox="-420 -420 840 840" aria-hidden="true"></svg></div>
+        <svg class="layer" id="limbus" viewBox="-420 -420 840 840" aria-hidden="true"></svg>
+        <div class="layer" id="comet"><svg viewBox="-420 -420 840 840" aria-hidden="true"></svg></div>
+        <div class="layer" id="pointer"><svg viewBox="-420 -420 840 840" aria-hidden="true"></svg></div>
+        <div class="flare"></div>
+
+        <div id="lens">
+          <header id="treasure">
+            <svg class="coin" viewBox="-40 -40 80 80" aria-hidden="true">
+              <circle class="coin-rim" r="31" />
+              <circle class="coin-face" r="27" />
+              <circle class="coin-ring" r="21" />
+              <path class="coin-rune" transform="translate(-9.6 -13.2) scale(1.2)" d="M8 1V7M8 15V21M3 11L8 6L13 11L8 16Z" />
+              <path class="coin-shine" d="M-19 -13A23 23 0 0 1 2 -23" />
+            </svg>
+            <p class="sum" id="balance"></p>
+            <p class="ornate" id="balance-caption"></p>
+            <p class="caption" id="holder"></p>
+            <i class="twinkle"></i>
+          </header>
+
+          <div id="content">
+            <form data-tab="deposit" novalidate>
+              <p class="sentence" data-t="deposit.hint"></p>
+              <label class="input large"><span data-t="amount"></span><input id="deposit-amount" inputmode="numeric" maxlength="7" autocomplete="off" /></label>
+              <p class="input-error" role="alert"></p>
+              <div class="buttons">
+                <button class="button quiet" id="deposit-all" type="button" data-t="deposit.all"></button>
+                <button class="button" type="submit" data-t="deposit.submit"></button>
+              </div>
+            </form>
+
+            <form data-tab="withdraw" novalidate hidden>
+              <p class="sentence" data-t="withdraw.hint"></p>
+              <label class="input large"><span data-t="amount"></span><input id="withdraw-amount" inputmode="numeric" maxlength="7" autocomplete="off" /></label>
+              <p class="input-error" role="alert"></p>
+              <div class="buttons">
+                <button class="button quiet" id="withdraw-all" type="button" data-t="withdraw.all"></button>
+                <button class="button" type="submit" data-t="withdraw.submit"></button>
+              </div>
+            </form>
+
+            <form data-tab="transfer" novalidate hidden>
+              <div class="step" id="order">
+                <p class="sentence" data-t="transfer.hint"></p>
+                <div class="fields">
+                  <label class="input" id="field-number"><span data-t="transfer.number"></span><input id="transfer-number" maxlength="17" placeholder="HMP-00000000" autocomplete="off" spellcheck="false" /></label>
+                  <label class="input" id="field-amount"><span data-t="amount"></span><input id="transfer-amount" inputmode="numeric" maxlength="7" autocomplete="off" /></label>
+                  <label class="input" id="field-memo"><span data-t="transfer.memo"></span><input id="transfer-memo" maxlength="60" autocomplete="off" /></label>
+                </div>
+                <p class="input-error" role="alert"></p>
+                <div class="buttons">
+                  <button class="button" type="submit" data-t="transfer.next"></button>
+                </div>
+              </div>
+              <div class="step" id="confirm" hidden>
+                <p id="confirm-text"></p>
+                <p class="remark" id="confirm-memo"></p>
+                <div class="buttons">
+                  <button class="button quiet" id="confirm-no" type="button" data-t="confirm.back"></button>
+                  <button class="button" id="confirm-yes" type="button" data-t="confirm.submit"></button>
+                </div>
+              </div>
+            </form>
+
+            <section data-tab="history" hidden>
+              <p class="sentence" id="empty" data-t="entries.empty"></p>
+              <div class="leaves" id="entries"></div>
+            </section>
+          </div>
+        </div>
+
+        <nav id="tabs" data-t-aria-label="tabs.label"></nav>
+
+        <div class="dial side-dial" id="cash-dial">
+          <div class="ink"></div>
+          <svg class="layer" viewBox="-125 -125 250 250" aria-hidden="true"></svg>
+          <div class="dial-content">
+            <p class="caption" data-t="cash.label"></p>
+            <p class="sum" id="cash"></p>
+            <p class="remark" id="cash-caption"></p>
+          </div>
+        </div>
+
+        <div class="dial side-dial" id="number-dial">
+          <div class="ink"></div>
+          <svg class="layer" viewBox="-125 -125 250 250" aria-hidden="true"></svg>
+          <div class="dial-content">
+            <p class="caption" data-t="number.label"></p>
+            <p class="engraved" id="number"></p>
+          </div>
+        </div>
+
+        <footer id="footer">
+          <div class="cloud"></div>
+          <p class="remark" data-t="footer.hint"></p>
+          <kbd>Esc</kbd>
+          <button class="button quiet" id="close" type="button" data-t="close"></button>
+        </footer>
+      </div>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="preview.js"></script>
+    <script src="device.js"></script>
+    <script src="bank.js"></script>
+  </body>
+</html>

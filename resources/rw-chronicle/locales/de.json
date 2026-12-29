@@ -1,0 +1,220 @@
+{
+  "title": "Chronik",
+  "window": {
+    "name": "Chronik",
+    "about": "Was deine Figur schon erlebt hat."
+  },
+  "noCharacter": "Wähl erst eine Figur aus, dann schlagen wir ihre Chronik auf.",
+  "notReady": "Die Tinte ist noch nass. Versuch es gleich noch einmal.",
+  "tooFast": "Langsam, sonst reißt das Papier.",
+  "failed": "Das hat nicht geklappt. Versuch es bitte gleich noch einmal.",
+  "notes": {
+    "empty": "Da steht noch nichts.",
+    "tooLong": "Das passt nicht mehr in die Zeile. Es gehen höchstens {max} Zeichen.",
+    "enough": "Für heute ist genug geschrieben. Morgen ist wieder Platz.",
+    "written": "Steht in deiner Chronik."
+  },
+  "reading": {
+    "tooFar": "Dafür musst du neben {name} stehen.",
+    "gone": "Hier ist niemand mehr, dessen Chronik du lesen könntest.",
+    "told": "{name} blättert gerade in deiner Chronik.",
+    "shown": "Diesen Eintrag dürfen jetzt auch andere lesen.",
+    "hidden": "Diesen Eintrag siehst jetzt nur noch du.",
+    "noEntry": "Diesen Eintrag gibt es nicht mehr."
+  },
+  "staff": {
+    "forbidden": "Einträge entfernen darf nur das Team.",
+    "removed": "Der Eintrag ist entfernt.",
+    "told": "Das Team hat einen Eintrag aus deiner Chronik entfernt."
+  },
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw",
+    "slytherin": "Slytherin"
+  },
+  "entries": {
+    "faded": "Hier ist die Tinte verblasst.",
+    "note": "{text}",
+    "arrival": {
+      "first": "Mein erster Tag hier. Der Koffer ist noch nicht ausgepackt, und verlaufen habe ich mich auch schon.",
+      "wand": "Bei Ollivander hat mich ein Zauberstab ausgesucht. Er sagt jedenfalls, dass es so herum läuft."
+    },
+    "house": {
+      "sorted": "Der Sprechende Hut hat entschieden: {house}.",
+      "sortedWish": "Der Sprechende Hut hat auf mich gehört und {house} gerufen.",
+      "sortedOther": "Der Sprechende Hut wollte es anders als ich: {house}. Mal sehen, wer von uns recht behält.",
+      "moved": "Ich bin umgezogen, von {previous} nach {house}. Der neue Schlafsaal riecht anders."
+    },
+    "prefect": {
+      "named": "Ich trage jetzt das Abzeichen der Vertrauensschüler. Auf dem Gang wird es schlagartig leiser.",
+      "ended": "Das Abzeichen der Vertrauensschüler habe ich wieder abgegeben."
+    },
+    "job": {
+      "hired": "Ich habe Arbeit gefunden: {grade}.",
+      "promoted": "Befördert! Ab heute: {grade}.",
+      "lowered": "Eine Stufe zurück. Vorerst wieder: {grade}.",
+      "left": "Mit dieser Arbeit ist Schluss: {job}.",
+      "firstPay": {
+        "one": "Mein erster Lohn, eine einzige Galleone. Ausgegeben ist sie trotzdem schon.",
+        "other": "Mein erster Lohn, {count} Galleonen. Die Hälfte ist im Kopf schon ausgegeben."
+      }
+    },
+    "learned": {
+      "firstSpell": "Mein erster gelernter Zauber: {topic}. Ich habe ihn danach bestimmt zehnmal geübt, einfach weil es ging.",
+      "spell": "{topic} gehört jetzt zu den Zaubern, die ich kann.",
+      "spellLesson": "Im Unterricht hat {topic} heute endlich geklappt.",
+      "spellSelfStudy": "{topic} habe ich mir am Lernpult selbst beigebracht, ganz ohne Hilfe.",
+      "recipe": "Neues Rezept, jetzt auswendig: {topic}.",
+      "knowledge": "In {subject} gelernt und hoffentlich nicht gleich wieder vergessen: {topic}.",
+      "flight": "Ich kann fliegen! Nur das Landen sieht noch nach Arbeit aus."
+    },
+    "school": {
+      "promoted": "Versetzt! Ab jetzt bin ich in Klasse {year}.",
+      "repeated": "Es hat nicht gereicht. Klasse {year} und ich bekommen noch ein gemeinsames Jahr.",
+      "graduated": "Ich habe meinen Abschluss. Ganz begriffen habe ich es noch nicht."
+    },
+    "duel": {
+      "first": {
+        "won": "Mein erstes Duell, gegen {opponent}, und gleich gewonnen.",
+        "lost": "Mein erstes Duell. {opponent} war schneller, das Knie tut noch weh.",
+        "draw": "Mein erstes Duell. Gegen {opponent} ging es unentschieden aus."
+      },
+      "firstWin": "Zum ersten Mal ein Duell gewonnen, und zwar gegen {opponent}.",
+      "won": "Duell gegen {opponent} gewonnen."
+    },
+    "combat": {
+      "downed": "Da lag ich also. Es war das erste Mal, dass mir schwarz vor Augen wurde.",
+      "downedBy": "{attacker} hat mich besiegt. Danach weiß ich erst einmal nichts mehr.",
+      "won": "Ich habe {victim} im Kampf besiegt, ganz ohne Duellregeln."
+    },
+    "help": {
+      "ward": "Im Krankenflügel aufgewacht. Die Betten sind weicher als gedacht.",
+      "received": "Jemand hat mir wieder auf die Beine geholfen. Das vergesse ich nicht.",
+      "receivedFrom": "{helper} hat mir wieder auf die Beine geholfen. Das vergesse ich nicht.",
+      "given": "Heute habe ich {patient} wieder auf die Beine geholfen. Mir haben dabei die Hände gezittert."
+    },
+    "post": {
+      "letter": "Mein erster Brief mit der Eulenpost. Die Eule wollte erst einen Keks und dann nicht mehr gehen.",
+      "howler": "Mein erster Heuler. Jetzt wissen es alle, und meine Ohren klingeln immer noch."
+    },
+    "potion": {
+      "first": "Mein erster selbst gebrauter Trank ist abgefüllt. Der Kessel steht noch, und meine Augenbrauen sind auch noch da."
+    },
+    "points": {
+      "first": {
+        "one": "Mein erster Hauspunkt für {house}. Auf dem Zettel stand: „{reason}“",
+        "other": "Meine ersten Hauspunkte, gleich {count} für {house}. Auf dem Zettel stand: „{reason}“"
+      },
+      "earned": {
+        "one": "Ein Punkt für {house}: „{reason}“",
+        "other": "{count} Punkte für {house}: „{reason}“"
+      },
+      "lost": {
+        "one": "Das hat {house} einen Punkt gekostet: „{reason}“",
+        "other": "Das hat {house} {count} Punkte gekostet: „{reason}“"
+      }
+    }
+  },
+  "page": {
+    "title": "Chronik",
+    "sections": { "label": "Abschnitte", "own": "Von mir", "others": "Von anderen" },
+    "contents": "Kapitel",
+    "contentsAmount": { "one": "{count} Eintrag", "other": "{count} Einträge" },
+    "close": "Zuklappen",
+    "hint": "Esc klappt die Chronik zu",
+    "putAway": "Weglegen",
+    "belongs": "aus dem Haus {house}",
+    "noHouse": "noch ohne Haus",
+    "chapterRemark": "Kapitel {number}, {amount}",
+    "firstPage": "Die erste Seite",
+    "houses": {
+      "gryffindor": "Gryffindor",
+      "hufflepuff": "Hufflepuff",
+      "ravenclaw": "Ravenclaw",
+      "slytherin": "Slytherin"
+    },
+    "milestones": {
+      "title": "Bis heute",
+      "year": "Klasse",
+      "school": "Schule",
+      "graduated": "abgeschlossen",
+      "spells": { "one": "Zauber gelernt", "other": "Zauber gelernt" },
+      "duels": { "one": "Duell", "other": "Duelle" },
+      "won": "{duels}, davon {count} gewonnen",
+      "days": { "one": "Tag im Schloss", "other": "Tage im Schloss" }
+    },
+    "chapters": {
+      "none": "Noch kein Kapitel. Das erste beginnt mit dem ersten Eintrag.",
+      "all": "Meine Zeit in Hogwarts",
+      "before": "Bevor die Schule anfing",
+      "unnamed": "Das {number}. Schuljahr im Schloss",
+      "year1": "Erste Klasse",
+      "year2": "Zweite Klasse",
+      "year3": "Dritte Klasse",
+      "year4": "Vierte Klasse",
+      "year5": "Fünfte Klasse",
+      "year6": "Sechste Klasse",
+      "year7": "Siebte Klasse",
+      "graduated": "Nach dem Abschluss"
+    },
+    "nearby": {
+      "title": "Andere Chroniken",
+      "choose": "Diese Leute stehen neben dir. Wessen Chronik möchtest du lesen?",
+      "nobody": "Gerade steht niemand nah genug. Wer höchstens {metres} Meter neben dir steht, dessen Chronik kannst du hier aufschlagen.",
+      "shown": "Such links jemanden aus, dann schlagen wir die Chronik auf. Zu lesen sind nur die Einträge, die auch andere sehen dürfen.",
+      "waiting": "Stellt sich jemand zu dir, sieh dich noch einmal um. Dann steht der Name links.",
+      "again": "Noch einmal umsehen",
+      "back": "Andere auswählen"
+    },
+    "empty": {
+      "own": "Noch ist alles leer. Geh raus und stell etwas an, dann schreibt sich der Rest von selbst.",
+      "other": "Hier steht nichts, was andere lesen dürfen."
+    },
+    "entry": {
+      "private": "nur für dich",
+      "public": "Diesen Eintrag dürfen auch andere lesen.",
+      "secret": "Diesen Eintrag siehst nur du.",
+      "hide": "Vor anderen verbergen",
+      "show": "Andere mitlesen lassen",
+      "remove": "Eintrag entfernen",
+      "sure": "Eintrag entfernen?",
+      "warning": "„{text}“ verschwindet aus der Chronik und lässt sich nicht zurückholen.",
+      "removeNow": "Entfernen",
+      "keep": "Behalten"
+    },
+    "writing": {
+      "title": "Was war heute los?",
+      "new": "Zeile schreiben",
+      "write": "Eintragen",
+      "share": "Andere dürfen mitlesen",
+      "left": { "one": "Heute noch eine Zeile", "other": "Heute noch {count} Zeilen" },
+      "free": { "one": "Noch ein Zeichen frei", "other": "Noch {count} Zeichen frei" },
+      "none": "Für heute ist genug geschrieben."
+    },
+    "preview": {
+      "owner": "Wilhelmina Aschenbrenner",
+      "other": "Barnaby Finch",
+      "third": "Ottilie Krähenfels",
+      "long": "Konstantin Theodosius von Abendroth-Silberschmied",
+      "tooFar": "Dafür musst du neben Barnaby Finch stehen.",
+      "entries": {
+        "e0": "Mein erster Tag hier. Der Koffer ist noch nicht ausgepackt, und verlaufen habe ich mich auch schon.",
+        "e1": "Bei Ollivander hat mich ein Zauberstab ausgesucht. Er sagt jedenfalls, dass es so herum läuft.",
+        "e2": "Der Sprechende Hut wollte es anders als ich: Ravenclaw. Mal sehen, wer von uns recht behält.",
+        "e3": "Mein erster gelernter Zauber: Revelio. Ich habe ihn danach bestimmt zehnmal geübt, einfach weil es ging.",
+        "e4": "Meine ersten Hauspunkte, gleich 10 für Ravenclaw. Auf dem Zettel stand: „Hat den Kessel gelöscht, bevor er durch war“",
+        "e5": "Mein erstes Duell. Barnaby Finch war schneller, das Knie tut noch weh.",
+        "e6": "Im Krankenflügel aufgewacht. Die Betten sind weicher als gedacht.",
+        "e7": "Ich weiß jetzt, wo die Hauselfen den guten Kuchen verstecken. Mehr schreibe ich hier nicht auf, falls doch jemand mitliest.",
+        "e8": "Ich habe Arbeit gefunden: Aushilfe.",
+        "e9": "Mein erster Lohn, 12 Galleonen. Die Hälfte ist im Kopf schon ausgegeben.",
+        "e10": "Im Unterricht hat Wingardium Leviosa heute endlich geklappt.",
+        "e11": "Ich habe Barnaby Finch im Kampf besiegt, ganz ohne Duellregeln.",
+        "e12": "Butterbier mit Ottilie, danach Regen bis auf die Socken. Es war ein guter Tag.",
+        "e13": "Ich trage jetzt das Abzeichen der Vertrauensschüler. Auf dem Gang wird es schlagartig leiser.",
+        "e14": "Versetzt! Ab jetzt bin ich in Klasse 2."
+      }
+    }
+  }
+}

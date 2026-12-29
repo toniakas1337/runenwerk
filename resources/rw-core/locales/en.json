@@ -1,0 +1,10 @@
+{
+  "page": {
+    "kit": {
+      "on": "on",
+      "off": "off",
+      "leafBack": "Previous page",
+      "leafForward": "Next page"
+    }
+  }
+}

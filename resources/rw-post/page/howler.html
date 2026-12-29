@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="howler.css" />
+  </head>
+  <body>
+    <main id="howler" hidden>
+      <div class="cloud"></div>
+      <svg id="mouth" viewBox="-130 -100 260 200" aria-hidden="true">
+        <path class="flap" d="M-104 -22L0 -88L104 -22Z" />
+        <path class="throat" d="M-96 -20H96L70 34L0 48L-70 34Z" />
+        <path class="tongue" d="M-38 -20C-24 22 -12 52 4 74C14 48 26 18 38 -20Z" />
+        <path class="teeth" d="M-92 -20L-78 0L-64 -20L-50 2L-36 -20L-22 4L-8 -20L6 4L20 -20L34 4L48 -20L62 2L76 -20L88 -2L96 -20Z" />
+        <path class="front" d="M-104 -22L-70 34L0 48L70 34L104 -22V78H-104Z" />
+        <path class="crease" d="M-104 78L-40 40M104 78L40 40" />
+        <circle class="eye" cx="-34" cy="-48" r="6" />
+        <circle class="eye" cx="34" cy="-48" r="6" />
+      </svg>
+      <p id="address"></p>
+      <p id="shout" aria-live="assertive"></p>
+      <p id="signature"></p>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="howler.js"></script>
+  </body>
+</html>

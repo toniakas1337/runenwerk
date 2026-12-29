@@ -1,0 +1,20 @@
+{
+  "name": "rw-bank",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Bank at the counter: deposit, withdraw and transfer on the bank accounts, plus pocket money for students per played hour.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js", "server/allowance.js"],
+    "clientScripts": ["client/main.js"],
+    "files": ["client/main.js", "page/index.html", "page/device.css", "page/bank.css", "page/preview.js", "page/device.js", "page/bank.js", "page/kit/**"],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters", "groups", "meta", "db", "money", "world"],
+    "optional": ["permissions"]
+  }
+}

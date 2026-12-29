@@ -1,0 +1,247 @@
+{
+  "keyNames": {
+    "altWheel": "Alt + Scroll"
+  },
+  "windows": {
+    "handbook": {
+      "name": "Handbook",
+      "about": "Keys, commands and your first steps."
+    },
+    "rules": {
+      "name": "Rules",
+      "about": "What all of us here stick to."
+    },
+    "report": {
+      "name": "Report something",
+      "about": "Tell the staff when something is not right."
+    }
+  },
+  "keys": {
+    "pauseMenu": "Open the letter with map, inventory, settings and quitting the game",
+    "map": "Open the map",
+    "inventory": "Open the inventory",
+    "microphone": "Set up microphone and connection",
+    "mainMenu": "Open the main menu",
+    "radialMenu": "Radial menu, while you hold the key",
+    "handbook": "Open the handbook",
+    "emoteMenu": "Open the emote menu",
+    "schoolbook": "Open the schoolbook: timetable, subjects, reports",
+    "emoteWheel": "Emote wheel, while you hold the key",
+    "gait": "Switch between walking and jogging, stop the running emote",
+    "interact": "Interact with things and characters",
+    "talk": "Talk, while you hold the key",
+    "voiceRange": "Switch the voice range",
+    "voiceRangeWheel": "Make the voice range larger or smaller",
+    "duelAccept": "Accept a challenge to a duel",
+    "duelDecline": "Decline or withdraw a challenge to a duel",
+    "revive": "Help up an unconscious character next to you"
+  },
+  "report": {
+    "unavailable": "Reports from the game are not possible right now. Please open a ticket on Discord.",
+    "usage": "This is how it works: /report followed by a sentence or two about what happened.",
+    "cooldown": {
+      "one": "Your last report has only just gone out. You can send the next one in {count} second.",
+      "other": "Your last report has only just gone out. You can send the next one in {count} seconds."
+    },
+    "sent": "Your report has reached the staff. Thank you.",
+    "failed": "The report did not get through. Try again in a moment or open a ticket on Discord."
+  },
+  "unstuck": {
+    "noCharacter": "Choose a character first.",
+    "waiting": "Stand still, it starts in a moment.",
+    "cooldown": {
+      "one": "This works again in {count} minute. If you are really stuck, type /report.",
+      "other": "This works again in {count} minutes. If you are really stuck, type /report."
+    },
+    "wait": {
+      "one": "Stand still for {count} second, then we take you to a safe place.",
+      "other": "Stand still for {count} seconds, then we take you to a safe place."
+    },
+    "moved": "You moved, so you are not stuck. If you are, type /unstuck again and stand still.",
+    "failed": "That did not work. Type /report and the staff will help you."
+  },
+  "client": {
+    "greeting": "Press {key} to open our handbook."
+  },
+  "preview": {
+    "serverName": "Our server",
+    "rulebook": "example.org/rules"
+  },
+  "page": {
+    "title": "Handbook",
+    "close": "Close",
+    "hint": "Press {key} to open the handbook again at any time.",
+    "chaptersLabel": "Chapters",
+    "form": {
+      "counter": "{count} of {max} characters",
+      "tooShort": "Please describe in a sentence or two what happened."
+    },
+    "chapters": {
+      "first-steps": {
+        "title": "First steps",
+        "arrival": "Your character arrives at the platform. From there a marker leads you to Ollivander in Hogsmeade. With your starting money you buy your first wand from him.",
+        "hat": "After that you go to the Sorting Hat. You tell it the house you wish for and an alternative, and it sorts you. You only end up in the alternative if the house you wish for is clearly fuller than the others at that moment.",
+        "troubleTitle": "If something gets stuck",
+        "trouble": "If Ollivander does not react to the interact key, type **/wand** into the chat while you are in the shop. If the ceremony did not open, **/sorting** helps.",
+        "hudTitle": "Our display",
+        "hud": "At the top in the middle you see where you are and what time it is in the game. On the right are your character, their house and the galleons in your pouch, at the bottom your voice range.",
+        "needsTitle": "Food and drink",
+        "needs": "Over time your character gets hungry and thirsty, slowly enough that one or two meals see you through an evening. Well fed, you shrug off a little more in a fight; hungry, a little less. Nobody can starve. At the tables of the Great Hall you eat for free, and at mealtimes you get properly full there. At an inn you order for a few galleons and have provisions wrapped up. You find all of it in the radial menu under Belongings, at “Food and drink”. The two small pendants below your crest show how hungry and thirsty you are.",
+        "homeworkTitle": "Homework and books",
+        "homework": "The library holds real books: textbooks for every subject, history and legends, reference works and something for the evening. You always carry the textbooks of your own year, you find them in the radial menu under School. Everything else is read at the shelves. Your teacher sets homework, and if they set none, the timetable does. Read the chapter, answer the questions and write an essay if one is asked for. Good homework helps your report and earns your house a few points. What you forget stays in your exercise book, and your teacher can give you detention."
+      },
+      "voice": {
+        "title": "Talking",
+        "inGame": "We talk through the voice chat of the game. Everything you say is said by your character. Only those standing near you hear you.",
+        "range": "You switch how far your voice carries with a key: whisper, normal or shout. A circle on the ground briefly shows how far you can be heard right now.",
+        "microphone": "You set up your microphone and the talk key in the settings of the game under ArcaneMP. Music and soundboards have no place on the microphone."
+      },
+      "keys": {
+        "title": "Keys",
+        "radialTitle": "Radial menu",
+        "radial": "While you hold the key, a ring lies around the centre of the screen. Move the mouse onto one of the sections, then onto the entry you want, and let go of the key. If you let go in the middle, nothing happens. In the ring you find emotes, your duty, the duel, trading and, under Options, the way to a report to the staff. If somebody challenges you to a duel, you accept or decline there under Actions.",
+        "wand": "Under Personal you put your wand away and draw it again. While it is put away, you do not cast by accident. When a duel begins, we draw it for you. Under My chronicle you also find the journal of your character. Most of it writes itself, and you can add a few lines of your own each day. Whoever stands next to you may leaf through it, but only through what you do not hide.",
+        "housing": "Lodging is under Personal as well. There you see which rooms and flats are free right now and have the way shown on your map. You rent right at the door, where you also read what a week costs. You give keys to people standing next to you, and you keep your things in the chest. If your money runs short, we let you know and you have a few more days. We keep your things for you in any case.",
+        "societies": "Three of you can found a secret society. Stand together, open \"Secret societies\" under Personal and choose a name and a sign. Your head hides an entrance somewhere in the castle that only you can see. Behind it is a room of your own. Guests knock there and whisper your password, and you decide whether to open. The secret sign lets you recognise each other without anybody noticing. The staff can look into societies so that nobody uses them to be cruel outside the game.",
+        "belongings": "Under Belongings lies your owl post: for a little postage you write a letter to another character, or you send a howler that everybody nearby can hear. If a letter goes too far, you report it right below it.",
+        "pets": "My pet is there too: you call your pet, feed it or send it away. You can buy one in the pet shops marked on the map.",
+        "rumors": "The rumour mill is among your belongings too. There you write notes, without a name if you like. You leave them somewhere, push them under a door or slip them to somebody. You pin notices to the notice boards. And if you linger in the corridors, you pick up what is whispered there and pass it on. Others do not learn who something came from, but our team can see it. Insults against players and anything sexual have no place there. If you find something like that, report it right at the text.",
+        "paper": "The school newspaper is under School. You can read the latest issue and all older ones there, and start an article of your own. The editors read it and accept it or return it with a remark. You may use a pen name. It hides you from the readers, but our staff still sees who wrote the text.",
+        "gaitTitle": "Walking and jogging",
+        "gait": "Your character walks by default instead of jogging. With the key from the list you switch to jogging and back again, which also works in the radial menu under Personal. You can sprint as usual.",
+        "rangeTitle": "Voice range",
+        "range": "If you hold Alt and turn the mouse wheel, you make your voice range larger or smaller. With the key from the list you step through the ranges one after the other.",
+        "menuTitle": "Main menu",
+        "menu": "The main menu shows your character with house, jobs and money, your bank account and the standings in the House Cup. Under Display you hide parts of our display and set your voice range.",
+        "loadoutsTitle": "Spell sets",
+        "loadouts": "You switch your spell sets with F1, F3, F4, with 5 to 8 or with the mouse wheel. F2 belongs to the main menu here, you reach the second set with 6.",
+        "rest": "Press Esc and you get a letter from us. It lists the map, your inventory and gear, your books, the settings and quitting the game. The game goes on while you read. Talents, quests, collections, challenges and the owl post of the game belong to the single-player story, so we switched them off. Map and inventory have keys of their own, which you can change in the settings under Controls. All other keys of the game are there too."
+      },
+      "commands": {
+        "title": "Commands",
+        "intro": "You type commands into the chat.",
+        "help": {
+          "command": "/help",
+          "text": "Opens this handbook."
+        },
+        "report": {
+          "command": "/report text",
+          "text": "Sends a report to the staff, for example when somebody breaks a rule."
+        },
+        "unstuck": {
+          "command": "/unstuck",
+          "text": "Takes your character to a safe place when they are stuck."
+        },
+        "emote": {
+          "command": "/e name",
+          "text": "Plays an emote, for example /e wave."
+        },
+        "emoteStop": {
+          "command": "/e c",
+          "text": "Stops the running emote."
+        },
+        "emotes": {
+          "command": "/emotes",
+          "text": "Shows the names of all emotes."
+        },
+        "housepoints": {
+          "command": "/housepoints",
+          "text": "Shows the standings in the House Cup."
+        },
+        "job": {
+          "command": "/job",
+          "text": "Shows the jobs of your character."
+        },
+        "duty": {
+          "command": "/duty",
+          "text": "Signs your character on and off duty in their job."
+        },
+        "duel": {
+          "command": "/duel",
+          "text": "Challenges to a duel like the radial menu does. /accept, /decline and /forfeit belong to it."
+        },
+        "bank": {
+          "command": "/bank",
+          "text": "Opens your account at the bank counter in case the key does not react there."
+        },
+        "wand": {
+          "command": "/wand",
+          "text": "Buys your first wand at Ollivander's."
+        },
+        "sorting": {
+          "command": "/sorting",
+          "text": "Opens the ceremony at the Sorting Hat once more."
+        },
+        "account": {
+          "command": "/account",
+          "text": "Shows the id of your game account."
+        }
+      },
+      "emotes": {
+        "title": "Emotes",
+        "menu": "With emotes your character waves, sits down, reads or folds their arms. You find all of them in the emote menu, and you can search there. If you know the name, the chat is faster, for example **/e wave**.",
+        "wheel": "If you mark an emote with the star in the menu, it lands on your emote wheel. There is room for eight favourites. You hold the key for the wheel, choose with the mouse and let go.",
+        "stop": "You stop a running emote with the key from the list under Keys, in the radial menu under Emotes or by walking off.",
+        "extrasTitle": "Odds and ends",
+        "extras": "On top of that there are small pastimes such as flying a kite, fireworks or a rain cloud above your head. They sit under a tab of their own in the menu."
+      },
+      "housepoints": {
+        "title": "House points",
+        "cup": "The four houses collect points for the House Cup. **/housepoints** shows you the standings, and the hourglasses in the entrance hall fill up along with them. In the Great Hall hang the banners of the house that is in the lead right now.",
+        "awards": "Teachers award points and deduct them, prefects can only deduct. Both happen in roleplay and with a reason, and everybody reads it in the chat.",
+        "housetasksTitle": "The weekly task",
+        "housetasks": "Every week all four houses get the same task, such as brewing potions, writing letters or duelling. You do not have to hand anything in, it counts by itself. How much a house has to do depends on how many of you are active. Only a certain amount per day and week counts from each character, so you need each other. On Sunday evening we count: there are points for every house that manages the task, and more for the house that got furthest. You find the task in the radial menu under School.",
+        "staffTitle": "For teachers and prefects",
+        "staff": "**/housepoints house number reason**, for example /housepoints ravenclaw 10 Neat answer in class. For a deduction you put a minus in front of the number.",
+        "commonRoomsTitle": "Common rooms",
+        "commonRooms": "The entrance to your common room only opens for your house.",
+        "curfewTitle": "Curfew",
+        "curfew": "At night students belong in their common room, and the night bell tells you when. If you sneak through the castle anyway, teachers, prefects and the caretaker can catch you. That goes into the punishment book and can cost your house points. You find the punishment book in the radial menu under Personal. Some shelves in the library are chained up during the day. At night you can read their books, as long as you keep hold of them. When one slams shut, people hear it.",
+        "pranksTitle": "Pranks",
+        "pranks": "You buy joke goods at the counter and use them from your bag or from the prank box in the radial menu under Belongings. For a while afterwards teachers, prefects and the caretaker can catch you red-handed. If you get away with it, your reputation grows. If you are caught, it costs house points and you polish trophies."
+      },
+      "duel": {
+        "title": "Duel",
+        "challenge": "You challenge somebody to a duel in the radial menu under Actions. The character standing in front of you is challenged, otherwise the nearest one around you. Whoever is challenged sees a card at the top of the screen and answers with the two keys shown there. After 30 seconds the challenge expires. You can forfeit in the radial menu.",
+        "spells": "Duelling spells such as Expelliarmus exist only in a duel. They then sit in a second spell set and disappear again afterwards. Inside the castle nobody can harm another character outside a duel or a lesson. Out in the open they can.",
+        "defeat": "Whoever loses goes down on their knees and gets up again right away. No character dies here.",
+        "club": "Every duel you fight counts for the ranking of the duelling club, at most three times a day against the same character. You find the club in the radial menu under School. When a teacher invites to a club evening, you sign up for the tournament there while you are nearby."
+      },
+      "money-and-jobs": {
+        "title": "Money and jobs",
+        "money": "We pay in galleons. You carry them in your pouch, or you put them into your account at the bank. You only get to your account at the bank counter in Hogsmeade. There you deposit, withdraw and transfer to other accounts. For a transfer you need the account number of the other character, your own is at the top of the bank menu. You trade with someone next to you through the radial menu under Actions: both of you put on the table what you want to swap, and nothing changes hands until both agree. At shop counters you buy with the interact key, even if nobody is standing behind them.",
+        "travelTitle": "Travelling",
+        "travel": "At some fireplaces you travel by floo powder: press the interact key, pick a fireplace, call its name. You know a fireplace once you have stood in front of it. The carriages between fixed stops are cheaper, but the ride takes longer. Right after a fight, in a duel or while weakened you cannot leave.",
+        "pocketMoneyTitle": "Pocket money",
+        "pocketMoney": "Student characters get a little pocket money into their account for every hour played.",
+        "jobsTitle": "Jobs",
+        "jobs": "The first jobs are teacher, healer, alchemist, innkeeper and caretaker. Your character gets a job from the staff, just ask them for it.",
+        "duty": "With **/duty** you sign on and off, and **/job** shows what your character has. You are paid for the time on duty, the salary lands in your account. Every character who has learned the recipe in class may brew potions: you gather ingredients outside and stir at a cauldron. Only alchemists on duty may brew strong potions and sell to others, but the shop with the potion shelf always takes a few bottles off your hands. The radial menu shows what you carry, under Options."
+      },
+      "rules": {
+        "title": "The rules in brief",
+        "age": "The minimum age of this server applies to everybody who plays here.",
+        "sexualContent": "Sexual content is forbidden without exception, also in roleplay and also by mutual consent, because the characters are minors.",
+        "inCharacter": "In the game you stay in character. Our story is set around the year 1891, so your character knows neither mobile phones nor Discord.",
+        "knowledge": "Your character only knows what they found out in the game. While playing you do not sit in a voice chat outside the game with fellow players.",
+        "fairPlay": "Your character only does what they are able to do, and you leave others the choice of how their character reacts.",
+        "attacks": "You attack nobody without a cause in roleplay.",
+        "stop": "If a scene goes too far for you personally, you type “Stop” into the chat. The scene then ends at once, without a reason given and without discussion.",
+        "defeat": "Characters do not die. Whoever is defeated recovers and does not return to the same fight to take revenge right away.",
+        "leaving": "You do not leave the game in the middle of a scene to escape it.",
+        "bugs": "You report bugs instead of exploiting them. Cheats and modified clients are forbidden.",
+        "full": "The complete rules are on **{url}** and apply just the same."
+      },
+      "get-help": {
+        "title": "Get help",
+        "intro": "Write to us here when somebody plays against the rules or something is wrong. The report goes straight to the staff, together with your location and the characters near you.",
+        "placeholder": "What happened?",
+        "send": "Send report",
+        "stuckTitle": "Your character is stuck",
+        "stuck": "Choose “I am stuck” in the radial menu under Actions and stand still. After a short while we take your character to a safe place.",
+        "otherTitle": "Everything else",
+        "other": "For questions, appeals and bugs you open a ticket on Discord. We do not discuss rules or scenes in the game."
+      }
+    }
+  }
+}

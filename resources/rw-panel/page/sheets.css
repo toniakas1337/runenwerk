@@ -1,0 +1,90 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.house-choice {
+  display: flex;
+  margin: .6rem 0 1.4rem;
+}
+
+.house-button {
+  display: grid;
+  justify-items: center;
+  gap: .9rem;
+  flex: 1;
+  padding: .6rem 0;
+  color: var(--rw-paper-muted);
+  font: 600 var(--rw-small) / 1 var(--rw-engraved);
+  transition: color 180ms;
+}
+
+.house-button .crest {
+  width: 6.4rem;
+  height: 7.7rem;
+  opacity: .55;
+  transition: opacity 200ms, transform 260ms var(--rw-spring);
+}
+
+.house-button:hover,
+.house-button[aria-pressed="true"] {
+  color: var(--rw-house-light);
+}
+
+.house-button:hover .crest,
+.house-button[aria-pressed="true"] .crest {
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+.house-button::after {
+  content: "";
+  width: 6rem;
+  height: .2rem;
+}
+
+.house-button[aria-pressed="true"]::after {
+  background: var(--rw-house-light);
+}
+
+#file-body .switch {
+  margin-top: 1rem;
+}
+
+.job {
+  padding: .8rem 0;
+  background: linear-gradient(90deg, rgb(var(--rw-gold-rgb) / .22), rgb(var(--rw-gold-rgb) / .1)) no-repeat 0 100% / 100% var(--rw-hairline);
+}
+
+.job-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 3.4rem;
+}
+
+.job-head .button {
+  height: 3.4rem;
+}
+
+.job[aria-current="true"] .entry-name {
+  color: var(--rw-gold-light);
+}
+
+.job .choice-row .button {
+  font: 400 var(--rw-small) / 1 var(--rw-text);
+  letter-spacing: 0;
+}
+
+.job .choice-row .button[aria-pressed="true"] {
+  font-weight: 700;
+}
+
+.purses .line {
+  gap: 2.4rem;
+  min-height: 6rem;
+}
+
+.account {
+  margin-top: 2.2rem;
+  color: var(--rw-paper-muted);
+  overflow-wrap: anywhere;
+  user-select: text;
+}

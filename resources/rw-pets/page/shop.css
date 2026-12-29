@@ -1,0 +1,55 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.slim #hint {
+  display: none;
+}
+
+.price {
+  margin-top: .4rem;
+  color: var(--rw-gold-light);
+}
+
+#good-picture {
+  display: block;
+  width: 20rem;
+  height: 20rem;
+  margin: 0 auto .6rem;
+}
+
+#looks {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.2rem;
+}
+
+#good-text,
+#good-note {
+  line-height: 1.35;
+}
+
+#good-note {
+  margin-top: 1.4rem;
+}
+
+#good-note:not(.reason) {
+  color: var(--rw-paper-muted);
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin: 2rem 0 .8rem;
+}
+
+.counter strong {
+  min-width: 5.4rem;
+  font: 400 2.3rem/1 var(--rw-ornate);
+  text-align: center;
+}
+
+#treat-buy,
+#hand-back {
+  margin-top: 1.6rem;
+}

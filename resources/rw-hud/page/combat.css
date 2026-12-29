@@ -1,0 +1,371 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#combat {
+  --health: #86dfa0;
+  --health-deep: #1f7d4f;
+  --well: var(--rw-ink);
+  --engraved-line: var(--rw-brass-line);
+  position: fixed;
+  text-shadow: none;
+}
+
+#combat.low {
+  --health: #ff7a52;
+  --health-deep: #a82a18;
+}
+
+#combat svg,
+.frame svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.frame {
+  position: fixed;
+}
+
+.brass {
+  position: absolute;
+  left: 2.78%;
+  top: 2.78%;
+  width: 94.44%;
+  height: 94.44%;
+  border-radius: 50%;
+  background: var(--rw-brass);
+  box-shadow: 0 0 1.8rem rgb(0 0 0 / .55);
+}
+
+#map-ring .brass {
+  left: 2%;
+  top: 2%;
+  width: 96%;
+  height: 96%;
+  box-shadow: none;
+  -webkit-mask: radial-gradient(closest-side, transparent 84.4%, #000 85%);
+  mask: radial-gradient(closest-side, transparent 84.4%, #000 85%);
+}
+
+.groove,
+.shine,
+.bar {
+  fill: none;
+  stroke: var(--rw-brass-line);
+  stroke-width: 1.6;
+}
+
+.shine {
+  stroke: var(--rw-brass-shine);
+  stroke-width: 1.2;
+}
+
+.bar {
+  stroke: var(--rw-brass-edge);
+  stroke-width: 7;
+}
+
+.carved {
+  fill: none;
+  stroke: var(--rw-brass-line);
+  stroke-width: 2.1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#combat text {
+  font-family: var(--rw-engraved);
+  font-weight: 700;
+  fill: var(--rw-paper);
+  text-anchor: middle;
+}
+
+#combat .outlined {
+  paint-order: stroke;
+  stroke: rgb(var(--rw-hud-shade-rgb) / .92);
+  stroke-width: 5px;
+  stroke-linejoin: round;
+}
+
+.face {
+  fill: var(--rw-hud-face);
+}
+
+.well {
+  fill: var(--well);
+  stroke: var(--rw-brass-rim);
+  stroke-width: 2;
+}
+
+.inner-rim {
+  display: none;
+  fill: none;
+  stroke: var(--rw-gold-deep);
+  stroke-width: 1.4;
+}
+
+.trough {
+  fill: var(--rw-hud-trough);
+  stroke: var(--engraved-line);
+}
+
+#health-deep {
+  fill: var(--health-deep);
+}
+
+#health-bright {
+  fill: var(--health);
+}
+
+.quarters {
+  stroke: var(--rw-hud-trough);
+  stroke-width: 2.4;
+}
+
+#health-mark {
+  stroke: #fff;
+  stroke-width: 4.5;
+  stroke-linecap: round;
+}
+
+.plate {
+  stroke: var(--rw-gold-light);
+  stroke-width: 1.8;
+}
+
+.damage .plate { fill: url(#metal-damage); }
+.control .plate { fill: url(#metal-control); }
+.force .plate { fill: url(#metal-force); }
+.utility .plate { fill: url(#metal-utility); }
+.dark .plate { fill: url(#metal-dark); }
+.neutral .plate { fill: url(#metal-neutral); }
+
+.damage .shade { fill: #e2553d; }
+.control .shade { fill: #e0b23c; }
+.force .shade { fill: #8a74e8; }
+.utility .shade { fill: #3fae9f; }
+.dark .shade { fill: #c052a2; }
+.neutral .shade { fill: #8fa0b8; }
+
+.empty .plate {
+  fill: rgb(var(--rw-hud-plate-rgb) / .7);
+  stroke: var(--rw-gold-deep);
+  stroke-width: 1.4;
+  stroke-dasharray: 3 6;
+}
+
+.cooling .plate {
+  fill: var(--rw-hud-plate-cold);
+  stroke: var(--rw-gold-deep);
+}
+
+.cross {
+  display: none;
+  stroke: var(--rw-brass-cross);
+  stroke-width: 2;
+}
+
+.empty .cross {
+  display: inline;
+}
+
+.empty .number {
+  opacity: .6;
+}
+
+.shade,
+.edge {
+  display: none;
+}
+
+.cooling .shade,
+.cooling .edge {
+  display: inline;
+}
+
+.shade {
+  opacity: .5;
+}
+
+.edge {
+  fill: none;
+  stroke: var(--rw-gleam);
+  stroke-width: 3;
+}
+
+.sign {
+  color: var(--rw-hud-sign);
+}
+
+.cooling .sign {
+  opacity: .2;
+}
+
+.sign .line {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sign .solid {
+  fill: currentColor;
+  fill-rule: evenodd;
+}
+
+#combat .number {
+  font-size: 25px;
+  fill: var(--rw-gold-light);
+}
+
+#combat .seconds {
+  font-size: 46px;
+  fill: #fff;
+}
+
+#combat .long .seconds {
+  font-size: 31px;
+}
+
+.paused .seconds,
+.paused .edge {
+  opacity: .55;
+}
+
+.set-mark {
+  fill: none;
+  stroke: var(--rw-brass-mark);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.set-mark.active {
+  stroke: var(--rw-gleam);
+  stroke-width: 5.5;
+}
+
+#combat .set {
+  font-size: 32px;
+  fill: var(--rw-gleam);
+}
+
+#combat .key {
+  font-family: var(--rw-text);
+  font-size: 20px;
+}
+
+#set-keys {
+  font-size: 17px !important;
+}
+
+#combat .health-number {
+  font-size: 34px;
+  fill: var(--health);
+}
+
+#health-plate {
+  transform: translateX(-40px);
+}
+
+#health-large {
+  display: none;
+  font-size: 88px !important;
+}
+
+#flask {
+  transform: translate(12px, 153px) scale(.62);
+}
+
+#potion-count {
+  font-size: 30px;
+  fill: #fff !important;
+  text-anchor: start !important;
+  transform: translate(26px, 164px);
+}
+
+#potion-key {
+  transform: translate(80px, 164px);
+}
+
+.glass-body {
+  fill: rgb(var(--rw-hud-glass-rgb) / .86);
+  stroke: var(--rw-gold-light);
+  stroke-width: 2;
+}
+
+.potion {
+  fill: #58c47c;
+}
+
+.glass-gleam {
+  fill: none;
+  stroke: #d6ffdf;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.cork {
+  fill: #b98448;
+}
+
+.no-potion-left .potion,
+.no-potion-left .glass-gleam {
+  display: none;
+}
+
+.no-potion-left #potion-count {
+  fill: #ff7a52 !important;
+}
+
+.no-hints .hint,
+.no-spells #sectors,
+.no-spells #hub,
+.no-health #gauge,
+.no-potions #potions,
+.no-supplies #supplies {
+  display: none;
+}
+
+.no-hints #set {
+  transform: translateY(5px);
+}
+
+.no-potions #health-plate {
+  transform: none;
+}
+
+.no-spells #health-plate {
+  display: none;
+}
+
+.no-spells #health-large,
+.no-health .inner-rim {
+  display: inline;
+}
+
+.no-spells #potions {
+  transform: translateX(-42px);
+}
+
+.fresh {
+  animation: ready 360ms var(--rw-spring);
+}
+
+.switched {
+  animation: ready 420ms var(--rw-soft);
+}
+
+.alarmed {
+  animation: alarm 900ms ease-out;
+}
+
+@keyframes ready {
+  from { transform: scale(1.35); }
+}
+
+@keyframes alarm {
+  0%, 50% { opacity: .25; }
+  25%, 75% { opacity: 1; }
+}

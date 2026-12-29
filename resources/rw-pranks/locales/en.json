@@ -1,0 +1,322 @@
+{
+  "title": "Pranks",
+  "noCharacter": "Choose a character first.",
+  "notReady": "The prank box is still shut. Try again in a moment.",
+  "tooFast": "Slow down, one thing at a time.",
+  "failed": "That did not work. Please try again in a moment.",
+  "hit": "Somebody played a prank on you. Who was it?",
+  "roles": {
+    "teacher": "teacher",
+    "prefect": "prefect",
+    "caretaker": "caretaker"
+  },
+  "items": {
+    "category": "Joke goods",
+    "prank-dungbomb": {
+      "name": "Dungbomb",
+      "text": "Flies a few steps and reeks. Whoever stands close starts to cough.",
+      "hit": "A dungbomb! Who was that?"
+    },
+    "prank-bats": {
+      "name": "Box of Bats",
+      "text": "Lift the lid and a whole swarm flutters around everybody's ears.",
+      "hit": "Bats! Where did they come from?"
+    },
+    "prank-raincloud": {
+      "name": "Bottled Raincloud",
+      "text": "Hangs itself over the character you are looking at. Whoever walks on is rid of it.",
+      "hit": "It is raining on you, and only on you. Walk a little and it stops."
+    },
+    "prank-slippowder": {
+      "name": "Slipping Powder",
+      "text": "You scatter it on the floor. The next one to walk over it lands on their backside.",
+      "hit": "Somebody scattered slipping powder here. Let's hope nobody saw that."
+    },
+    "prank-dancedust": {
+      "name": "Dancing Dust",
+      "text": "You scatter it on the floor. Whoever steps in starts to dance until they think of walking again.",
+      "hit": "Your feet are dancing on their own. Start walking and they stop."
+    },
+    "prank-toadbox": {
+      "name": "Enchanted Jewellery Box",
+      "text": "You put it down and walk away. Whoever wants to touch it is a toad for a few seconds.",
+      "hit": "Croak. The box was enchanted, you will be yourself again in a moment."
+    }
+  },
+  "set": {
+    "busy": "You already have a prank in your hand.",
+    "detention": "Detention first, then more pranks.",
+    "wait": {
+      "one": "Wait one more second, or somebody will notice.",
+      "other": "Wait {count} more seconds, or somebody will notice."
+    },
+    "nowhere": "That is not possible here right now.",
+    "none": "You have no {prank} left in your bag.",
+    "nobody": "There is nobody in front of you this would work on right now.",
+    "helpless": "You are in no state to play pranks.",
+    "fight": "There is no time for pranks in the middle of a fight.",
+    "form": "For that you need solid ground under your feet and two hands.",
+    "quiet": "This is no place for pranks. Find another corner.",
+    "class": "The prank box stays shut during lessons.",
+    "duel": "First the duel, then the pranks.",
+    "tooManyOwn": "You have laid enough traps. Wait until somebody walks into one.",
+    "tooManyHere": "There is enough lying around here already. Find another corner.",
+    "laid": {
+      "one": "{prank} is ready. Better walk away, it wears off in one minute.",
+      "other": "{prank} is ready. Better walk away, it wears off in {count} minutes."
+    }
+  },
+  "wentOff": {
+    "hit": {
+      "one": "{prank}: got one character! Now don't get caught for {seconds} seconds.",
+      "other": "{prank}: got {count} characters! Now don't get caught for {seconds} seconds."
+    },
+    "nobody": "{prank}: It hit nobody. You can still be caught for {seconds} seconds."
+  },
+  "escaped": {
+    "gain": {
+      "one": "You got away with it! Your reputation as a mischief-maker grows by one point.",
+      "other": "You got away with it! Your reputation as a mischief-maker grows by {count} points."
+    },
+    "newRank": "You got away with it! The castle now calls you: {rank}.",
+    "enough": "You got away with it! There is no more reputation to earn today, though."
+  },
+  "catch": {
+    "forbidden": "Only teachers, prefects and the caretaker on duty may catch pranksters.",
+    "nobody": "Nobody in front of you has been up to something just now.",
+    "gone": "Too late, the moment has passed.",
+    "wait": {
+      "one": "Look around for one more second first.",
+      "other": "Look around for {count} more seconds first."
+    },
+    "reason": "{name} was caught playing a prank",
+    "done": "Caught! It was {student}, who now has to answer for it.",
+    "donePoints": {
+      "one": "Caught! It was {student}. That costs one house point.",
+      "other": "Caught! It was {student}. That costs {count} house points."
+    },
+    "caught": "{catcher} caught you red-handed.",
+    "caughtPoints": {
+      "one": "{catcher} caught you red-handed. That costs your house one point.",
+      "other": "{catcher} caught you red-handed. That costs your house {count} points."
+    }
+  },
+  "detention": {
+    "given": "You have detention and must polish trophies. The place is on the map. No more pranks until then.",
+    "givenWithoutPlace": {
+      "one": "As a punishment you play no pranks for one minute.",
+      "other": "As a punishment you play no pranks for {count} minutes."
+    },
+    "remind": "You still have detention. A few tarnished trophies are waiting for you.",
+    "none": "You have no detention right now. The trophies shine without you.",
+    "left": "You have to stay with the trophies to polish them.",
+    "sloppy": "No trophy gets clean that fast. Once more.",
+    "done": "The trophies shine, you may go. And behave, at least until the next corner."
+  },
+  "shop": {
+    "left": "You have to stand at the counter for that.",
+    "noCash": "You do not have enough money for that.",
+    "noRoom": "Nothing more fits into your bag.",
+    "bought": "{prank} is in your bag now.",
+    "memo": "Joke goods, money back"
+  },
+  "spots": {
+    "shop": {
+      "name": "Joke goods",
+      "text": "Browse"
+    },
+    "detention": {
+      "name": "Detention",
+      "text": "Polish trophies"
+    }
+  },
+  "staff": {
+    "forbidden": "Only the staff may do that.",
+    "noArea": "The game has not reported where you are yet.",
+    "tooMany": "There can be no more than {max} places.",
+    "unknown": "This place no longer exists.",
+    "placed": "The place is set.",
+    "removed": "The place is removed.",
+    "clean": "There was no trap here.",
+    "cleared": {
+      "one": "One trap is cleared away.",
+      "other": "{count} traps are cleared away."
+    }
+  },
+  "chronicle": {
+    "firstPrank": "My first prank: {prank}. And nobody knows it was me.",
+    "firstDetention": "{catcher} caught me. My first detention."
+  },
+  "setup": {
+    "title": "Pranks",
+    "shop": {
+      "name": "Joke counters",
+      "about": "Students buy Dungbombs and everything else for their pranks here.",
+      "missing": "There is no joke counter yet, nobody can get any jokes.",
+      "entry": "Counter {number}"
+    },
+    "detention": {
+      "name": "Detention places",
+      "about": "Whoever was caught pranking polishes trophies here.",
+      "missing": "There is no place for detention yet. Until then the punishment is only a waiting time.",
+      "entry": "Detention {number}"
+    },
+    "quiet": {
+      "name": "Quiet places",
+      "about": "No prank works around this spot. Good for the hospital wing and classrooms, but optional.",
+      "entry": "Quiet place {number}"
+    },
+    "desk": {
+      "group": "In the village and the castle",
+      "name": "Pranks and traps",
+      "about": "All places for pranks and the traps that are lying around right now."
+    }
+  },
+  "page": {
+    "title": "Prank box",
+    "close": "Close",
+    "headings": {
+      "book": "The Prank Box",
+      "shop": "Joke Goods",
+      "detention": "Detention",
+      "staff": "Places and Traps"
+    },
+    "ranks": {
+      "r1": "Little Lamb",
+      "r2": "Giggler",
+      "r3": "Corridor Pest",
+      "r4": "Troublemaker",
+      "r5": "Master of Pranks",
+      "r6": "Good-for-Nothing"
+    },
+    "rankHint": "In the castle you are known as",
+    "fameCount": {
+      "one": "{count} point of reputation",
+      "other": "{count} points of reputation"
+    },
+    "fameNext": {
+      "one": "one more to the next rank",
+      "other": "{count} more to the next rank"
+    },
+    "fameTop": "there is nothing above this",
+    "tabs": {
+      "label": "Pages of the prank box",
+      "bag": "In the bag",
+      "record": "My pranks",
+      "fame": "Notorious"
+    },
+    "use": {
+      "thrown": "Throw",
+      "aimed": "Let loose",
+      "trap": "Lay out"
+    },
+    "amount": "{count} × {name}",
+    "armed": {
+      "one": "One of your traps still lies in the castle.",
+      "other": "{count} of your traps still lie in the castle."
+    },
+    "hits": {
+      "none": "hit nobody",
+      "one": "hit one character",
+      "other": "hit {count} characters"
+    },
+    "outcome": {
+      "open": "not over yet",
+      "escaped": "got away",
+      "quiet": "nobody noticed",
+      "left": "left before the end",
+      "caughtBy": "caught by {name}",
+      "caughtByRole": "caught by {name}, {role}"
+    },
+    "unknownPrank": "An old prank",
+    "caughtCount": {
+      "never": "Never caught",
+      "one": "Caught once",
+      "other": "Caught {count} times"
+    },
+    "escapedCount": {
+      "one": "Got away once",
+      "other": "Got away {count} times"
+    },
+    "recordNote": "{escaped} {span}",
+    "spanYear": "this school year",
+    "spanDays": {
+      "one": "since yesterday",
+      "other": "in the last {count} days"
+    },
+    "fame": {
+      "lead": "Better watch out for these",
+      "note": "Listed is whoever reached at least the rank {rank} {span}.",
+      "self": "That is you",
+      "unknown": "Somebody in the castle"
+    },
+    "duty": {
+      "owed": "{name} caught you. Before there are new pranks, you have detention.",
+      "wait": {
+        "one": "{name} caught you. You may play pranks again in one minute.",
+        "other": "{name} caught you. You may play pranks again in {count} minutes."
+      },
+      "left": {
+        "one": "One more trophy",
+        "other": "{count} more trophies"
+      },
+      "how": "Hold the mouse button and rub until the trophy shines.",
+      "motto": "With kind regards from {name}."
+    },
+    "coins": {
+      "free": "free",
+      "one": "{count} galleon",
+      "other": "{count} galleons"
+    },
+    "shop": {
+      "have": {
+        "one": "You already carry one.",
+        "other": "You already carry {count}."
+      },
+      "buy": "Buy",
+      "cash": {
+        "one": "You carry one galleon",
+        "other": "You carry {count} galleons"
+      },
+      "carried": {
+        "one": "There is already one joke article in your bag.",
+        "other": "There are already {count} joke articles in your bag."
+      }
+    },
+    "staff": {
+      "lead": "New places appear where you are standing",
+      "around": {
+        "one": "You clear traps within one metre.",
+        "other": "You clear traps within {count} metres."
+      },
+      "place": {
+        "shop": "Place counter",
+        "detention": "Place detention",
+        "quiet": "Place quiet spot"
+      },
+      "clear": {
+        "one": "Clear one trap",
+        "other": "Clear {count} traps"
+      },
+      "kinds": {
+        "shop": "Counter for joke goods",
+        "detention": "Trophies for detention",
+        "quiet": "Quiet spot, no pranks"
+      },
+      "away": {
+        "one": "{count} metre from you",
+        "other": "{count} metres from you"
+      },
+      "elsewhere": "in another area: {area}",
+      "remove": "Remove",
+      "sure": "Really?"
+    },
+    "empty": {
+      "bag": "Your bag is empty. You get joke goods at the counter or from other characters.",
+      "record": "You have not been up to anything yet. That can change.",
+      "fame": "Nobody has made a name for themselves yet.",
+      "shop": "The counter is empty.",
+      "staff": "No place is set yet."
+    }
+  }
+}

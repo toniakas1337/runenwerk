@@ -1,0 +1,364 @@
+{
+  "title": "Geheimbünde",
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "tooFast": "Nicht so schnell.",
+  "notReady": "Die Geheimbünde sind gleich so weit. Versuch es in einem Moment noch einmal.",
+  "noCharacter": "Wähle zuerst eine Figur.",
+  "unknownName": "Unbekannt",
+  "yes": "Zusagen",
+  "no": "Ablehnen",
+  "limitReached": "Du gehörst schon zu so vielen Bünden, wie es bei uns geht. Verlass erst einen davon.",
+  "words": {
+    "name": "Der Name braucht {min} bis {max} Zeichen.",
+    "nameLetters": "Im Namen gehen nur Buchstaben, Zahlen und einfache Satzzeichen.",
+    "hint": "Der Hinweis darf höchstens {max} Zeichen haben.",
+    "password": "Das Losungswort braucht {min} bis {max} Zeichen.",
+    "notice": "Eine Notiz braucht {min} bis {max} Zeichen.",
+    "reason": "Der Grund braucht {min} bis {max} Zeichen.",
+    "blocked": "Diese Wörter lassen wir hier nicht zu."
+  },
+  "people": {
+    "gone": "Die Figur steht nicht mehr bei dir.",
+    "busy": "{name} hat gerade eine andere Frage vor sich.",
+    "paused": "{name} hast du gerade erst gefragt. Lass etwas Zeit vergehen."
+  },
+  "found": {
+    "ask": "{name} will mit dir den Geheimbund „{society}“ gründen. Bist du dabei?",
+    "asked": "Alle sind gefragt. Bleibt zusammen stehen, bis die Antworten da sind.",
+    "choose": {
+      "one": "Such dir genau {count} Figur aus, die mit dir gründet.",
+      "other": "Such dir genau {count} Figuren aus, die mit dir gründen."
+    },
+    "noSign": "Euer Bund braucht noch ein Zeichen.",
+    "pending": "Deine Gründung läuft schon. Warte die Antworten ab.",
+    "declined": "Nicht alle haben zugesagt. Bezahlt hast du nichts.",
+    "scattered": "Ihr steht nicht mehr alle zusammen. Bezahlt hast du nichts.",
+    "failed": "Aus der Gründung ist nichts geworden. Bezahlt hast du nichts.",
+    "nothing": "Aus der Gründung ist nichts geworden.",
+    "noMoney": "Für die Gründung brauchst du {fee} Galleonen, im Beutel oder auf dem Konto.",
+    "memo": "Private Ausgabe",
+    "refundMemo": "Private Ausgabe, erstattet",
+    "refunded": "Dein Gründungsgeld ist zurück, es liegt auf deinem Konto.",
+    "done": "„{society}“ ist gegründet. Behaltet es für euch."
+  },
+  "society": {
+    "gone": "Zu diesem Bund gehörst du nicht mehr.",
+    "dissolved": "„{society}“ gibt es nicht mehr."
+  },
+  "ranks": {
+    "1": "Neuling",
+    "2": "Mitglied",
+    "3": "Rechte Hand",
+    "4": "Oberhaupt",
+    "notAllowed": "Das darfst du in eurem Bund nicht."
+  },
+  "members": {
+    "ask": "{name} will dich in einen Geheimbund aufnehmen. Wie er heißt, erfährst du, wenn du zusagst.",
+    "invited": "{name} ist gefragt.",
+    "declined": "{name} hat nicht zugesagt.",
+    "already": "{name} gehört schon dazu.",
+    "full": {
+      "one": "Mehr als {count} Mitglied geht nicht.",
+      "other": "Mehr als {count} Mitglieder gehen nicht."
+    },
+    "joined": "{name} gehört jetzt zu euch.",
+    "welcome": "Du gehörst jetzt zu „{society}“. Kein Wort zu anderen.",
+    "gone": "Diese Figur gehört nicht mehr dazu.",
+    "rankSet": "Neuer Rang für {name}: {rank}.",
+    "newRank": "Dein Rang in „{society}“ ist jetzt: {rank}.",
+    "nowLeader": "Du führst jetzt „{society}“.",
+    "handedOver": "{name} führt jetzt euren Bund.",
+    "expelled": "{name} gehört nicht mehr zu euch.",
+    "youLeft": "Du gehörst nicht mehr zu „{society}“.",
+    "leaderStays": "Du führst den Bund. Gib die Führung ab, bevor du gehst."
+  },
+  "notices": {
+    "posted": "Deine Notiz hängt.",
+    "removed": "Die Notiz ist weg.",
+    "gone": "Die Notiz hängt nicht mehr.",
+    "tooSoon": {
+      "one": "Die nächste Notiz geht in {count} Sekunde.",
+      "other": "Die nächste Notiz geht in {count} Sekunden."
+    }
+  },
+  "entrance": {
+    "label": "Hindurchgehen",
+    "placed": "Der Eingang ist verborgen. Nur ihr könnt euer Zeichen an dieser Stelle sehen.",
+    "described": "Der Hinweis ist geändert.",
+    "notHere": "Das geht nur im Schloss. Such dir dort eine ruhige Stelle.",
+    "tooFar": "Dafür musst du vor eurem Eingang stehen.",
+    "tooSoon": {
+      "one": "Ihr könnt den Eingang erst in {count} Tag verlegen.",
+      "other": "Ihr könnt den Eingang erst in {count} Tagen verlegen."
+    }
+  },
+  "room": {
+    "outside": "Zurück im Schloss",
+    "leaveLabel": "Hinausgehen",
+    "closed": "Der Raum öffnet sich gerade nicht. Versuch es gleich noch einmal.",
+    "already": "Du bist schon auf dem Weg.",
+    "sentOut": "Der Raum schließt sich für dich.",
+    "guestsOut": "Vom Bund ist niemand mehr da, also bringt dich der Raum hinaus.",
+    "relit": "Das Licht im Raum ist geändert.",
+    "relitJustNow": "Ihr habt das Licht gerade erst geändert. Warte eine Minute."
+  },
+  "knock": {
+    "askTitle": "Es klopft",
+    "ask": "{name} steht draußen und kennt das Losungswort. Lasst ihr {name} herein?",
+    "yes": "Hereinlassen",
+    "no": "Still bleiben",
+    "empty": "Schreib auf, was du flüsterst.",
+    "quiet": "Warte eine Weile, bevor du wieder klopfst.",
+    "done": "Du klopfst und flüsterst dein Wort. Bleib kurz stehen und horch.",
+    "passwordSet": "Das neue Losungswort gilt.",
+    "passwordGone": "Ohne Losungswort kommt niemand als Gast herein."
+  },
+  "signal": {
+    "given": "Du gibst ein unauffälliges Zeichen. Wer eingeweiht ist, versteht es.",
+    "seen": "{name} gibt dir das Zeichen von „{society}“."
+  },
+  "blocks": {
+    "unconscious": "Bewusstlos geht das nicht.",
+    "weak": "Du bist noch zu schwach. Erhol dich erst.",
+    "duel": "Im Duell geht das nicht.",
+    "frozen": "Du kannst dich gerade nicht bewegen.",
+    "noclip": "Schalte erst den Flug durch Wände aus.",
+    "fight": {
+      "one": "Du warst eben noch im Kampf. Warte {count} Sekunde.",
+      "other": "Du warst eben noch im Kampf. Warte {count} Sekunden."
+    }
+  },
+  "staff": {
+    "notAllowed": "Das darf nur das Team.",
+    "gone": "Diesen Bund gibt es nicht mehr.",
+    "noEntrance": "Dieser Bund hat noch keinen Eingang.",
+    "renamed": "Der Bund heißt jetzt „{name}“.",
+    "renamedNotice": "Wir haben „{before}“ in „{name}“ umbenannt. Grund: {reason}",
+    "dissolved": "„{name}“ ist aufgelöst.",
+    "dissolvedNotice": "Wir haben „{name}“ aufgelöst. Grund: {reason}",
+    "noticeRemovedNotice": "Wir haben eine Notiz von dir abgenommen. Grund: {reason}"
+  },
+  "chronicle": {
+    "founded": "Einen Geheimbund mitgegründet: „{name}“.",
+    "joined": "In einen Geheimbund aufgenommen: „{name}“.",
+    "left": "Nicht mehr bei „{name}“.",
+    "leader": "Oberhaupt von „{name}“ geworden.",
+    "dissolved": "„{name}“ hat sich aufgelöst."
+  },
+  "setup": {
+    "desk": {
+      "group": "Was Spieler schreiben und gründen",
+      "name": "Geheimbünde",
+      "about": "Hier siehst du alle Geheimbünde mit ihren Mitgliedern und kannst eingreifen, wenn einer Ärger macht."
+    }
+  },
+  "page": {
+    "title": "Geheimbünde",
+    "close": "Schließen",
+    "cancel": "Doch nicht",
+    "hint": "Andere Figuren sehen nicht, was hier steht.",
+    "lookAgain": "Noch einmal umsehen",
+    "sections": {
+      "label": "Kapitel",
+      "society": "Euer Bund",
+      "members": "Mitglieder",
+      "room": "Treffpunkt",
+      "found": "Gründen",
+      "knock": "Anklopfen"
+    },
+    "days": {
+      "today": "heute",
+      "yesterday": "gestern",
+      "ago": {
+        "one": "vor {count} Tag",
+        "other": "vor {count} Tagen"
+      }
+    },
+    "ranks": {
+      "1": "Neuling",
+      "2": "Mitglied",
+      "3": "Rechte Hand",
+      "4": "Oberhaupt"
+    },
+    "signs": {
+      "eye": "Auge",
+      "key": "Schlüssel",
+      "moon": "Mond",
+      "feather": "Feder",
+      "candle": "Kerze",
+      "serpent": "Schlange",
+      "hourglass": "Sanduhr",
+      "moth": "Motte",
+      "star": "Stern",
+      "crown": "Krone",
+      "owl": "Eule",
+      "gate": "Tor"
+    },
+    "society": {
+      "remark": "Dein Rang: {rank}. Gegründet {founded}.",
+      "giveSign": "Zeichen geben",
+      "signHint": "Nur wer zu euch gehört und in der Nähe steht, sieht es.",
+      "others": "Deine anderen Bünde",
+      "leave": "Bund verlassen",
+      "leaveTitle": "Bund verlassen?",
+      "leaveText": "Du gehörst dann nicht mehr zu „{name}“ und findest den Eingang nicht wieder.",
+      "leaveLast": "Nur du bist noch übrig. Wenn du gehst, gibt es „{name}“ nicht mehr.",
+      "leaveYes": "Verlassen",
+      "dissolve": "Bund auflösen",
+      "dissolveTitle": "Bund auflösen?",
+      "dissolveText": "„{name}“ verschwindet für alle, samt Notizen und Treffpunkt. Das lässt sich nicht zurücknehmen."
+    },
+    "notices": {
+      "title": "Notizen",
+      "none": "Noch hängt hier nichts. Schreib auf, wann ihr euch trefft.",
+      "label": "Neue Notiz",
+      "post": "Aufhängen",
+      "remove": "Abnehmen"
+    },
+    "members": {
+      "title": "Mitglieder",
+      "count": "{count} von höchstens {max}",
+      "you": "du",
+      "rank": "Rang",
+      "joined": "Dabei seit",
+      "seen": "Zuletzt da",
+      "handOver": "Führung übergeben",
+      "handOverTitle": "Führung übergeben?",
+      "handOverText": "{name} führt dann euren Bund, und du bist die Rechte Hand.",
+      "expel": "Ausschließen",
+      "expelTitle": "Wirklich ausschließen?",
+      "expelText": "{name} gehört dann nicht mehr zu euch. Ändert danach euer Losungswort.",
+      "invite": "In deiner Nähe",
+      "inviteDo": "Aufnehmen",
+      "nobodyNear": "Gerade steht niemand bei dir."
+    },
+    "room": {
+      "entrance": "Euer Eingang",
+      "inside": "Du bist gerade in eurem Raum.",
+      "farAway": "Von hier aus weit weg.",
+      "metres": "Etwa {metres} Meter von dir entfernt.",
+      "none": "Euer Oberhaupt hat noch keinen Eingang verborgen.",
+      "noneLeader": "Ihr habt noch keinen Eingang. Stell dich im Schloss an eine Wand, die niemand beachtet, und verbirg ihn dort.",
+      "noHint": "Einen Hinweis gibt es noch nicht.",
+      "enter": "Hineingehen",
+      "exit": "Hinausgehen",
+      "hide": "Eingang verbergen",
+      "move": "Eingang verlegen",
+      "hideHint": "Der Eingang kommt genau dorthin, wo du stehst, in deine Blickrichtung.",
+      "movableIn": {
+        "one": "Verlegen könnt ihr ihn wieder in {count} Tag.",
+        "other": "Verlegen könnt ihr ihn wieder in {count} Tagen."
+      },
+      "hideDo": "Hier verbergen",
+      "moveDo": "Hierher verlegen",
+      "hintLabel": "So finden ihn die anderen",
+      "changeHint": "Hinweis ändern",
+      "password": "Losungswort",
+      "passwordHint": "Wer es am Eingang flüstert, darf hoffen, dass ihr aufmacht.",
+      "passwordIs": "„{password}“",
+      "passwordNone": "Ihr habt keins, also kann niemand anklopfen.",
+      "passwordLabel": "Neues Losungswort, leer für keins",
+      "passwordSave": "Ändern",
+      "lighting": "Licht im Raum",
+      "lightings": {
+        "Default": "Wie der Raum es will",
+        "Potnr": "Wie im Tränkekeller",
+        "Hbgst": "Wie an einem Tag im Dorf",
+        "Mzoo": "Wie im Tiergarten",
+        "Dwiz": "Düster"
+      }
+    },
+    "found": {
+      "with": "Wer ist dabei?",
+      "about": "Einen Bund gründet man zusammen. Alle müssen zusagen und bis dahin beieinander stehen bleiben. Andere Figuren erfahren nichts davon.",
+      "needed": {
+        "one": "Du brauchst noch {count} Figur, die bei dir steht.",
+        "other": "Du brauchst noch {count} Figuren, die bei dir stehen."
+      },
+      "alone": "Du kannst auch allein gründen.",
+      "waiting": "Alle sind gefragt. Bleibt zusammen stehen.",
+      "joins": "wird gefragt",
+      "nobodyNear": "Gerade steht niemand bei dir.",
+      "title": "Neuer Geheimbund",
+      "name": "Name",
+      "sign": "Euer Zeichen",
+      "free": "Die Gründung kostet nichts.",
+      "fee": {
+        "one": "Die Gründung kostet {count} Galleone.",
+        "other": "Die Gründung kostet {count} Galleonen."
+      },
+      "fromAccount": "So viel hast du nicht im Beutel, also zahlst du vom Konto.",
+      "tooLittle": "So viel hast du nicht im Beutel.",
+      "do": "Gründen"
+    },
+    "knock": {
+      "title": "An die Wand klopfen",
+      "about": "Manche Wände im Schloss hören zu. Hat dir jemand eine Stelle und ein Wort verraten, stell dich dorthin, klopf und flüster es. Vielleicht macht jemand auf.",
+      "password": "Was flüsterst du?",
+      "label": "Losungswort",
+      "do": "Anklopfen"
+    },
+    "staff": {
+      "title": "Alle Geheimbünde",
+      "hint": "Was du hier liest, bleibt außerhalb des Spiels. Jedes Nachsehen wird festgehalten.",
+      "none": "Noch gibt es keinen Geheimbund.",
+      "chooseTitle": "Such einen Bund aus",
+      "choose": "Dann siehst du hier Mitglieder, Eingang, Notizen und Verlauf.",
+      "foundedOn": "Gegründet am {day}, {members}",
+      "goneOn": "Aufgelöst am {day}",
+      "members": {
+        "one": "{count} Mitglied",
+        "other": "{count} Mitglieder"
+      },
+      "entrance": "Eingang",
+      "noEntrance": "noch keiner",
+      "noPassword": "keins",
+      "inside": "Gerade im Raum",
+      "log": "Verlauf",
+      "toEntrance": "Zum Eingang",
+      "toRoom": "In den Raum",
+      "rename": "Umbenennen",
+      "renameTitle": "Bund umbenennen",
+      "renameText": "Den Grund lesen alle Mitglieder, die gerade da sind.",
+      "dissolveTitle": "Bund auflösen",
+      "dissolveText": "„{name}“ verschwindet für alle Mitglieder. Den Grund lesen alle, die gerade da sind.",
+      "noticeTitle": "Notiz abnehmen",
+      "noticeText": "Den Grund liest, wer die Notiz geschrieben hat.",
+      "newName": "Neuer Name",
+      "reason": "Grund"
+    },
+    "log": {
+      "nobody": "Niemand",
+      "byStaff": "{text} (Team)",
+      "founded": "{actor} hat den Bund gegründet",
+      "joined": "{actor} ist dabei, eingeladen von {target}",
+      "left": "{actor} hat den Bund verlassen",
+      "expelled": "{actor} hat {target} ausgeschlossen",
+      "rank": "{actor} hat den Rang von {target} geändert",
+      "leader": "{target} führt jetzt den Bund",
+      "entrance": "{actor} hat den Eingang verborgen",
+      "hint": "{actor} hat den Hinweis geändert",
+      "password": "{actor} hat das Losungswort geändert",
+      "notice": "{actor} hat eine Notiz von {target} abgenommen",
+      "renamed": "{actor} hat den Bund umbenannt",
+      "dissolved": "{actor} hat den Bund aufgelöst",
+      "abandoned": "Lange war niemand da, der Bund ist aufgelöst",
+      "looked": "{actor} hat nachgesehen",
+      "visited": "{actor} war vor Ort"
+    },
+    "errors": {
+      "name": "Der Name braucht {min} bis {max} Zeichen.",
+      "nameLetters": "Im Namen gehen nur Buchstaben, Zahlen und einfache Satzzeichen.",
+      "sign": "Such euch noch ein Zeichen aus.",
+      "founders": {
+        "one": "Such links noch genau {count} Figur aus.",
+        "other": "Such links genau {count} Figuren aus."
+      },
+      "notice": "Eine Notiz braucht {min} bis {max} Zeichen.",
+      "hint": "Der Hinweis darf höchstens {max} Zeichen haben.",
+      "password": "Das Losungswort braucht {min} bis {max} Zeichen.",
+      "reason": "Der Grund braucht {min} bis {max} Zeichen.",
+      "knock": "Schreib auf, was du flüsterst."
+    }
+  }
+}

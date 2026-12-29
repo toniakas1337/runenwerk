@@ -1,0 +1,13 @@
+node_modules/
+.packages/
+resources/*/page/kit/
+.env
+.env.*
+*.key
+*.pem
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

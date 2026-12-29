@@ -1,0 +1,252 @@
+{
+  "title": "Wochenaufgabe",
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "notReady": "Die Wochenaufgabe ist gleich so weit. Versuch es in einem Moment noch einmal.",
+  "noCharacter": "Wähle zuerst eine Figur.",
+  "tooFast": "Einen Moment, das ging uns zu schnell.",
+  "task": "Die Aufgabe dieser Woche: {title}. {text}",
+  "counted": {
+    "more": "Das zählt für „{title}“. {house} steht bei {done} von {goal}.",
+    "dayFull": "Das zählt für „{title}“. {house} steht bei {done} von {goal}. Für heute hast du genug beigetragen, morgen zählt wieder etwas von dir.",
+    "weekFull": "Das zählt für „{title}“. {house} steht bei {done} von {goal}. Mehr kannst du in dieser Woche nicht beitragen, jetzt sind die anderen dran."
+  },
+  "reached": {
+    "one": "{house} hat „{title}“ geschafft. Am {day} gibt es dafür {count} Punkt. Macht ruhig weiter, das Haus, das am weitesten kommt, wird noch einmal belohnt.",
+    "other": "{house} hat „{title}“ geschafft. Am {day} gibt es dafür {count} Punkte. Macht ruhig weiter, das Haus, das am weitesten kommt, wird noch einmal belohnt."
+  },
+  "reachedPlain": "{house} hat „{title}“ geschafft. Ausgezählt wird am {day}.",
+  "closed": {
+    "reached": "„{title}“ ist vorbei. Geschafft hat es: {houses}.",
+    "none": "„{title}“ ist vorbei. Diesmal hat es kein Haus ganz geschafft.",
+    "best": "Am weitesten gekommen: {houses}."
+  },
+  "result": {
+    "reachedPlain": "{house} hat „{title}“ geschafft, mit {done} von {goal}.",
+    "missed": "„{title}“ ist vorbei. {house} kam auf {done} von {goal}, das hat nicht ganz gereicht.",
+    "reached": {
+      "one": "{house} hat „{title}“ geschafft und bekommt {count} Punkt.",
+      "other": "{house} hat „{title}“ geschafft und bekommt {count} Punkte."
+    },
+    "best": {
+      "one": "{house} hat „{title}“ geschafft und ist am weitesten gekommen. Das gibt {count} Punkt.",
+      "other": "{house} hat „{title}“ geschafft und ist am weitesten gekommen. Das gibt {count} Punkte."
+    },
+    "onlyBest": {
+      "one": "{house} kam bei „{title}“ auf {done} von {goal}. Kein Haus war weiter, das gibt {count} Punkt.",
+      "other": "{house} kam bei „{title}“ auf {done} von {goal}. Kein Haus war weiter, das gibt {count} Punkte."
+    }
+  },
+  "rewards": {
+    "reason": "Wochenaufgabe: {title}"
+  },
+  "staff": {
+    "forbidden": "Die Wochenaufgabe kannst du nicht neu auslosen.",
+    "reason": "Schreib einen Grund dazu, mit {min} bis {max} Zeichen.",
+    "changed": "Inzwischen läuft eine andere Aufgabe. Sieh noch einmal nach.",
+    "noOther": "Diese Aufgabe ist gerade nicht möglich. Nimm eine andere.",
+    "redrawn": "Die neue Aufgabe läuft."
+  },
+  "chronicle": {
+    "first": "Zum ersten Mal bei einer Wochenaufgabe von {house} mitgeholfen: {title}.",
+    "reached": "Mit {house} die Wochenaufgabe geschafft: {title}.",
+    "best": "Mit {house} bei der Wochenaufgabe am weitesten gekommen: {title}."
+  },
+  "page": {
+    "title": "Wochenaufgabe",
+    "close": "Schließen",
+    "hint": "Esc schließt das Buch",
+    "keep": "Nein, zurück",
+    "unknown": "Unbekannt",
+    "member": "{name}, {house}",
+    "noHouse": "Ohne Haus",
+    "amount": "{done} von {goal}",
+    "ways": {
+      "week": "Aufgabe",
+      "past": "Rückblick",
+      "staff": "Leitung"
+    },
+    "houses": {
+      "gryffindor": "Gryffindor",
+      "hufflepuff": "Hufflepuff",
+      "ravenclaw": "Ravenclaw",
+      "slytherin": "Slytherin"
+    },
+    "tasks": {
+      "lessons": {
+        "title": "Kein Platz bleibt leer",
+        "text": "Geht in den Unterricht und bleibt bis zum Schluss."
+      },
+      "topics": {
+        "title": "Wieder etwas dazugelernt",
+        "text": "Lernt Zauber und Themen, die ihr noch nicht könnt."
+      },
+      "brewing": {
+        "title": "Feuer unter die Kessel",
+        "text": "Braut Tränke. Welche, ist uns gleich, Hauptsache, sie gelingen."
+      },
+      "gathering": {
+        "title": "Mit vollen Körben zurück",
+        "text": "Geht hinaus und sammelt Zutaten."
+      },
+      "duels": {
+        "title": "Verbeugen, Zauberstab hoch",
+        "text": "Duelliert euch. Ob ihr gewinnt oder verliert, spielt keine Rolle."
+      },
+      "evening": {
+        "title": "Der Duellierklub ruft",
+        "text": "Tretet bei den Turnieren des Duellierklubs an."
+      },
+      "letters": {
+        "title": "Tinte an den Fingern",
+        "text": "Schreibt Briefe, und zwar an möglichst viele verschiedene Leute."
+      },
+      "reading": {
+        "title": "Bis zur letzten Seite",
+        "text": "Lest in der Bibliothek Bücher, die ihr noch nicht kennt."
+      },
+      "homework": {
+        "title": "Tinte trocknen lassen",
+        "text": "Lest eure Kapitel und gebt eure Hausaufgaben ab, bevor die Woche um ist."
+      },
+      "meals": {
+        "title": "Alle an den Tisch",
+        "text": "Kommt zu den Mahlzeiten in die Große Halle."
+      },
+      "pets": {
+        "title": "Kein Napf bleibt leer",
+        "text": "Kümmert euch um eure Tiere und füttert sie jeden Tag."
+      },
+      "journeys": {
+        "title": "Raus aus dem Schloss",
+        "text": "Verreist und seht euch etwas Neues an."
+      }
+    },
+    "units": {
+      "lesson": "Unterrichtsstunden besucht",
+      "topic": "Themen gelernt",
+      "potion": "Tränke gebraut",
+      "ingredient": "Zutaten gesammelt",
+      "duel": "Duelle ausgetragen",
+      "evening": "Turniere mitgemacht",
+      "letter": "Briefe angekommen",
+      "book": "Bücher gelesen",
+      "homework": "Hausaufgaben abgegeben",
+      "meal": "Mahlzeiten besucht",
+      "pet": "Tiere gefüttert",
+      "journey": "Reisen gemacht"
+    },
+    "rules": {
+      "lesson": "Eine Stunde zählt, wenn du bis zum Schluss dabei bist.",
+      "topic": "Jedes neue Thema zählt einmal, ob aus dem Unterricht oder selbst gelernt.",
+      "potion": "Jeder fertige Trank zählt.",
+      "ingredient": "Alles zählt, was du draußen selbst sammelst.",
+      "duel": "Mit derselben Figur zählt in dieser Woche nur ein Duell. Such dir also immer neue Gegner.",
+      "evening": "Jedes Turnier, bei dem du antrittst, zählt einmal.",
+      "letter": "Ein Brief zählt, sobald er geöffnet wurde, und für jede Figur nur einmal in dieser Woche.",
+      "book": "Ein Buch zählt, wenn du es zum ersten Mal ausliest.",
+      "homework": "Jede Hausaufgabe zählt einmal, sobald du sie abgibst.",
+      "meal": "Jede Mahlzeit zählt einmal am Tag.",
+      "pet": "Jedes Tier zählt einmal am Tag.",
+      "journey": "Jedes Ziel zählt einmal am Tag."
+    },
+    "stages": {
+      "none": "Noch nichts geschafft",
+      "begun": "Hat angefangen",
+      "half": "Etwa auf halbem Weg",
+      "near": "Fast am Ziel",
+      "done": "Am Ziel"
+    },
+    "week": {
+      "noneTitle": "Noch keine Aufgabe",
+      "none": "Sobald die nächste Aufgabe feststeht, findet ihr sie hier.",
+      "until": "Zeit bis {time}",
+      "over": "Die Zeit ist um, gleich wird ausgezählt.",
+      "goalPoints": {
+        "one": "Schafft ein Haus die Aufgabe, bekommt es {count} Punkt.",
+        "other": "Schafft ein Haus die Aufgabe, bekommt es {count} Punkte."
+      },
+      "bestPoints": {
+        "one": "Das Haus, das am weitesten kommt, bekommt {count} Punkt dazu.",
+        "other": "Das Haus, das am weitesten kommt, bekommt {count} Punkte dazu."
+      },
+      "share": "Dein Anteil",
+      "today": "Heute",
+      "whole": "In dieser Woche",
+      "exempt": "Diese Aufgabe gehört den Schülerinnen und Schülern. Was du selbst machst, zählt nicht mit.",
+      "helpers": "Wer mitgeholfen hat",
+      "nobody": "Bisher noch niemand. Mach den Anfang.",
+      "others": "So weit sind die anderen",
+      "houses": "Die vier Häuser",
+      "guest": "Du gehörst zu keinem Haus und siehst nur, wie weit die vier sind."
+    },
+    "past": {
+      "title": "Frühere Aufgaben",
+      "none": "Hier steht noch nichts. Nach der ersten Woche findet ihr hier, wie es ausgegangen ist.",
+      "span": "{from} bis {to}",
+      "best": "Vorn: {houses}",
+      "noBest": "Kein Haus kam weit genug",
+      "house": "Haus",
+      "done": "Stand",
+      "points": "Punkte",
+      "reached": "geschafft",
+      "furthest": "ganz vorn",
+      "unit": "Gezählt wurde: {unit}.",
+      "share": "Dein Anteil: {amount}",
+      "noShare": "Du warst bei dieser Aufgabe nicht dabei."
+    },
+    "staff": {
+      "title": "Diese Woche",
+      "running": "Es läuft „{title}“.",
+      "nothing": "Es läuft keine Aufgabe.",
+      "house": "Haus",
+      "heads": "Aktive",
+      "done": "Stand",
+      "redrawnTitle": "Zuletzt neu ausgelost",
+      "redrawnBy": "{date}, {name}: {reason}",
+      "reason": "Warum soll es eine andere Aufgabe sein?",
+      "reasonHint": "Der Grund wird festgehalten",
+      "reasonShort": {
+        "one": "Schreib mindestens {count} Zeichen.",
+        "other": "Schreib mindestens {count} Zeichen."
+      },
+      "redraw": "Neu auslosen",
+      "entry": "{unit}. {state}",
+      "choose": "Welche Aufgabe kommt?",
+      "chooseHint": "Wähl eine aus oder überlass es dem Los.",
+      "lot": "Das Los entscheidet",
+      "lotHint": "Gezogen wird, was lange nicht dran war",
+      "ask": "Neue Aufgabe?",
+      "askText": "„{title}“ endet sofort. Was die Häuser dafür getan haben, zählt nicht mehr, und Punkte gibt es keine.",
+      "nextTask": "Ab sofort läuft „{next}“, bis {time}.",
+      "nextLot": "Das Los zieht sofort eine neue Aufgabe, sie läuft bis {time}.",
+      "yes": "Ja, neu auslosen"
+    },
+    "states": {
+      "open": "Kann gezogen werden.",
+      "recent": "War vor Kurzem dran.",
+      "quiet": "Kam im Spiel lange nicht vor, das Los lässt sie aus.",
+      "running": "Läuft gerade.",
+      "awaited": "Dafür kommt aus dem Spiel noch keine Meldung.",
+      "missing": "Das Modul dafür läuft nicht."
+    },
+    "preview": {
+      "leader": "Ambrose Thistlewood",
+      "reason": "Der Kamin im Dorf ist noch nicht aufgestellt.",
+      "redrawn": "Die neue Aufgabe läuft.",
+      "longTitle": "Haltet die Gewächshäuser warm, bis der Frost wieder vorbei ist",
+      "longText": "In den Gewächshäusern fehlt es an allem, und der Winter kommt früher als sonst. Braut, was ihr könnt, und sagt auch denen Bescheid, die ihr sonst nie im Kerker seht.",
+      "names": {
+        "n0": "Elspeth Marlowe",
+        "n1": "Tobias Finch",
+        "n2": "Rosalind Ashcombe",
+        "n3": "Imogen Blackwood",
+        "n4": "Cassius Greenhalgh",
+        "n5": "Beatrix Penhallow",
+        "n6": "Linus Fairweather",
+        "n7": "Ottilie von Rabenau",
+        "n8": "Bartholomew Montgomery-Featherstone",
+        "n9": "Hester Quill"
+      }
+    }
+  }
+}

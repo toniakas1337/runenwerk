@@ -1,0 +1,35 @@
+{
+  "name": "rw-menu",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Radial menu on a held key, main menu with character, bank, house cup, hud and keys, and the emote screen.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/menu.css",
+      "page/areas.css",
+      "page/cup.css",
+      "page/wheel.css",
+      "page/emotes.css",
+      "page/hourglass.js",
+      "page/device.js",
+      "page/wheel.js",
+      "page/emotes.js",
+      "page/menu.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters"],
+    "optional": ["permissions", "keys", "house", "money", "jobs", "emotes"]
+  }
+}

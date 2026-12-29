@@ -1,0 +1,441 @@
+{
+  "title": "Lodgings",
+  "failed": "That did not work. Try again in a moment.",
+  "tooFast": "Not so fast. One moment.",
+  "notReady": "The lodgings are not ready yet. Try again in a moment.",
+  "noCharacter": "Choose a character first.",
+  "unknown": "Unknown",
+  "coins": {
+    "one": "{count} galleon",
+    "other": "{count} galleons"
+  },
+  "kinds": {
+    "room": "Room",
+    "flat": "Flat"
+  },
+  "door": {
+    "spot": "Go to the door",
+    "gone": "This lodging no longer exists.",
+    "left": "You are no longer standing at the door.",
+    "stuck": "The door is stuck. Try again in a moment.",
+    "unconscious": "You are unconscious and cannot get through the door.",
+    "duel": "You cannot go through the door in the middle of a duel.",
+    "frozen": "You cannot move right now.",
+    "fight": {
+      "one": "You were just in a fight. Wait another {count} second.",
+      "other": "You were just in a fight. Wait another {count} seconds."
+    }
+  },
+  "inside": {
+    "exit": "Go outside",
+    "chest": "Open the chest",
+    "already": "You are inside already.",
+    "notYours": "That belongs to another lodging.",
+    "ended": "The lease of “{title}” has ended. You are back outside the door.",
+    "closed": "This lodging no longer exists. You are back outside.",
+    "wokeOutside": "You no longer have a key here and are back outside the door.",
+    "sentOut": "You were asked to leave.",
+    "guestsOut": "Your guests are back outside the door.",
+    "noGuests": "You have no guests right now."
+  },
+  "knock": {
+    "title": "A knock at the door",
+    "question": "{name} is at the door. Let them in?",
+    "yes": "Let them in",
+    "no": "Not now",
+    "pause": "You have only just knocked. Wait a moment.",
+    "nobody": "You knock at “{title}”, but nobody is in.",
+    "knocked": "You knock at “{title}”.",
+    "declined": "Nobody wants visitors right now.",
+    "silence": "Nobody opens."
+  },
+  "lease": {
+    "gone": "You have no lease here.",
+    "taken": "Somebody lives here now.",
+    "rentChanged": "The rent has just changed. Have another look.",
+    "limit": {
+      "one": "You already have a lodging. Give notice there first, then you can move in here.",
+      "other": "You cannot rent more than {count} lodgings. Give notice for one of them first."
+    },
+    "notForYou": "This is not let to you.",
+    "noMoney": "You do not have enough money for that.",
+    "rented": "“{title}” is yours now. Use the key at the door to go in.",
+    "leaving": "You have given notice. You can pay again once you decide to stay.",
+    "farAhead": "You cannot pay any further ahead.",
+    "paid": "Paid. Your rent is settled until {day}.",
+    "notice": "Notice given. You can live in “{title}” until {day}.",
+    "stays": "You are staying in “{title}”. The next rent is due on {day}.",
+    "arrears": "The rent for “{title}” is open: {coins}. Pay it by {day}, or your lease ends.",
+    "charged": "The rent for “{title}” is paid: {coins}. The next one is due on {day}.",
+    "reminder": "The rent for “{title}” is due on {day}: {coins}. You do not have that much right now."
+  },
+  "ended": {
+    "left": "You have moved out of “{title}”.",
+    "arrears": "The rent for “{title}” stayed open for too long, your lease has ended.",
+    "evicted": "Your lease of “{title}” was ended. The reason: {note}",
+    "goods": "Your things from the chest are waiting for you. You find them under “Lodgings” and collect them at any lodging door."
+  },
+  "rent": {
+    "memo": "Rent for {title}",
+    "refund": "Rent returned for {title}"
+  },
+  "keys": {
+    "notNear": "This person is no longer standing next to you.",
+    "has": "{name} already has a key.",
+    "tooMany": "There are no more than {max} keys here. Take one back first.",
+    "received": "{name} gave you a key to “{title}”.",
+    "given": "{name} now has a key.",
+    "gone": "This key no longer exists.",
+    "lost": "{name} took back the key to “{title}”.",
+    "taken": "{name} no longer has a key.",
+    "returned": "{name} gave you back the key to “{title}”.",
+    "handedBack": "You gave back the key to “{title}”.",
+    "chestOn": "{name} may use the chest now, too.",
+    "chestOff": "{name} may no longer use the chest."
+  },
+  "chest": {
+    "left": "You are no longer standing at the chest.",
+    "locked": "The chest is locked for you.",
+    "tooManyKinds": "No more than {max} different things fit into the chest.",
+    "tooMuch": "That is too much, there is room for {free} more.",
+    "full": "The chest is full.",
+    "notThis": "You cannot put that into the chest.",
+    "notSoMany": "You do not carry that many: {name}.",
+    "fewer": "There are not that many left: {name}.",
+    "noRoom": "You have no room for that in your bag.",
+    "gone": "That is no longer in the chest.",
+    "stowed": "Put into the chest: {amount} × {name}.",
+    "taken": "Taken out: {amount} × {name}."
+  },
+  "stored": {
+    "notHere": "Go to the door of a lodging for that.",
+    "gone": "That is no longer waiting for you here.",
+    "fetched": "Collected: {amount} × {name}."
+  },
+  "way": {
+    "on": "“{title}” is on your map now.",
+    "off": "“{title}” is no longer on your map."
+  },
+  "staff": {
+    "badTitle": "The name needs {min} to {max} characters.",
+    "badReason": "The reason needs {min} to {max} characters.",
+    "roomGone": "This interior no longer exists.",
+    "noArea": "That does not work here. The server does not know this area right now.",
+    "tooManyRooms": "There can be no more than {max} interiors.",
+    "roomSaved": "“{title}” is set up. Now stand at the chest and place it.",
+    "tooFar": "The entrance and the chest are too far apart.",
+    "entryMoved": "Whoever enters “{title}” now arrives here.",
+    "chestPlaced": "The chest of “{title}” is here now.",
+    "roomRemoved": "The interior “{title}” is removed.",
+    "badRent": "The rent has to be between 0 and {max} galleons.",
+    "noChest": "“{title}” has no chest yet.",
+    "otherArea": "The door and the interior have to be in the same area.",
+    "otherAreaVisit": "You have to be in the same area as the lodging for that.",
+    "badKind": "There is no such kind of lodging.",
+    "tooMany": "There can be no more than {max} lodgings.",
+    "saved": "“{title}” can be rented now.",
+    "changed": "“{title}” is changed.",
+    "doorMoved": "The door of “{title}” is here now.",
+    "removed": "“{title}” is removed.",
+    "notAllowed": "Only the team may do that.",
+    "isFree": "Nobody lives here right now.",
+    "ended": "The lease of “{title}” is ended.",
+    "roomBusy": "Somebody is in this interior right now.",
+    "roomUsed": "There are still doors leading to this interior.",
+    "stillRented": "Somebody has just moved in here.",
+    "inspected": "The inspection is in the history now."
+  },
+  "log": {
+    "put": "{name} puts into the chest: {detail}",
+    "take": "{name} takes out of the chest: {detail}",
+    "inspect": "{name} inspects for the team: {detail}",
+    "visit": "{name} goes in for the team: {detail}",
+    "rented": "{name} moves in, rent {detail}",
+    "notice": "{name} gives notice",
+    "stays": "{name} takes back the notice",
+    "keyGiven": "{name} gives {detail} a key",
+    "keyTaken": "{name} takes the key back from {detail}",
+    "keyReturned": "{name} hands back the key",
+    "chestOpened": "{name} lets {detail} use the chest",
+    "chestClosed": "{name} no longer lets {detail} use the chest",
+    "ended": {
+      "left": "{name} moves out",
+      "arrears": "The lease of {name} ends, the rent stayed open",
+      "evicted": "{name} ends the lease: {detail}"
+    }
+  },
+  "chronicle": {
+    "first": "Moved into “{title}”"
+  },
+  "items": {
+    "WoundCleaning": "Wiggenweld Potion",
+    "Edurus": "Edurus Potion",
+    "Maxima": "Maxima Potion",
+    "AMFillPotion": "Focus Potion",
+    "AutoDamagePotion": "Thunderbrew",
+    "FelixFelicis": "Felix Felicis",
+    "InvisibilityPotion": "Invisibility Potion",
+    "ChompingCabbage_Byproduct": "Chomping Cabbage",
+    "Mandrake_Byproduct": "Mandrake",
+    "VenomousTentacula_Byproduct": "Venomous Tentacula",
+    "Dittany_Byproduct": "Dittany",
+    "Wolf_Byproduct": "Wolf Hair",
+    "Spider_Fang": "Spider Fang",
+    "AshwinderEggs": "Ashwinder Eggs",
+    "HorklumpJuice": "Horklump Juice",
+    "LacewingFlies": "Lacewing Flies",
+    "LeechJuice": "Leech Juice",
+    "Moonstone": "Moonstone",
+    "Fertiliser": "Fertiliser"
+  },
+  "setup": {
+    "title": "Lodgings",
+    "name": "Lodgings",
+    "about": "The doors in the village behind which players rent a home. They are created and linked to an interior under “More settings”.",
+    "rented": "rented",
+    "free": "empty",
+    "noChest": "There is no chest in the interior “{title}” yet.",
+    "noRoom": "There is no interior yet. Create that first, then the front doors in the village.",
+    "noLodging": "There is no lodging yet, nobody can rent anything.",
+    "desk": {
+      "group": "In the village and the castle",
+      "name": "Lodgings",
+      "about": "Create interiors and front doors, change the rent, see who lives where and give notice if you have to."
+    }
+  },
+  "page": {
+    "title": "Lodgings",
+    "close": "Close",
+    "hint": "Esc closes the book",
+    "cancel": "Cancel",
+    "save": "Save",
+    "purse": "{balance} in the account, {cash} in the pouch",
+    "coins": {
+      "one": "{amount} galleon",
+      "other": "{amount} galleons"
+    },
+    "days": {
+      "one": "{days} day",
+      "other": "{days} days"
+    },
+    "metres": {
+      "one": "{metres} metre away",
+      "other": "{metres} metres away"
+    },
+    "rent": {
+      "week": "{coins} a week",
+      "days": "{coins} for {days} days"
+    },
+    "sections": {
+      "label": "Chapters",
+      "mine": "Home",
+      "free": "To let",
+      "stored": "In storage",
+      "offer": "Lease",
+      "chest": "Chest",
+      "lodgings": "Lodgings",
+      "rooms": "Interiors",
+      "inspection": "Inspection"
+    },
+    "facts": {
+      "rent": "Rent",
+      "nextRent": "Rent after that",
+      "tenant": "Rented by",
+      "chest": "Chest",
+      "pieces": "Room for {pieces} pieces",
+      "keys": "Keys",
+      "keyCount": {
+        "one": "{count} to give away",
+        "other": "{count} to give away"
+      },
+      "way": "Way",
+      "given": "Keys given",
+      "area": "Area"
+    },
+    "amount": {
+      "label": "Amount",
+      "less": "One less",
+      "more": "One more"
+    },
+    "map": {
+      "show": "Show on the map",
+      "hide": "Take off the map"
+    },
+    "mine": {
+      "title": "Your home",
+      "keyFrom": "Key from {name}",
+      "isOpen": "Rent open",
+      "paidUntil": "Paid until",
+      "openUntil": "Pay by",
+      "endsOn": "Ends on",
+      "chestOpen": "You may use the chest",
+      "chestShut": "Locked for you",
+      "late": "The rent is open. If you do not pay in time, the lease ends. We then keep your things for you.",
+      "payNow": "Pay the rent now",
+      "payAhead": "Pay ahead"
+    },
+    "notice": {
+      "do": "Give notice",
+      "stay": "Stay after all",
+      "title": "Really give notice?",
+      "text": "You can live in “{title}” until {day}. After that somebody else can move in. We keep whatever is still in the chest for you.",
+      "yes": "Give notice",
+      "no": "Rather not"
+    },
+    "handBack": {
+      "do": "Give the key back",
+      "title": "Give the key back?",
+      "text": "You will no longer get into “{title}” on your own.",
+      "yes": "Give it back",
+      "no": "Keep it"
+    },
+    "keys": {
+      "title": "Keys",
+      "sum": "{used} of {max} given away",
+      "withChest": "Door and chest",
+      "doorOnly": "Only the door",
+      "withChestText": "This key opens the door and the chest.",
+      "doorOnlyText": "This key opens the door, but not the chest.",
+      "change": "Change",
+      "openChest": "Allow the chest",
+      "shutChest": "Lock the chest",
+      "take": "Take the key back",
+      "give": "Give away a key",
+      "whom": "Who do you give a key to?",
+      "nobody": "Nobody is close enough right now. You can be no more than {metres} metres apart.",
+      "look": "Look again"
+    },
+    "guests": {
+      "title": "Visiting",
+      "out": "Ask the guests to leave"
+    },
+    "free": {
+      "title": "To let",
+      "hint": "You rent right at the door.",
+      "empty": "Nothing is free right now. Have another look later.",
+      "otherArea": "in another area",
+      "how": "Go to the door and read the lease there. If you like it, you move in at once."
+    },
+    "stored": {
+      "title": "Kept for you",
+      "hint": "This was in your chest when the lease ended.",
+      "where": "You can collect your things at the door of any lodging. Go there and open “Lodgings” again.",
+      "fetch": "Collect",
+      "all": "All {amount}"
+    },
+    "offer": {
+      "title": "Lease",
+      "isFree": "{kind}, free right now",
+      "paying": "You pay the first rent when you move in, it covers {days}. After that the rent leaves your account by itself.",
+      "pouch": "If the account does not hold enough, we take the galleons from your pouch as soon as you are in the game.",
+      "grace": "If there is no money at all, we let you know. You then have {days} before the lease ends.",
+      "goods": "Your things are never lost. When the lease ends, we keep what is in the chest for you.",
+      "notice": "You can give notice at any time. You then stay for as long as you have paid.",
+      "account": "In the account",
+      "cash": "In the pouch",
+      "first": "First rent",
+      "rent": "Move in",
+      "noMoney": "You do not have enough money for that."
+    },
+    "chest": {
+      "title": "Chest",
+      "space": "{title}, {used} of {max} pieces used",
+      "empty": "The chest is empty. Choose something on the right to put into it.",
+      "bag": "Your bag",
+      "bagHint": "Choose something and put it into the chest.",
+      "bagEmpty": "You carry nothing that fits into the chest.",
+      "take": "Take out",
+      "put": "Put in",
+      "all": "All {amount}"
+    },
+    "reason": {
+      "label": "Reason",
+      "short": "Write a few words about why."
+    },
+    "errors": {
+      "title": "The name needs at least {min} characters.",
+      "rent": "Enter a rent from 0 to {max} galleons."
+    },
+    "fields": {
+      "title": "Name",
+      "rent": "Rent",
+      "kind": "Kind",
+      "room": "Interior"
+    },
+    "lodgings": {
+      "title": "Lodgings",
+      "sum": "{rented} of {all} rented, {late} with open rent",
+      "free": "free",
+      "nobody": "nobody",
+      "empty": "There are no lodgings yet.",
+      "new": "New lodging",
+      "newHint": "Stand outside in front of the door and look at it. People knock and rent where you stand.",
+      "noRoom": "You need an interior with a chest first.",
+      "toRooms": "To the interiors",
+      "kindNote": "Room for {pieces} pieces, {keys} keys",
+      "create": "Set up lodging",
+      "change": "Change name and rent",
+      "changeHint": "A new rent only counts for the next lease. Whoever lives here already keeps paying what was agreed.",
+      "moveDoor": "Move the door here"
+    },
+    "end": {
+      "do": "End the lease",
+      "title": "End the lease",
+      "text": "{name} loses the lodging at once and reads your reason. The things from the chest go into storage.",
+      "yes": "End it"
+    },
+    "remove": {
+      "do": "Remove",
+      "title": "Remove lodging",
+      "rented": "{name} still lives in “{title}”, loses the lodging at once and reads your reason. The things from the chest go into storage.",
+      "free": "“{title}” disappears from the world. The interior stays.",
+      "yes": "Remove",
+      "no": "Keep"
+    },
+    "inspect": {
+      "do": "Inspect",
+      "title": "Inspect the lodging",
+      "text": "You see what is in the chest and what happened here. Your reason goes into the history.",
+      "yes": "Inspect"
+    },
+    "visit": {
+      "do": "Go in",
+      "title": "Enter the lodging",
+      "text": "You get in without a key. Your reason goes into the history.",
+      "yes": "Go in"
+    },
+    "inspection": {
+      "hint": "This inspection is in the history.",
+      "holders": "Keys with",
+      "inside": "Inside right now",
+      "nobody": "nobody",
+      "log": "History",
+      "noLog": "Nothing has happened here yet.",
+      "close": "End the inspection"
+    },
+    "rooms": {
+      "title": "Interiors",
+      "hint": "Several doors may lead to the same interior. Each lodging has it to itself.",
+      "new": "New interior",
+      "newHint": "Stand in the room, exactly where people should arrive behind the door.",
+      "create": "Set up interior",
+      "hasChest": "Placed",
+      "noChest": "The chest is still missing",
+      "missing": "Still missing",
+      "unused": "no door yet",
+      "usedBy": "Used behind",
+      "uses": {
+        "one": "{count} door",
+        "other": "{count} doors"
+      },
+      "advice": "To move something, stand at the new place first.",
+      "chestAdvice": "Stand in the room where the chest should be. Until then nobody can move in here.",
+      "placeChest": "Place the chest here",
+      "moveChest": "Move the chest here",
+      "moveEntry": "Move the entrance here",
+      "remove": "Remove",
+      "removeTitle": "Remove interior",
+      "removeText": "“{title}” is forgotten. The place in the world stays as it is."
+    }
+  }
+}

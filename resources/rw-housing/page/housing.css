@@ -1,0 +1,81 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.preview {
+  background: linear-gradient(#9fb6cf, #d9c7a6 46%, #5d6f4c 47%, #33402f);
+}
+
+.page-band .page-actions {
+  margin-top: 0;
+}
+
+.page-row {
+  margin-top: .8rem;
+}
+
+.advice {
+  max-width: 50rem;
+  margin-top: 2rem;
+  color: var(--rw-paper-muted);
+}
+
+.late,
+#obstacle {
+  margin-top: 1.4rem;
+  color: var(--rw-ember);
+}
+
+.term {
+  padding: 1rem 0;
+  font-size: 2.1rem;
+  line-height: 1.35;
+}
+
+.term:first-child {
+  padding-top: 0;
+}
+
+.term + .term {
+  background: linear-gradient(90deg, rgb(var(--rw-gold-rgb) / .22), rgb(var(--rw-gold-rgb) / .1)) no-repeat 0 0 / 100% var(--rw-hairline);
+}
+
+#offer-bill .bill-row {
+  min-height: 4.4rem;
+}
+
+#offer-bill .total {
+  min-height: 5.4rem;
+}
+
+#offer-bill .bill-row:nth-last-child(2) {
+  background: none;
+}
+
+.deal-line {
+  display: flex;
+  align-items: center;
+  gap: 2.2rem;
+  margin-top: 1rem;
+}
+
+.people {
+  max-height: 34rem;
+  margin-top: 1rem;
+}
+
+.log-line {
+  padding: .8rem 0;
+}
+
+.log-line span {
+  display: block;
+}
+
+#lodging-body .level,
+#lodging-body .page-sub:first-child {
+  margin-top: 0;
+}
+
+.page-scroll .page-sigil {
+  display: block;
+  margin: 14rem auto 0;
+}

@@ -1,0 +1,260 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+:root {
+    --rw-ink: #0d0f11;
+    --rw-ink-rgb: 11 13 15;
+    --rw-gold: #8bb0a9;
+    --rw-gold-light: #cfe5e0;
+    --rw-gold-deep: #55706b;
+    --rw-gold-rgb: 196 224 218;
+    --rw-gleam: #f3fbf9;
+    --rw-paper: #eceeee;
+    --rw-paper-muted: #b5bcbe;
+    --rw-paper-muted-rgb: 181 188 190;
+    --rw-ember: #ec8f74;
+    --rw-ember-rgb: 236 143 116;
+    --rw-green: #a9d3a0;
+    --rw-green-rgb: 169 211 160;
+    --rw-news: #a9d3a0;
+
+    --rw-house: #98a4aa;
+    --rw-house-light: #d8dfe2;
+    --rw-house-deep: #3c464b;
+    --rw-house-rgb: 152 164 170;
+    --rw-house-cover: #2b2f32;
+    --rw-house-cover-light: #4a5054;
+
+    --rw-ground: #16191c;
+    --rw-ground-rgb: 22 25 28;
+    --rw-ground-deep: #0f1214;
+    --rw-ground-deep-rgb: 15 18 20;
+    --rw-dial-ground: #1a1e21;
+    --rw-ground-gleam-rgb: 139 176 169;
+    --rw-rune: #64807b;
+    --rw-rune-dim: #2b3634;
+    --rw-glint: #f7fdfc;
+    --rw-flare-rgb: 238 250 247;
+    --rw-spark-rgb: 244 252 250;
+    --rw-on-gold: #0f1716;
+    --rw-metal-line: #2f3a3a;
+    --rw-metal-line-rgb: 35 50 48;
+    --rw-ember-line-rgb: 76 32 20;
+    --rw-ember-pale: #f6cdbf;
+
+    --rw-book-gold: #93b5ae;
+    --rw-book-gold-light: #d3e8e3;
+    --rw-book-gold-deep: #87959a;
+    --rw-book-gold-rgb: 196 218 214;
+    --rw-book-gleam: #fff;
+    --rw-book-text: #f0f2f3;
+    --rw-book-text-muted: #c8d0d3;
+    --rw-book-text-muted-rgb: 200 208 211;
+    --rw-book-ember: #f9ab94;
+    --rw-book-ember-rgb: 249 171 148;
+    --rw-book-warning: #ec9279;
+    --rw-book-green: #b3dcab;
+    --rw-book-green-rgb: 179 220 171;
+    --rw-book-glow-rgb: 196 224 218;
+    --rw-book-mark-rgb: 186 214 208;
+
+    --rw-book-cover: #2b2f32;
+    --rw-book-cover-light: #4a5054;
+    --rw-book-page: #2b3034;
+    --rw-book-page-light: #373d42;
+    --rw-book-page-rgb: 43 48 52;
+    --rw-book-fold: #080a0a;
+    --rw-book-raised: #3f454a;
+    --rw-sheet: linear-gradient(90deg, #0e0f11, #262b2e 6%, #373d42 40%, #2b3034 88%, #262b2e 98.4%, #bcbcbd 98.6%);
+    --rw-rule: rgb(139 176 169 / .8);
+    --rw-sky-line: #cfd8da;
+    --rw-sky-figure: #dfe6e7;
+    --rw-sky-star: #f1f5f5;
+    --rw-moon-dark: #24282b;
+    --rw-moon-lit: #eceeec;
+    --rw-moon-seas: #9aa1a0;
+    --rw-seal-sign: #23292a;
+    --rw-cover-shine-rgb: 240 246 245;
+    --rw-emblem-light: #d4dbdd;
+    --rw-emblem: #909d9f;
+    --rw-emblem-deep: #667173;
+    --rw-emblem-shade: #0e0f11;
+
+    --rw-pointer: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 62 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='0' y2='1'%3E%3Cstop stop-color='%23d4dbdd'/%3E%3Cstop offset='.5' stop-color='%23849194'/%3E%3Cstop offset='1' stop-color='%234c5456'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill-rule='evenodd' d='M16 12A12 12 0 1 0 16 36A12 12 0 0 0 27 28L60 24L27 20A12 12 0 0 0 16 12ZM16 18A6 6 0 1 1 16 30A6 6 0 0 1 16 18Z' fill='url(%23g)' stroke='%23181c1c' stroke-width='1.4'/%3E%3C/svg%3E");
+    --rw-hand: #c2cbcd;
+    --rw-hand-line: #2b3132;
+    --rw-hand-hub: #4c5456;
+    --rw-hand-hub-line: #bcc5c7;
+    --rw-fitting-line: #3a4041;
+    --rw-pin: radial-gradient(circle at 36% 30%, #d9e0e1, #849194 40%, #4c5456 78%, #2b3132);
+    --rw-tag-metal: linear-gradient(#b7c0c2, #7b8789 22%, #677274 60%, #41484a);
+    --rw-tag-rivet: #d6dedf;
+    --rw-tag-rivet-edge: #4c5456;
+    --rw-tag-edge-rgb: 8 10 11;
+    --rw-brass: conic-gradient(from 20deg, #434b4c, #a6b0b3 9%, #575f61 17%, #363c3d 28%, #879395 38%, #c8d0d2 45%, #5e6668 54%, #303637 66%, #778284 78%, #b3bdbf 85%, #434b4c);
+    --rw-brass-line: #1b2122;
+    --rw-brass-shine: #d4dcdd;
+    --rw-brass-edge: #778284;
+    --rw-brass-rim: #a6b0b3;
+    --rw-brass-cross: #737b7d;
+    --rw-brass-mark: #484d4f;
+
+    --rw-wax: #3f6660;
+    --rw-wax-light: #6d958e;
+    --rw-wax-deep: #21403c;
+    --rw-silk-1: #7a4a46;
+    --rw-silk-2: #47627a;
+    --rw-silk-3: #46685a;
+    --rw-silk-4: #6b6246;
+    --rw-silk-5: #5d5575;
+    --rw-silk-6: #426a70;
+    --rw-silk-club: #74503f;
+    --rw-silk-tasks: #465a7c;
+    --rw-silk-staff: #5f5072;
+
+    --rw-slip-ground: #eceded;
+    --rw-slip-text: #1d2224;
+    --rw-slip-text-muted: #4c565a;
+    --rw-slip-gold: #4c6a64;
+    --rw-slip-gold-light: #24564f;
+    --rw-slip-gold-deep: #828d90;
+    --rw-slip-gold-rgb: 36 86 79;
+    --rw-slip-gleam: #101a19;
+    --rw-slip-rule: rgb(95 125 119 / .8);
+    --rw-slip-ember: #9c3a24;
+    --rw-slip-ember-rgb: 156 58 36;
+    --rw-slip-green: #33612f;
+    --rw-slip-green-rgb: 51 97 47;
+    --rw-slip-margin-rgb: 95 125 119;
+    --rw-slip-shade-rgb: 84 94 98;
+    --rw-slip-button: #8bb0a9;
+    --rw-slip-button-light: #a6c8c1;
+    --rw-slip-on-ember: #fdf5f2;
+
+    --rw-leaf-ground: #e6e7e5;
+    --rw-leaf-shade-rgb: 84 92 94;
+    --rw-leaf-text: #202527;
+    --rw-leaf-text-muted: #555e61;
+    --rw-leaf-gold-light: #24564f;
+    --rw-leaf-caret: #24564f;
+    --rw-leaf-bar: #8b9797;
+    --rw-leaf-hint: #596265;
+    --rw-leaf-mark: #a6c8c1;
+    --rw-leaf-scrap: #d3d6d5;
+    --rw-print-ground: #e3e4e2;
+    --rw-print-fold-rgb: 52 58 60;
+    --rw-print-crease-rgb: 84 92 94;
+    --rw-print-head: #171b1d;
+    --rw-print-band: #3b4346;
+    --rw-print-line: #8d9698;
+    --rw-print-frame: #5f696c;
+    --rw-print-red: #24564f;
+    --rw-rod: #2b3032;
+    --rw-rod-edge: #545c5f;
+    --rw-rod-grain: #434a4d;
+
+    --rw-sheet-text: #22282a;
+    --rw-sheet-stain-rgb: 96 104 106;
+    --rw-sheet-ground: radial-gradient(ellipse 80% 80% at 50% 46%, #ebeceb, #dbdddc 70%, #b9bebe 100%);
+    --rw-sheet-roll: linear-gradient(#7f8787, #eff0ef 38%, #b9bfbf 66%, #5b6364);
+    --rw-sheet-line-rgb: 70 78 80;
+    --rw-sheet-date: #4c565a;
+    --rw-sheet-bar: #7f8b8b;
+    --rw-sheet-caret: #24564f;
+    --rw-sheet-wax: #3f6660;
+    --rw-sheet-wax-ring-rgb: 200 226 220;
+    --rw-sheet-wax-rune: #cfe5e0;
+    --rw-seal-read: #3b4545;
+    --rw-seal-read-rune: #8fa19e;
+    --rw-owl-letter: #dfe1df;
+    --rw-owl-seal: #4f7d75;
+
+    --rw-hud-shade-rgb: 9 11 12;
+    --rw-hud-face: #0e1113;
+    --rw-hud-trough: #0b0d0f;
+    --rw-hud-plate-rgb: 18 21 23;
+    --rw-hud-plate-cold: #121517;
+    --rw-hud-plate-core: #16191b;
+    --rw-hud-sign: #f6f8f8;
+    --rw-hud-glass-rgb: 12 15 17;
+    --rw-wheel-quarter-rgb: 30 35 38;
+
+    --rw-case-wood-rgb: 20 23 25;
+    --rw-case-hollow-rgb: 9 11 12;
+    --rw-case-plank: #23282a;
+    --rw-case-slip-rgb: 26 30 33;
+    --rw-tome-cover-rgb: 10 12 13;
+    --rw-tome-page: #22272a;
+    --rw-tome-page-edge: #1a1e21;
+    --rw-tome-fold: #0a0c0d;
+
+    --rw-letter-text: #1b2022;
+    --rw-letter-red: #163f39;
+    --rw-letter-stamp: #b4b9b8;
+    --rw-letter-star: #3f6660;
+    --rw-letter-postmark: #3a4649;
+    --rw-letter-veil-rgb: 14 16 18;
+    --rw-letter-veil-edge-rgb: 8 9 10;
+
+    --rw-ride-sky: linear-gradient(#14181b 0, #343c41 34%, #6f7678 58%, #b9b5ad 74%);
+    --rw-ride-far: #555d61;
+    --rw-ride-near: #343b3e;
+    --rw-ride-trees: #1e2326;
+    --rw-ride-ground: #101315;
+    --rw-ride-moon: #eceeec;
+    --rw-ride-coach: #090b0c;
+    --rw-ride-window: #d8e6e2;
+
+    --rw-paint-paper: #ddd5bd;
+    --rw-paint-leather: #83654f;
+    --rw-paint-tan: #ab9072;
+    --rw-paint-gold: #c5b17e;
+    --rw-paint-blue: #5f7aa6;
+    --rw-paint-sky: #b0c7db;
+    --rw-paint-red: #a1625e;
+    --rw-paint-green: #5c866e;
+    --rw-paint-violet: #7c709f;
+    --rw-paint-white: #f5f3ec;
+    --rw-paint-brown: #634e3e;
+    --rw-paint-steel: #b3b9c2;
+    --rw-paint-flame: #c69c75;
+}
+
+[data-house="gryffindor"] {
+    --rw-house: #c2655d;
+    --rw-house-light: #efb5ad;
+    --rw-house-deep: #6b3632;
+    --rw-house-rgb: 194 101 93;
+    --rw-house-cover: #4a3331;
+    --rw-house-cover-light: #6f4b47;
+    --rw-letter-stamp: #d3bdb9;
+}
+
+[data-house="hufflepuff"] {
+    --rw-house: #c9ae66;
+    --rw-house-light: #ebe0b8;
+    --rw-house-deep: #675a34;
+    --rw-house-rgb: 201 174 102;
+    --rw-house-cover: #454030;
+    --rw-house-cover-light: #6b6346;
+    --rw-letter-stamp: #c9c3ae;
+}
+
+[data-house="ravenclaw"] {
+    --rw-house: #7291bd;
+    --rw-house-light: #c2d3ea;
+    --rw-house-deep: #374c69;
+    --rw-house-rgb: 114 145 189;
+    --rw-house-cover: #303a47;
+    --rw-house-cover-light: #48586c;
+    --rw-letter-stamp: #b8c1cd;
+}
+
+[data-house="slytherin"] {
+    --rw-house: #639c80;
+    --rw-house-light: #b6d9c7;
+    --rw-house-deep: #33594a;
+    --rw-house-rgb: 99 156 128;
+    --rw-house-cover: #2f3f38;
+    --rw-house-cover-light: #475e54;
+    --rw-letter-stamp: #b6c5bd;
+}

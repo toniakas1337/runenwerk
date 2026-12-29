@@ -1,0 +1,38 @@
+{
+  "name": "rw-display",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The stage for every shop: goods float in front of the buyer as real objects of the game, only the buyer sees them. The project leads choose the models in the staff panel.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "client/bill.js",
+      "client/lens.js",
+      "client/math.js",
+      "client/scene.js",
+      "client/stage.js",
+      "client/watch.js",
+      "client/workshop.js",
+      "page/index.html",
+      "page/stage.css",
+      "page/stage.js",
+      "page/preview.js",
+      "page/models.html",
+      "page/models.css",
+      "page/models.js",
+      "page/modelspreview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "display": ["offer"] },
+    "requires": ["characters", "notify", "permissions"],
+    "optional": []
+  }
+}

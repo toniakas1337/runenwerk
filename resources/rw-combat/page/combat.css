@@ -1,0 +1,277 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+body {
+  pointer-events: none;
+}
+
+.backdrop {
+  background:
+    radial-gradient(ellipse 34% 44% at 16% 64%, rgb(196 128 60 / .5), transparent 70%),
+    radial-gradient(ellipse 28% 48% at 84% 28%, rgb(96 130 170 / .46), transparent 70%),
+    radial-gradient(ellipse 50% 30% at 56% 98%, rgb(70 84 60 / .55), transparent 70%),
+    linear-gradient(#1b1e24, #0d0f13);
+}
+
+.backdrop.bright {
+  background:
+    radial-gradient(ellipse 40% 50% at 20% 30%, rgb(255 244 214 / .9), transparent 70%),
+    radial-gradient(ellipse 36% 44% at 78% 60%, rgb(150 190 120 / .8), transparent 70%),
+    linear-gradient(#a9c4de, #8c9a86);
+}
+
+#veil {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(ellipse 72% 72% at 50% 50%, rgb(var(--rw-ink-rgb) / .3) 0, rgb(var(--rw-ink-rgb) / .62) 52%, rgb(var(--rw-ink-rgb) / .96) 100%);
+  animation: dusk 1600ms ease-out both, breathe 5600ms 1600ms ease-in-out infinite alternate;
+}
+
+#disc {
+  --rw-dial-size: 72rem;
+  --rw-ink-inset: 1.4rem;
+}
+
+#disc .dial-content {
+  top: 23%;
+  right: 23%;
+  bottom: 23%;
+  left: 23%;
+}
+
+#disc .wreath {
+  transform-origin: 0 0;
+  animation: revolve 260s linear infinite;
+}
+
+.deadline,
+.aid {
+  fill: none;
+  stroke-width: 2.6;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 300ms linear;
+}
+
+.deadline {
+  stroke: var(--rw-gleam);
+  filter: drop-shadow(0 0 .5rem rgb(var(--rw-gold-rgb) / .8));
+}
+
+.aid {
+  stroke: var(--rw-green);
+  filter: drop-shadow(0 0 .6rem rgb(var(--rw-green-rgb) / .85));
+}
+
+#heading {
+  font-size: 3.2rem;
+  white-space: nowrap;
+  text-shadow: 0 0 2rem rgb(var(--rw-gold-rgb) / .35), 0 0 .8rem #000;
+}
+
+#clock {
+  margin: .4rem 0 .2rem;
+  color: var(--rw-gleam);
+  font: 400 10rem / 1 var(--rw-ornate);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 3rem rgb(var(--rw-gold-rgb) / .55);
+}
+
+#destination {
+  white-space: nowrap;
+}
+
+#disc .divider {
+  width: 22rem;
+}
+
+#advice {
+  max-width: 30rem;
+  transition: color 400ms;
+}
+
+#disc[data-help="1"] #advice {
+  color: var(--rw-green);
+}
+
+#disc[data-help="1"] > .ink {
+  box-shadow: 0 0 7rem rgb(0 0 0 / .65), 0 0 5rem rgb(var(--rw-green-rgb) / .28), inset 0 0 9rem rgb(0 0 0 / .5);
+}
+
+#disc.open .dial-content {
+  animation: fade-in 700ms 420ms ease-out backwards;
+}
+
+#weak {
+  position: fixed;
+  top: 20rem;
+  left: 2.4rem;
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.2rem 6rem 1.2rem 1.6rem;
+  background: radial-gradient(closest-side, rgb(var(--rw-ink-rgb) / .62), rgb(var(--rw-ink-rgb) / .38) 55%, rgb(var(--rw-ink-rgb) / 0));
+  text-shadow: 0 .1rem .3rem #000, 0 0 .8rem rgb(var(--rw-ink-rgb) / 1);
+  animation: fade-in 600ms ease-out both;
+}
+
+#weak svg {
+  flex: none;
+  width: 5.2rem;
+  height: 5.2rem;
+  overflow: visible;
+}
+
+#weak .ground {
+  fill: rgb(var(--rw-ink-rgb) / .72);
+  stroke: var(--rw-gold-deep);
+  stroke-width: 1;
+}
+
+.supply {
+  fill: none;
+  stroke: var(--rw-ember);
+  stroke-width: 2.4;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 300ms linear;
+}
+
+#weak .diamond {
+  fill: var(--rw-ember);
+}
+
+#weak p {
+  display: grid;
+  gap: .3rem;
+}
+
+#weak b {
+  color: var(--rw-ember);
+  font: 700 var(--rw-small) / 1.1 var(--rw-engraved);
+  letter-spacing: .12em;
+}
+
+#grace {
+  color: var(--rw-paper);
+  font-variant-numeric: tabular-nums;
+}
+
+#edge {
+  position: fixed;
+  left: 0;
+  bottom: 17rem;
+  display: grid;
+  justify-items: center;
+  width: 100vw;
+}
+
+#help {
+  padding: 1.8rem 9rem;
+}
+
+#name {
+  font: italic 400 calc(3.4rem * var(--scale, 1)) / 1.1 var(--rw-ornate);
+  white-space: nowrap;
+  text-shadow: 0 0 2rem rgb(var(--rw-gold-rgb) / .4), 0 0 .8rem #000;
+}
+
+#fuse {
+  position: relative;
+  display: none;
+  width: 30rem;
+  height: 1.2rem;
+  margin: .7rem 0 .4rem;
+}
+
+#fuse::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: var(--rw-hairline);
+  background: rgb(var(--rw-gold-rgb) / .3);
+}
+
+.strand {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: .2rem;
+  margin-top: -.1rem;
+  background: var(--rw-green);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+#fuse .twinkle {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  margin: -.5rem 0 0 -.5rem;
+  background: radial-gradient(circle, #fff 0, var(--rw-green) 40%, rgb(var(--rw-green-rgb) / 0) 74%);
+}
+
+#line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  min-height: 3.8rem;
+  max-width: 46rem;
+}
+
+#line kbd {
+  background: rgb(var(--rw-ink-rgb) / .8);
+}
+
+[data-kind="helping"] #fuse {
+  display: block;
+}
+
+[data-kind="helping"] #line {
+  color: var(--rw-paper-muted);
+}
+
+#help.open {
+  animation: announce 380ms var(--rw-soft) both;
+}
+
+#help.open::before,
+#help.open::after {
+  animation: stretch 520ms var(--rw-soft) both;
+}
+
+.open .strand {
+  animation: grow var(--duration) linear both;
+}
+
+.open #fuse .twinkle {
+  animation: travel var(--duration) linear both;
+}
+
+@keyframes dusk {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes breathe {
+  from { opacity: 1; }
+  to { opacity: .8; }
+}
+
+@keyframes revolve {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes grow {
+  to { transform: scaleX(1); }
+}
+
+@keyframes travel {
+  to { transform: translateX(30rem); }
+}

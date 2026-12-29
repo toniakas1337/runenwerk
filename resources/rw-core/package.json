@@ -1,0 +1,15 @@
+{
+  "name": "rw-core",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Core of Runenwerk: modules register their services here and fetch those of the others, plus settings, language files, a rate limiter and the check at start.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": ["client/main.js"],
+    "exports": ["core"],
+    "errorBehavior": "stop"
+  }
+}

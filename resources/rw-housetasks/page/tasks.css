@@ -1,0 +1,50 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+:root {
+  --rw-silk-1: var(--rw-silk-tasks);
+  --rw-silk-2: var(--rw-silk-staff);
+}
+
+.preview {
+  background: linear-gradient(#9fb6cf, #d9c7a6 46%, #5d6f4c 47%, #33402f);
+}
+
+#reader {
+  overflow: hidden;
+  max-width: 40rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.book-foot .button {
+  height: 3.8rem;
+}
+
+.sigil-place {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+#share {
+  margin-top: 1rem;
+}
+
+#share .remark {
+  margin-top: .8rem;
+}
+
+#helpers {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+#week-reward {
+  margin-top: .4rem;
+}
+
+.book.busy button {
+  cursor: progress;
+}

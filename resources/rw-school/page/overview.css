@@ -1,0 +1,77 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#character-standing {
+  margin-top: .4rem;
+}
+
+#year-track {
+  display: block;
+  width: 59.6rem;
+  height: 4.4rem;
+  margin: .6rem 0 .2rem;
+  overflow: visible;
+}
+
+#year-track .way {
+  stroke: var(--rw-gold-deep);
+  stroke-width: 1.2;
+}
+
+#year-track .walked {
+  stroke: var(--rw-gold-light);
+  stroke-width: 2.4;
+}
+
+#year-track .week {
+  fill: var(--rw-book-page-light);
+  stroke: var(--rw-gold);
+  stroke-width: 1.4;
+}
+
+#year-track .week.past {
+  fill: var(--rw-gold-light);
+  stroke: var(--rw-gold-light);
+}
+
+#year-track .week.exam {
+  stroke: var(--rw-ember);
+}
+
+#year-track .week.exam.past {
+  fill: var(--rw-ember);
+}
+
+#year-track .pointer {
+  fill: #fff;
+  filter: drop-shadow(0 0 5px rgb(var(--rw-gold-rgb) / 1));
+}
+
+#school-week {
+  margin-top: 0;
+}
+
+#exam-note.lit {
+  color: var(--rw-ember);
+}
+
+#upcoming .entry {
+  min-height: 0;
+  padding: .5rem .2rem;
+  align-items: flex-start;
+}
+
+#upcoming .entry-value {
+  position: absolute;
+  top: .5rem;
+  right: .2rem;
+  max-width: 60%;
+  line-height: 1.25;
+}
+
+#upcoming .entry:last-child {
+  background: none;
+}
+
+#upcoming .running .entry-lead {
+  color: var(--rw-green);
+}

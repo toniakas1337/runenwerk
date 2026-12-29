@@ -1,0 +1,32 @@
+{
+  "name": "rw-curfew",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Curfew in the castle: at night students belong in their common rooms, and teachers, prefects and the caretaker may catch whoever sneaks around.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/curfew.css",
+      "page/dial.js",
+      "page/curfew.js",
+      "page/preview.js",
+      "page/bell.html",
+      "page/bell.css",
+      "page/bell.js",
+      "page/bell-preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "curfew": ["isOn", "since", "isCatcher"] },
+    "requires": ["characters", "groups", "db", "notify"],
+    "optional": ["permissions", "admin", "house", "jobs", "school", "downed", "chronicle", "housepoints"]
+  }
+}

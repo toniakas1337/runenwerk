@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="pranks.css" />
+    <link rel="stylesheet" href="duty.css" />
+  </head>
+  <body>
+    <main class="stage" id="den" data-t-aria-label="title" hidden>
+      <div id="kit">
+        <div class="halo"></div>
+        <div class="flare"></div>
+
+        <section class="dial" id="bomb">
+          <div class="ink"></div>
+          <svg class="layer" id="fuse" viewBox="-110 -110 220 220" aria-hidden="true"></svg>
+          <div class="dial-content" id="standing">
+            <p class="caption" id="rank-hint"></p>
+            <h2 class="ornate" id="rank"></h2>
+            <p id="fame-count"></p>
+            <p class="caption" id="fame-next"></p>
+          </div>
+          <div id="silver" hidden>
+            <canvas id="cup" width="520" height="520"></canvas>
+          </div>
+        </section>
+
+        <section id="sheet">
+          <h1 class="ornate part" id="heading"></h1>
+          <nav class="part" id="tabs" role="tablist" data-t-aria-label="tabs.label">
+            <button class="button quiet" type="button" role="tab" data-tab="bag"><span data-t="tabs.bag"></span></button>
+            <button class="button quiet" type="button" role="tab" data-tab="record"><span data-t="tabs.record"></span></button>
+            <button class="button quiet" type="button" role="tab" data-tab="fame"><span data-t="tabs.fame"></span></button>
+          </nav>
+          <p class="part" id="lead"></p>
+          <p class="caption part" id="note"></p>
+          <div class="part" id="tools"></div>
+          <div class="divider"></div>
+          <div class="scroll" id="list">
+            <ol class="rows" id="rows"></ol>
+            <p class="ornate" id="empty"></p>
+          </div>
+          <footer class="part" id="foot">
+            <button class="button quiet" id="close" type="button" data-t="close"></button>
+          </footer>
+        </section>
+      </div>
+    </main>
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="fuse.js"></script>
+    <script src="polish.js"></script>
+    <script src="book.js"></script>
+    <script src="places.js"></script>
+    <script src="pranks.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

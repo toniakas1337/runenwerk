@@ -1,0 +1,30 @@
+{
+  "name": "rw-arrival",
+  "version": "0.3.0",
+  "private": true,
+  "description": "First steps of a new character: arrival at the platform, a wand from Ollivander, the ceremony with the Sorting Hat.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js", "client/counter.js"],
+    "files": [
+      "client/main.js",
+      "client/counter.js",
+      "page/index.html",
+      "page/arrival.css",
+      "page/houses.css",
+      "page/circle.js",
+      "page/hat.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters", "meta", "db", "notify", "money", "house", "spells", "world"],
+    "optional": ["permissions", "display"]
+  }
+}

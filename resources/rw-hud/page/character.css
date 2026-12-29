@@ -1,0 +1,207 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#character {
+  position: fixed;
+  top: 1.8rem;
+  right: 2.4rem;
+  display: grid;
+  grid-template-columns: auto 5.6rem;
+  grid-template-rows: 6.8rem 3rem 3rem;
+  align-items: center;
+  justify-items: end;
+  text-align: right;
+}
+
+#character::before {
+  content: "";
+  position: absolute;
+  left: -9rem;
+  right: -2rem;
+  top: -3rem;
+  bottom: -3.4rem;
+  z-index: -1;
+  background: var(--haze);
+}
+
+#name {
+  font: italic 400 3rem/1.1 var(--rw-ornate);
+  white-space: nowrap;
+}
+
+#house-name {
+  margin: .3rem -.24em 0 0;
+  color: var(--rw-house-light);
+  font: 600 1.85rem/1.2 var(--rw-engraved);
+  letter-spacing: .24em;
+  text-transform: uppercase;
+}
+
+.entry {
+  grid-column: 1;
+  font: 400 1.95rem/1 var(--rw-ornate);
+  white-space: nowrap;
+}
+
+#cash {
+  margin-right: 0;
+}
+
+#balance {
+  margin-right: -2.2rem;
+}
+
+.entry b {
+  margin-right: .15em;
+  color: var(--rw-gold-light);
+  font-weight: 600;
+  font-size: 2.2rem;
+}
+
+.constellation {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1 / 4;
+  align-self: start;
+  width: 5.6rem;
+  height: 12.8rem;
+}
+
+#house {
+  position: absolute;
+  left: .5rem;
+  top: 0;
+  width: 4.6rem;
+  height: 5.52rem;
+  filter: drop-shadow(0 .1rem .4rem rgb(0 0 0 / .9));
+}
+
+#house .crest {
+  width: 100%;
+  height: 100%;
+}
+
+.threads {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 5.6rem;
+  height: 14.2rem;
+  filter: drop-shadow(0 0 .25rem #000);
+}
+
+.threads path {
+  fill: none;
+  stroke: var(--rw-gold-light);
+  stroke-width: 1;
+  stroke-linecap: round;
+}
+
+.threads .head-star,
+.threads .knot,
+.threads .distant {
+  fill: var(--rw-gold-light);
+  stroke: none;
+}
+
+.head-star,
+.no-account .thread.second,
+.no-account #star-balance,
+.no-house #house {
+  display: none;
+}
+
+.no-house .head-star {
+  display: inline;
+}
+
+.constellation .twinkle {
+  position: absolute;
+  margin: -.5rem 0 0 -.5rem;
+  box-shadow: 0 0 .5rem rgb(var(--rw-ink-rgb) / .9);
+}
+
+.twinkle.flashing {
+  animation: flash 900ms var(--rw-soft);
+}
+
+#star-cash,
+#spray-cash {
+  left: 1.6rem;
+  top: 8.3rem;
+}
+
+#star-balance,
+#spray-balance {
+  left: 3.8rem;
+  top: 11.3rem;
+}
+
+.change {
+  position: absolute;
+  font: 600 1.9rem/1 var(--rw-ornate);
+  white-space: nowrap;
+  opacity: 0;
+}
+
+#change-cash {
+  left: 3.1rem;
+  top: 7.4rem;
+}
+
+#change-balance {
+  left: 5.3rem;
+  top: 10.4rem;
+}
+
+.change.more {
+  color: var(--rw-green);
+}
+
+.change.less {
+  color: var(--rw-ember);
+}
+
+.change.rising {
+  animation: rise 2400ms ease-out;
+}
+
+.intro .who,
+.intro .entry {
+  --rw-from: 1.8rem;
+  animation: unfold 620ms 200ms var(--rw-soft) backwards;
+}
+
+.intro #house {
+  animation: emerge 520ms 120ms var(--rw-soft) backwards;
+}
+
+.intro .threads {
+  animation: fade-in 700ms 520ms ease-out backwards;
+}
+
+.intro #character .twinkle {
+  animation: bud 480ms 700ms var(--rw-spring) backwards;
+}
+
+.intro #character #star-balance {
+  animation-delay: 860ms;
+}
+
+.intro #cash {
+  animation-delay: 640ms;
+}
+
+.intro #balance {
+  animation-delay: 800ms;
+}
+
+@keyframes flash {
+  30% { transform: scale(2.3) rotate(45deg); }
+}
+
+@keyframes rise {
+  from { transform: translateY(.8rem); opacity: 0; }
+  14% { transform: none; opacity: 1; }
+  70% { opacity: 1; }
+  to { transform: translateY(-1.4rem); opacity: 0; }
+}

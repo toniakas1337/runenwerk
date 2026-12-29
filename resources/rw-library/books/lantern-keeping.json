@@ -1,0 +1,99 @@
+{
+  "id": "lantern-keeping",
+  "kind": "reference",
+  "shelf": "open",
+  "de": {
+    "title": "Laternen richtig pflegen",
+    "author": "Edwin Tallow",
+    "about": "Ein schmales Heft über Docht, Öl und Glas.",
+    "chapters": [
+      {
+        "title": "Docht und Öl",
+        "text": [
+          "Eine Laterne, die rußt, hat fast immer einen zu langen Docht. Schneide ihn jeden Abend gerade ab, bevor du sie anzündest. Eine Fingerbreite über dem Brenner genügt.",
+          "Fülle das Öl nur bis zur Hälfte ein. Ein voller Behälter schwappt beim Gehen über, und Öl am Griff wirst du tagelang nicht los.",
+          "Lösche die Flamme, bevor du nachfüllst. Das klingt selbstverständlich, bis man es einmal eilig hat."
+        ],
+        "questions": [
+          {
+            "ask": "Woran liegt es meistens, wenn eine Laterne rußt?",
+            "answers": ["Am feuchten Glas", "Am zu langen Docht", "Am alten Griff", "Am kalten Wetter"],
+            "right": 1
+          },
+          {
+            "ask": "Wie weit füllt man das Öl ein?",
+            "answers": ["Bis zum Rand", "Nur einen Tropfen", "Bis zum Griff", "Bis zur Hälfte"],
+            "right": 3
+          }
+        ]
+      },
+      {
+        "title": "Das Glas",
+        "text": [
+          "Warte, bis das Glas kalt ist. Heißes Glas und kaltes Wasser vertragen sich nicht, und ein Sprung lässt sich schlecht verstecken.",
+          "Reibe es zuerst mit einem trockenen Tuch ab. Erst danach kommt ein feuchtes, und zum Schluss noch einmal das trockene.",
+          "Stelle die Laterne über Nacht an einen Haken und nicht auf den Boden. Wer im Dunkeln nach ihr sucht, findet sie sonst zuerst mit dem Fuß."
+        ],
+        "questions": [
+          {
+            "ask": "Womit beginnt man beim Putzen des Glases?",
+            "answers": ["Mit einem trockenen Tuch", "Mit kaltem Wasser", "Mit etwas Öl", "Mit einem nassen Schwamm"],
+            "right": 0
+          },
+          {
+            "ask": "Wo soll die Laterne über Nacht bleiben?",
+            "answers": ["Auf dem Boden", "Unter dem Bett", "An einem Haken", "Auf der Fensterbank"],
+            "right": 2
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "title": "The Care of Lanterns",
+    "author": "Edwin Tallow",
+    "about": "A slim booklet about wick, oil and glass.",
+    "chapters": [
+      {
+        "title": "Wick and Oil",
+        "text": [
+          "A lantern that smokes almost always has a wick that is too long. Trim it straight every evening before you light it. A finger's breadth above the burner is enough.",
+          "Fill in the oil only half way. A full tank spills while you walk, and oil on the handle stays with you for days.",
+          "Put out the flame before you refill. That sounds obvious until the day you are in a hurry."
+        ],
+        "questions": [
+          {
+            "ask": "What is usually the reason when a lantern smokes?",
+            "answers": ["The damp glass", "The wick is too long", "The old handle", "The cold weather"],
+            "right": 1
+          },
+          {
+            "ask": "How far do you fill in the oil?",
+            "answers": ["Up to the rim", "Only a drop", "Up to the handle", "Half way"],
+            "right": 3
+          }
+        ]
+      },
+      {
+        "title": "The Glass",
+        "text": [
+          "Wait until the glass is cold. Hot glass and cold water do not get along, and a crack is hard to hide.",
+          "Rub it with a dry cloth first. Only then use a damp one, and finish with the dry one again.",
+          "Hang the lantern on a hook overnight and do not leave it on the floor. Whoever looks for it in the dark will otherwise find it with a foot."
+        ],
+        "questions": [
+          {
+            "ask": "What do you start with when you clean the glass?",
+            "answers": ["A dry cloth", "Cold water", "A little oil", "A wet sponge"],
+            "right": 0
+          },
+          {
+            "ask": "Where should the lantern stay overnight?",
+            "answers": ["On the floor", "Under the bed", "On a hook", "On the window sill"],
+            "right": 2
+          }
+        ]
+      }
+    ]
+  }
+}

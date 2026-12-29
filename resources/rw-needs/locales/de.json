@@ -1,0 +1,173 @@
+{
+  "items": {
+    "category": "Proviant",
+    "apple": { "name": "Apfel", "text": "Knackig und saftig, für den kleinen Hunger." },
+    "sandwich": { "name": "Butterbrot", "text": "Dick belegt, für zwischendurch." },
+    "pumpkin_pasty": { "name": "Kürbispastete", "text": "Mit etwas Glück ist sie noch warm." },
+    "treacle_tart": { "name": "Siruptorte", "text": "Süß und ein bisschen klebrig." },
+    "meat_pie": { "name": "Fleischpastete", "text": "Danach bist du eine ganze Weile satt." },
+    "water": { "name": "Wasser", "text": "Ein Becher frisches Wasser." },
+    "tea": { "name": "Tee", "text": "Heiß, mit einem Schuss Milch." },
+    "pumpkin_juice": { "name": "Kürbissaft", "text": "Kühl und süß." },
+    "butterbeer": { "name": "Butterbier", "text": "Wärmt von innen." }
+  },
+  "meals": {
+    "breakfast": "Frühstück",
+    "lunch": "Mittagessen",
+    "dinner": "Abendessen",
+    "supper": "Nachtmahl",
+    "night": "Imbiss für Nachteulen"
+  },
+  "tables": {
+    "hall": { "name": "Tisch in der Großen Halle", "text": "Setz dich und iss mit" },
+    "inn": { "name": "Tisch im Gasthaus", "text": "Bestell dir etwas zu essen und zu trinken" }
+  },
+  "notice": {
+    "hungry": {
+      "title": "Dein Magen knurrt",
+      "text": "Mit leerem Bauch hältst du im Kampf etwas weniger aus. In der Großen Halle isst du umsonst."
+    },
+    "thirsty": {
+      "title": "Deine Kehle ist trocken",
+      "text": "Durstig hältst du im Kampf etwas weniger aus. Trink bald einen Schluck."
+    },
+    "both": {
+      "title": "Hunger und Durst",
+      "text": "So hältst du im Kampf etwas weniger aus. Iss und trink bald etwas, in der Großen Halle kostet es nichts."
+    },
+    "fed": {
+      "title": "Satt und zufrieden",
+      "text": "So gestärkt steckst du im Kampf etwas mehr weg."
+    },
+    "mealStart": {
+      "one": "In der Großen Halle ist gedeckt. Wer in der nächsten Minute an einem der Tische sitzt, isst sich satt.",
+      "other": "In der Großen Halle ist gedeckt. Wer in den nächsten {count} Minuten an einem der Tische sitzt, isst sich satt."
+    },
+    "served": "Du hast dich in der Großen Halle satt gegessen. Das hält eine ganze Weile vor."
+  },
+  "window": {
+    "noCharacter": "Wähle zuerst eine Figur.",
+    "ate": "{item}: Das hat gutgetan.",
+    "missing": "Davon hast du nichts mehr dabei.",
+    "tooFast": "Nicht so hastig, eins nach dem anderen.",
+    "left": "Dafür musst du am Tisch sitzen.",
+    "noCash": "Dafür reichen die Galleonen in deinem Beutel nicht.",
+    "packed": "{item} ist eingepackt.",
+    "noRoom": "Das passt nicht mehr in deine Taschen. Dein Geld hast du zurück.",
+    "onlyHere": "Was aufs Haus geht, gibt es nur am Tisch.",
+    "snack": "Die Hauselfen haben Brot, Obst und Kürbissaft hingestellt. Das reicht bis zur nächsten Mahlzeit.",
+    "snackDone": "Fürs Erste bist du versorgt. Richtig satt wirst du bei der nächsten Mahlzeit.",
+    "feast": "Du hast dich satt gegessen. Das hält eine ganze Weile vor.",
+    "failed": "Das hat gerade nicht geklappt. Versuch es gleich noch einmal."
+  },
+  "staff": {
+    "notAllowed": "Tische setzt nur das Team.",
+    "saved": "Der Tisch {name} steht jetzt hier.",
+    "removed": "Der Tisch {name} ist weg.",
+    "unknown": "Einen Tisch {name} gibt es nicht.",
+    "limit": "Mehr als {limit} Tische gehen nicht. Nimm erst einen weg.",
+    "noArea": "Das Spiel kennt deinen Ort gerade nicht. Versuch es gleich noch einmal.",
+    "badName": "Der Name darf Buchstaben, Ziffern, Leerzeichen und Bindestriche enthalten und höchstens 24 Zeichen lang sein.",
+    "none": "Noch steht kein Tisch.",
+    "usage": "So geht es: /table set hall [name], /table set inn [name], /table remove <name> oder /table list"
+  },
+  "setup": {
+    "title": "Essen und Trinken",
+    "label": "Name für die Liste",
+    "hint": "Den Namen sieht nur das Team. Lässt du das Feld leer, vergeben wir einen.",
+    "hall": {
+      "name": "Tische in der Großen Halle",
+      "about": "Hier essen und trinken alle umsonst, auch bei den gemeinsamen Mahlzeiten.",
+      "missing": "In der Großen Halle steht noch kein Tisch, dort kann niemand essen."
+    },
+    "inn": {
+      "name": "Tische im Gasthaus",
+      "about": "Hier bestellt man Speisen und Getränke und kann sich etwas einpacken lassen.",
+      "missing": "Im Gasthaus steht noch kein Tisch, dort bekommt niemand etwas."
+    },
+    "desk": {
+      "group": "Im Dorf und im Schloss",
+      "name": "Tische zum Essen",
+      "about": "Alle Tische in der Großen Halle und im Gasthaus auf einer Seite."
+    }
+  },
+  "page": {
+    "title": "Essen und Trinken",
+    "close": "Schließen",
+    "footer": "Schließen mit",
+    "hunger": {
+      "label": "Hunger",
+      "fed": "satt",
+      "fine": "geht noch",
+      "low": "hungrig"
+    },
+    "thirst": {
+      "label": "Durst",
+      "fed": "erfrischt",
+      "fine": "geht noch",
+      "low": "durstig"
+    },
+    "state": {
+      "fed": "Satt und zufrieden. Du steckst im Kampf etwas mehr weg.",
+      "feast": {
+        "one": "Satt vom gemeinsamen Essen, das hält noch eine Minute vor.",
+        "other": "Satt vom gemeinsamen Essen, das hält noch {count} Minuten vor."
+      },
+      "normal": "Alles im Lot. Richtig satt bist du noch ein bisschen besser dran.",
+      "low": "So hältst du im Kampf etwas weniger aus. Verhungern lassen wir hier aber niemanden."
+    },
+    "meal": {
+      "running": "{meal} in der Großen Halle, noch bis {time} Uhr",
+      "next": "Nächste Mahlzeit in der Großen Halle: {meal} um {time} Uhr"
+    },
+    "provisions": {
+      "title": "Dein Proviant",
+      "empty": "Du hast nichts zu essen dabei. Im Gasthaus kannst du dir etwas einpacken lassen.",
+      "eat": "Essen",
+      "drink": "Trinken"
+    },
+    "cash": {
+      "one": "{count} Galleone im Beutel",
+      "other": "{count} Galleonen im Beutel"
+    },
+    "table": {
+      "none": {
+        "title": "Kein Tisch in der Nähe",
+        "text": "An den Tischen der Großen Halle isst du umsonst. Im Gasthaus bestellst du für ein paar Galleonen und kannst dir etwas einpacken lassen."
+      },
+      "hall": {
+        "title": "Große Halle",
+        "feast": "Der Tisch biegt sich. Greif zu, bis du satt bist.",
+        "snack": "Zwischen den Mahlzeiten stellen die Hauselfen Brot, Obst und Kürbissaft hin. Richtig satt wirst du zu den Essenszeiten.",
+        "help": "Zugreifen"
+      },
+      "inn": {
+        "title": "Gasthaus",
+        "hint": "Bestellt wird am Tisch. Was etwas kostet, packen wir dir auch ein.",
+        "order": "Bestellen",
+        "pack": "Einpacken",
+        "here": "Gleich hier verzehren",
+        "free": "aufs Haus",
+        "price": {
+          "one": "{count} Galleone",
+          "other": "{count} Galleonen"
+        }
+      }
+    },
+    "staff": {
+      "title": "Tische",
+      "hint": "Stell dich an den Platz, an dem gegessen werden soll, und setz dort einen Tisch.",
+      "setHall": "Tisch der Großen Halle hier",
+      "setInn": "Tisch im Gasthaus hier",
+      "remove": "Entfernen",
+      "empty": "Noch steht kein Tisch.",
+      "kinds": {
+        "hall": "Große Halle",
+        "inn": "Gasthaus"
+      }
+    },
+    "errors": {
+      "failed": "Das hat gerade nicht geklappt. Versuch es gleich noch einmal."
+    }
+  }
+}

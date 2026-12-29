@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/book.css" />
+    <link rel="stylesheet" href="tasks.css" />
+    <link rel="stylesheet" href="figures.css" />
+    <link rel="stylesheet" href="past.css" />
+    <link rel="stylesheet" href="staff.css" />
+  </head>
+  <body>
+    <main class="stage" id="hall" data-t-aria-label="title" hidden>
+      <div class="book" id="book">
+        <section class="spread" data-spread="week" data-t-aria-label="ways.week">
+          <div class="page">
+            <div id="week-head"></div>
+            <div class="sigil-place" id="no-week"></div>
+            <div id="sky"></div>
+            <div class="page-band" id="week-foot">
+              <p id="week-end"></p>
+              <p class="remark" id="week-reward"></p>
+            </div>
+          </div>
+          <div class="page" id="member-side">
+            <h2 class="page-title" data-t="week.share"></h2>
+            <div id="share"></div>
+            <h3 class="page-sub" data-t="week.helpers"></h3>
+            <div id="helpers"></div>
+            <div class="page-band">
+              <h3 class="page-sub" data-t="week.others"></h3>
+              <ul id="others"></ul>
+            </div>
+          </div>
+          <div class="page" id="guest-side" hidden>
+            <header class="page-head">
+              <h2 class="page-title" data-t="week.houses"></h2>
+              <p class="remark" id="guest-note"></p>
+            </header>
+            <ul id="all-houses"></ul>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="past" data-t-aria-label="ways.past" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="past.title"></h2>
+            </header>
+            <div class="page-scroll fills" id="past-list"></div>
+          </div>
+          <div class="page" id="past-page">
+            <div id="past-head"></div>
+            <div id="past-sky"></div>
+            <div id="past-tally"></div>
+            <div class="page-band">
+              <p id="past-share"></p>
+            </div>
+          </div>
+          <div class="page sigil-place" id="past-blank" hidden></div>
+        </section>
+
+        <section class="spread" data-spread="staff" data-t-aria-label="ways.staff" hidden>
+          <div class="page">
+            <div id="staff-head"></div>
+            <div id="staff-tally"></div>
+            <h3 class="page-sub" id="redrawn-title" data-t="staff.redrawnTitle"></h3>
+            <ul class="page-scroll fills" id="redrawn"></ul>
+            <div class="page-band" id="redraw"></div>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="staff.choose"></h2>
+              <p class="remark" data-t="staff.chooseHint"></p>
+            </header>
+            <div class="page-scroll fills" id="task-list"></div>
+          </div>
+        </section>
+
+        <header class="book-foot">
+          <h1 class="ornate" data-t="title"></h1>
+          <p id="reader"></p>
+        </header>
+        <footer class="book-foot">
+          <p data-t="hint"></p>
+          <button class="button quiet" id="close" type="button" data-t="close"></button>
+        </footer>
+      </div>
+    </main>
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="kit/pages.js"></script>
+    <script src="kit/book.js"></script>
+    <script src="kit/forms.js"></script>
+    <script src="figures.js"></script>
+    <script src="words.js"></script>
+    <script src="week.js"></script>
+    <script src="past.js"></script>
+    <script src="staff.js"></script>
+    <script src="tasks.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

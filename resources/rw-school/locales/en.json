@@ -1,0 +1,634 @@
+{
+  "title": "School",
+  "window": {
+    "name": "Schoolbook",
+    "about": "Timetable, grades and your subjects."
+  },
+  "subjects": {
+    "charms": "Charms",
+    "defence": "Defence Against the Dark Arts",
+    "transfiguration": "Transfiguration",
+    "potions": "Potions",
+    "herbology": "Herbology",
+    "flying": "Flying",
+    "dark_arts": "Private lesson"
+  },
+  "topics": {
+    "revelio": "Revelio",
+    "levioso": "Levioso",
+    "accio": "Accio",
+    "reparo": "Reparo",
+    "incendio": "Incendio",
+    "wingardium": "Wingardium Leviosa",
+    "glacius": "Glacius",
+    "alohomora": "Alohomora",
+    "arrestomomentum": "Arresto Momentum",
+    "disillusionment": "Disillusionment Charm",
+    "alohomora_l2": "Alohomora, second level",
+    "alohomora_l3": "Alohomora, third level",
+    "flipendo": "Flipendo",
+    "expelliarmus": "Expelliarmus",
+    "depulso": "Depulso",
+    "descendo": "Descendo",
+    "diffindo": "Diffindo",
+    "confringo": "Confringo",
+    "petrificus": "Petrificus Totalus",
+    "bombarda": "Bombarda",
+    "fiendfyre": "Fiendfyre",
+    "transformation": "Transformation Spell",
+    "recipe_wiggenweld": "Wiggenweld Potion",
+    "recipe_edurus": "Edurus Potion",
+    "recipe_maxima": "Maxima Potion",
+    "herb_dittany": "Dittany",
+    "herb_mandrake": "Mandrake",
+    "herb_chomping_cabbage": "Chinese Chomping Cabbage",
+    "herb_venomous_tentacula": "Venomous Tentacula",
+    "broom_flight": "Broom flight"
+  },
+  "rooms": {
+    "charms_classroom": "Charms classroom",
+    "defence_classroom": "Defence classroom",
+    "transfiguration_classroom": "Transfiguration classroom",
+    "potions_dungeon": "Potions dungeon",
+    "greenhouses": "Greenhouses",
+    "flying_lawn": "Flying lawn",
+    "great_hall": "Great Hall",
+    "library": "Library"
+  },
+  "spots": {
+    "studyDesk": {
+      "name": "Study desk",
+      "text": "Learn on your own what you still lack in your year"
+    },
+    "examDesk": {
+      "name": "Exam desk",
+      "text": "Take your exam during the exam week"
+    }
+  },
+  "common": {
+    "tooFast": "That was too fast. Wait a moment.",
+    "notReady": "The school is about to open. Try again in a moment.",
+    "busy": "One moment, your last action is still running.",
+    "failed": "That did not work. Try again in a moment.",
+    "noCharacter": "Choose a character first.",
+    "unknownAction": "The schoolbook does not know that.",
+    "noPermission": "You do not have permission to do that.",
+    "teachersOnly": "This part of the schoolbook belongs to the teachers.",
+    "staffOnly": "This part of the schoolbook belongs to the staff.",
+    "graduated": "You have already graduated.",
+    "unknownSubject": "This subject does not exist.",
+    "unknownTopic": "This topic does not exist.",
+    "chooseYear": "Choose a year from 1 to {years}."
+  },
+  "enrol": {
+    "ownLesson": "This is your own lesson.",
+    "already": "You are already enrolled.",
+    "notHeld": "This lesson is no longer taking place.",
+    "overdue": "This lesson should already be running. You can enrol again once it starts.",
+    "yearTooLow": "This lesson is for year {year} and above.",
+    "full": "This lesson is already full.",
+    "unknownLesson": "This lesson does not exist.",
+    "over": "This lesson is already over.",
+    "notEnrolled": "You are not enrolled in this lesson.",
+    "done": "You are enrolled in “{title}”.",
+    "undone": "You are no longer enrolled in “{title}”."
+  },
+  "lesson": {
+    "startInFuture": "The start has to be in the future.",
+    "tooFarAhead": "Lessons can be planned at most {days} days ahead.",
+    "examWeekOnly": "Exam lessons are only possible in the exam week of this school year.",
+    "examHasNoTopic": "An exam lesson has no topic from the curriculum.",
+    "topicMismatch": "This topic does not belong to the subject and year of the lesson.",
+    "titleTooLong": "The title can have at most {max} characters.",
+    "titleMissing": "Give the lesson a title.",
+    "examTitle": "{subject} exam",
+    "unknownKind": "This kind of lesson does not exist.",
+    "notYourSubject": "You do not teach {subject}.",
+    "unknownRoom": "This room does not exist.",
+    "unknownDuration": "This duration is not available.",
+    "seatsRange": "Seats range from 1 to {max}.",
+    "tooManyPlanned": "You already have a great many lessons planned. Hold or cancel some first.",
+    "overlap": "You already have a lesson planned at that time.",
+    "created": "The lesson “{title}” is on the timetable.",
+    "notYours": "This is not your lesson.",
+    "cancelledNotice": "The lesson “{title}” with {teacher} is cancelled.",
+    "alreadyRunning": "This lesson is already running. End it instead.",
+    "cannotCancel": "This lesson can no longer be cancelled.",
+    "cancelled": "The lesson “{title}” has been cancelled.",
+    "alreadyHolding": "You are already holding a lesson.",
+    "cannotStart": "This lesson can no longer be started.",
+    "noLongerTeaching": "You no longer teach {subject}.",
+    "tooEarly": "You can start {minutes} minutes before the planned start at the earliest.",
+    "tooLate": "The time for this lesson has passed.",
+    "startingNotice": "{teacher} is starting now: “{title}”, {room}.",
+    "started": "The lesson “{title}” is running.",
+    "examEnded": "The exam lesson “{title}” is over.",
+    "endedCounted": "The lesson “{title}” is over. You were there, it counts for you.",
+    "endedNotCounted": "The lesson “{title}” is over. This time it was not enough to count as attended.",
+    "noneRunning": "You are not holding a lesson right now.",
+    "alreadyEnding": "The lesson is already being ended.",
+    "ended": "The lesson “{title}” has ended.",
+    "timeUp": "Your lesson “{title}” has ended, the time is up.",
+    "characterNotEnrolled": "This character is not enrolled in your lesson."
+  },
+  "practice": {
+    "freeTitle": "This lesson has a free title, there is no practice for it.",
+    "topicGone": "The topic of this lesson is no longer in the curriculum.",
+    "nobodyReady": "Nobody near you can do this practice right now.",
+    "releasedOne": "The practice is with {name}.",
+    "releasedMany": "The practice is with {count} characters.",
+    "learned": "Well done: You now know {topic}.",
+    "completedNotice": "{name} has completed the practice.",
+    "notStarted": "The learning game could not be started. Let your teacher know.",
+    "failed": "Not quite yet. You can try again at the next practice.",
+    "busy": "You are in the middle of a practice right now.",
+    "examTitle": "Exam: {subject}"
+  },
+  "grading": {
+    "examLessonOnly": "You give grades in an exam lesson.",
+    "unknownGrade": "This grade does not exist.",
+    "notNear": "{name} is not with you right now.",
+    "wrongYear": "This exam does not apply to the year {name} is in.",
+    "received": "{teacher} gives you the grade {grade} in {subject}.",
+    "given": "{name} has the grade {grade}."
+  },
+  "selfStudy": {
+    "notStarted": "The learning game could not be started. The attempt does not count.",
+    "failedNoneLeft": "Not quite yet. You have used up your attempts for today.",
+    "failedLeft": {
+      "one": "Not quite yet. You have one attempt left today.",
+      "other": "Not quite yet. You have {count} attempts left today."
+    },
+    "notAtDesk": "You have to stand at a study desk for that.",
+    "notLearnable": "You cannot learn that at the study desk.",
+    "alreadyKnown": "You already know that.",
+    "enoughToday": "You have learned enough for today. Carry on tomorrow.",
+    "noAttemptsLeft": "You have used up your attempts for today.",
+    "started": {
+      "one": "Off you go: You have to complete one round.",
+      "other": "Off you go: You have to complete {count} rounds in a row."
+    }
+  },
+  "exam": {
+    "examWeekOnly": "Exams only take place during the exam week.",
+    "examinedByTeacher": "A teacher has already examined you in this subject.",
+    "alreadyPassed": "You have already passed this exam.",
+    "noAttemptsLeft": "You have used up your attempts in this subject.",
+    "notStarted": "The exam game could not be started. The attempt does not count.",
+    "teacherGradeStands": "A teacher has examined you in the meantime, their grade stands.",
+    "passed": "Exam in {subject}: grade {grade}, passed.",
+    "notPassed": "Exam in {subject}: grade {grade}, unfortunately not passed.",
+    "passedAborted": "Exam in {subject}: grade {grade}, passed. The missing rounds count as mistakes.",
+    "notPassedAborted": "Exam in {subject}: grade {grade}, unfortunately not passed. The missing rounds count as mistakes.",
+    "notAtDesk": "You have to stand at an exam desk for that.",
+    "notInYear": "You have no exam in this subject in your year.",
+    "started": "The exam in {subject} begins: {rounds} rounds, every mistake costs a grade."
+  },
+  "reports": {
+    "graduated": "Your annual report is here: You have graduated.",
+    "promoted": "Your annual report is here: You have been promoted to year {year}.",
+    "repeating": "Your annual report is here: You are repeating year {year}. The details are in your schoolbook.",
+    "interim": "Your interim report is in your schoolbook.",
+    "reminder": "A new report is waiting for you in your schoolbook."
+  },
+  "flying": {
+    "loanBroomGiven": "You get a loan broom for this lesson.",
+    "loanBroomReturned": "Your loan broom is back with the school.",
+    "ownBroomGiven": "From now on you have a broom of your own."
+  },
+  "places": {
+    "unknownKind": "This kind of place does not exist.",
+    "invalidName": "The name may contain letters, digits, spaces and hyphens, 24 characters at most.",
+    "tooMany": "There cannot be more than {max} desks. Delete one first.",
+    "areaUnknown": "The game does not know your area right now. Try again in a moment.",
+    "set": {
+      "studyDesk": "Study desk {name} now stands here.",
+      "examDesk": "Exam desk {name} now stands here."
+    },
+    "unknownDesk": "There is no desk with this name.",
+    "removed": "The desk {name} is gone."
+  },
+  "staff": {
+    "switchMissing": "It is not stated whether this should apply or not.",
+    "notPresent": "This character is not here right now.",
+    "notTeaching": "{name} does not teach {subject} at all.",
+    "teachingOn": {
+      "target": "You now teach {subject}. You plan your lessons in the schoolbook.",
+      "actor": "{name} now teaches {subject}."
+    },
+    "teachingOff": {
+      "target": {
+        "plain": "You no longer teach {subject}.",
+        "ended": "You no longer teach {subject}. The running lesson has been ended.",
+        "cancelled": {
+          "one": "You no longer teach {subject}. One planned lesson is cancelled.",
+          "other": "You no longer teach {subject}. {count} planned lessons are cancelled."
+        },
+        "endedCancelled": {
+          "one": "You no longer teach {subject}. The running lesson has been ended. One planned lesson is cancelled.",
+          "other": "You no longer teach {subject}. The running lesson has been ended. {count} planned lessons are cancelled."
+        }
+      },
+      "actor": {
+        "plain": "{name} no longer teaches {subject}.",
+        "ended": "{name} no longer teaches {subject}. The running lesson has been ended.",
+        "cancelled": {
+          "one": "{name} no longer teaches {subject}. One planned lesson is cancelled.",
+          "other": "{name} no longer teaches {subject}. {count} planned lessons are cancelled."
+        },
+        "endedCancelled": {
+          "one": "{name} no longer teaches {subject}. The running lesson has been ended. One planned lesson is cancelled.",
+          "other": "{name} no longer teaches {subject}. The running lesson has been ended. {count} planned lessons are cancelled."
+        }
+      }
+    },
+    "yearSet": {
+      "target": "You are now in year {year}.",
+      "actor": "{name} is now in year {year}."
+    },
+    "topicOn": {
+      "target": "You now know {topic}.",
+      "actor": "{name} now knows {topic}.",
+      "known": "{name} already knew {topic}, the spell has been synced again."
+    },
+    "topicOff": {
+      "actor": "{name} no longer knows {topic}.",
+      "unknown": "{name} did not know {topic} at all."
+    }
+  },
+  "setup": {
+    "title": "School",
+    "label": "Name for the list",
+    "hint": "Only the staff see this name. If it is already in the list, the desk moves here.",
+    "studyDesk": {
+      "name": "Study desks",
+      "about": "Students learn here on their own when no teacher is around.",
+      "missing": "There is no study desk yet. Students only learn when a teacher holds a lesson."
+    },
+    "examDesk": {
+      "name": "Exam desks",
+      "about": "Students take their exams here in the exam week.",
+      "missing": "There is no exam desk yet. Exams only work with a teacher."
+    },
+    "desk": {
+      "group": "In the village and the castle",
+      "name": "School",
+      "about": "The school book with the page for the team: appoint teachers, set school years and manage the desks."
+    }
+  },
+  "page": {
+    "title": "School book",
+    "close": "Close",
+    "hint": {
+      "close": "Esc closes the school book",
+      "closeKey": "{key} or Esc closes the school book"
+    },
+    "sections": {
+      "overview": "Overview",
+      "timetable": "Timetable",
+      "studyDesk": "Study desk",
+      "examDesk": "Exam desk",
+      "teaching": "Teacher",
+      "staff": "Staff"
+    },
+    "grades": {
+      "O": "Outstanding",
+      "E": "Exceeds Expectations",
+      "A": "Acceptable",
+      "M": "Poor",
+      "S": "Dreadful",
+      "T": "Troll"
+    },
+    "kinds": {
+      "spell": "Spell",
+      "recipe": "Recipe",
+      "knowledge": "Knowledge",
+      "flight": "Flying"
+    },
+    "common": {
+      "sections": "Sections",
+      "keep": "Never mind",
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "nearDay": "{near}, {date}",
+      "soon": "{day}, {time}",
+      "year": "Year {year}",
+      "examYear": "Exam, year {year}",
+      "graduated": "Graduated",
+      "seats": "{taken} of {seats} seats taken",
+      "grade": "Grade {grade}, {word}",
+      "noGrade": "no grade yet",
+      "runningNow": "Running now",
+      "minutes": "{minutes} minutes",
+      "subjectTitle": "{subject}: {title}",
+      "lessonLine": "{subject}, {year}: {title}"
+    },
+    "overview": {
+      "upcoming": "Your next lessons",
+      "noUpcoming": "No lesson is coming up for you right now. Check the timetable again later.",
+      "youTeach": "you are teaching",
+      "notEnrolled": "not enrolled yet",
+      "beforeFirstYear": "Before the first school year",
+      "schoolYear": {
+        "first": "School year {schoolYear}, first term",
+        "second": "School year {schoolYear}, second term",
+        "plain": "School year {schoolYear}"
+      },
+      "week": "Week {week} of {weeks}. The school year ends on {date}.",
+      "firstYearStarts": "The first school year starts on {date}.",
+      "exam": {
+        "graduated": "You have graduated.",
+        "beforeFirstYear": "You can start learning right away. Your lessons count towards promotion from the first day of school.",
+        "week": "It is exam week. Take your exams with a teacher or at an exam desk.",
+        "startsIn": {
+          "one": "Exam week starts tomorrow, on {date}.",
+          "other": "Exam week starts in {count} days, on {date}."
+        }
+      },
+      "subjects": "Your subjects",
+      "subjectsOfYear": "Your subjects in year {year}",
+      "noSubjects": "There is nothing on the curriculum for your year right now.",
+      "compulsory": "Compulsory subject, {grade}",
+      "elective": "Elective subject, {grade}",
+      "progress": "{learned} of {count} learned",
+      "topics": "Curriculum",
+      "lessons": "Lessons attended",
+      "visits": {
+        "first": "First term",
+        "second": "Second term"
+      },
+      "visit": "{attended} of {required}",
+      "visitPair": "{first} and {second}",
+      "learned": "learned",
+      "open": "to do",
+      "reports": "Reports",
+      "noReports": "You will get your first report at the end of the term.",
+      "report": {
+        "interim": "Interim report, school year {schoolYear}",
+        "annual": "Annual report, school year {schoolYear}",
+        "other": "Report, school year {schoolYear}"
+      },
+      "reportLessons": "{lessons} lessons",
+      "reportGrade": "Grade {grade}",
+      "promoted": "promoted",
+      "notPromoted": "not promoted",
+      "issued": "issued {date}",
+      "newForYou": "new for you",
+      "roles": {
+        "teacher": "Teacher",
+        "staff": "Staff"
+      }
+    },
+    "timetable": {
+      "intro": "Times are shown in your own local time. Only lessons of your own year count towards promotion.",
+      "empty": "No lesson is planned for the next few days yet. Check back later.",
+      "runs": "running",
+      "when": "Starts",
+      "range": "{from} to {to}",
+      "weekBack": "Back one week",
+      "weekForward": "On one week",
+      "noLesson": "no lesson",
+      "key": "Signs",
+      "seatsFree": "seats free",
+      "state": {
+        "enrolled": "enrolled",
+        "own": "you teach",
+        "open": {
+          "one": "{count} free",
+          "other": "{count} free"
+        },
+        "full": "full",
+        "other": "another year",
+        "closed": "closed now"
+      },
+      "own": "This is your lesson.",
+      "enrolled": "You are enrolled.",
+      "enrol": "Enrol",
+      "unenrol": "Unenrol",
+      "cannotEnrol": "You cannot enrol here right now."
+    },
+    "studyDesk": {
+      "intro": "Here you teach yourself what you are still missing from your year. One attempt is several rounds in a row, and the chaser is closer on your heels than in class.",
+      "start": "Start learning",
+      "missing": "What you are still missing",
+      "nothingMissing": "You are not missing anything from your year.",
+      "attempts": {
+        "one": "Today you have used {used} of one attempt.",
+        "other": "Today you have used {used} of {count} attempts."
+      },
+      "chosen": "{subject}, {kind}",
+      "block": {
+        "nothingLeft": "You already know everything on the curriculum for your year.",
+        "notAtDesk": "You have to stand at a study desk to learn.",
+        "learnedToday": "You have already learned something today. Carry on tomorrow.",
+        "noAttempts": "You have used up your attempts for today. Carry on tomorrow."
+      }
+    },
+    "examDesk": {
+      "intro": "Here you take your exam without a teacher. It is several rounds in a row, and every one you fumble costs you a grade.",
+      "start": "Start exam",
+      "subjects": "Your exam subjects",
+      "noSubjects": "There is no exam subject for your year right now.",
+      "week": "It is exam week.",
+      "weekStarts": "Exam week starts on {date}.",
+      "attempts": {
+        "one": "{used} of one attempt used",
+        "other": "{used} of {count} attempts used"
+      },
+      "chosen": "{grade}, {attempts}",
+      "block": {
+        "noSubject": "There is no exam subject in your year right now.",
+        "closed": "You cannot take an exam in this subject right now.",
+        "notAtDesk": "You have to stand at an exam desk to take the exam."
+      }
+    },
+    "teaching": {
+      "yours": "Your lessons",
+      "empty": "You have no lesson planned yet. Create your first one on the left.",
+      "toRunning": "To the running lesson",
+      "toLesson": "To the lesson",
+      "cancel": "Cancel",
+      "cancelAsk": "Really cancel?",
+      "start": "Start",
+      "whenDuration": "{when}, {minutes} minutes",
+      "enrolled": "{taken} of {seats} enrolled",
+      "new": "New lesson",
+      "newIntro": "Enter when and where you teach. The time is your own local time.",
+      "create": "Create lesson",
+      "kinds": {
+        "lesson": "Lesson",
+        "exam": "Exam"
+      },
+      "freeTitle": "Free title",
+      "titleFree": "What is the lesson about?",
+      "titleOptional": "Only if it should have a different name",
+      "atMost": "at most {seats}",
+      "fields": {
+        "kind": "Kind",
+        "subject": "Subject",
+        "year": "Year",
+        "topic": "Topic",
+        "title": "Title",
+        "room": "Room",
+        "day": "Day",
+        "time": "Time",
+        "hour": "Hour",
+        "hourShort": "hh",
+        "minute": "Minute",
+        "minuteShort": "mm",
+        "oclock": "24h",
+        "duration": "Duration",
+        "minutes": "minutes",
+        "seats": "Seats"
+      },
+      "warn": {
+        "noSubject": "No subject you could teach has been assigned to you yet.",
+        "noRoom": "No room you could teach in has been set up yet.",
+        "title": "Add what the lesson is about.",
+        "time": "The time needs an hour from 0 to 23 and minutes from 0 to 59.",
+        "past": "The lesson has to start in the future.",
+        "seats": "Seats: a whole number from 1 to {max}."
+      }
+    },
+    "lesson": {
+      "students": "Attendance",
+      "releaseAll": "Release practice for everyone",
+      "release": "Release practice",
+      "end": "End lesson",
+      "endAsk": "Really end it?",
+      "plan": "Plan lessons",
+      "empty": "Nobody has enrolled for this lesson.",
+      "since": {
+        "one": "running for one minute",
+        "other": "running for {count} minutes"
+      },
+      "nearCount": "{near} of {enrolled} enrolled students are with you",
+      "hint": {
+        "exam": "Give every character you have examined a grade. It replaces a grade from the exam desk.",
+        "practice": "Release the practice once you have explained the topic. Anyone who fails may try again at the next release.",
+        "free": "This lesson has a free title and therefore no practice."
+      },
+      "offline": "not in the game",
+      "near": "with you",
+      "away": "too far away",
+      "there": {
+        "one": "here for one minute",
+        "other": "here for {count} minutes"
+      },
+      "therePresent": {
+        "one": "here for one minute, counts as present",
+        "other": "here for {count} minutes, counts as present"
+      },
+      "knows": "already knows the topic",
+      "practice": {
+        "none": "no practice yet",
+        "running": "practising now",
+        "completed": "has made it",
+        "failed": "has failed"
+      },
+      "gradeFor": "Grade for {name}"
+    },
+    "staff": {
+      "sheets": {
+        "character": "Character",
+        "topics": "Topics",
+        "desks": "Desks",
+        "looks": "Looks"
+      },
+      "deskKinds": {
+        "studyDesk": "Study desk",
+        "examDesk": "Exam desk"
+      },
+      "online": "In the game right now",
+      "nobodyOnline": "Nobody is in the game right now.",
+      "teachers": "All teachers",
+      "noTeachers": "Nobody teaches yet. Pick a character above and give them a subject.",
+      "teaches": "teaches {subjects}",
+      "offline": "not in the game right now",
+      "noCharacter": "Pick a character on the left who is in the game right now.",
+      "setYear": "Set year",
+      "teaching": "Teaches",
+      "topicLine": "{subject}, year {year}",
+      "give": "Give",
+      "take": "Take",
+      "takeAsk": "Really take it?",
+      "topicIdPlaceholder": "Something missing? Id from the curriculum",
+      "noDesks": "There is no desk anywhere yet.",
+      "newDesk": "New desk",
+      "newDeskIntro": "It appears where you are standing and faces the way you are looking.",
+      "deskName": "Name of the desk",
+      "place": "Place here",
+      "delete": "Delete",
+      "deleteAsk": "Really delete?",
+      "looksIntro": "The game brings these lessons itself. Spells from this list use the ready-made drawing, all other topics get a drawing path of their own.",
+      "noLooks": "The first player to connect after the start reports the list. None has arrived so far.",
+      "warn": {
+        "topicId": "First enter the id of the topic, exactly as it is in the curriculum.",
+        "deskName": "Give the desk a short name so you can find it again."
+      }
+    },
+    "preview": {
+      "subjects": {
+        "charms": "Charms",
+        "defence": "Defence Against the Dark Arts",
+        "transfiguration": "Transfiguration",
+        "potions": "Potions",
+        "herbology": "Herbology",
+        "flying": "Flying"
+      },
+      "topics": {
+        "revelio": "Revelio",
+        "levioso": "Levioso",
+        "accio": "Accio",
+        "reparo": "Reparo",
+        "incendio": "Incendio",
+        "wingardium": "Wingardium Leviosa",
+        "glacius": "Glacius",
+        "flipendo": "Flipendo",
+        "expelliarmus": "Expelliarmus",
+        "depulso": "Depulso",
+        "descendo": "Descendo",
+        "transformation": "Transformation",
+        "recipe_edurus": "Edurus Potion",
+        "herb_chomping_cabbage": "Chinese Chomping Cabbage",
+        "broom_flight": "Broom flight"
+      },
+      "rooms": {
+        "charms_classroom": "Charms classroom",
+        "defence_classroom": "Defence classroom",
+        "transfiguration_classroom": "Transfiguration classroom",
+        "potions_dungeon": "Potions dungeon",
+        "greenhouses": "Greenhouses",
+        "flying_lawn": "Flying lawn",
+        "great_hall": "Great Hall",
+        "library": "Library"
+      },
+      "titles": {
+        "annualExam": "Annual exam",
+        "mandrakes": "Repotting mandrakes without fainting"
+      },
+      "reasons": {
+        "full": "There is no seat left in this lesson.",
+        "otherYear": "This lesson is for year 4. You are in year 3.",
+        "passed": "You have already passed this exam.",
+        "byTeacher": "A teacher gave you your grade in this subject.",
+        "noAttempts": "You have used up your attempts in this subject.",
+        "notExamWeek": "Exams are only held in exam week."
+      },
+      "replies": {
+        "failed": "That did not work. Try again in a moment.",
+        "nothing": "Nothing happens in the preview.",
+        "teachersOnly": "This part of the school book belongs to the teachers."
+      },
+      "places": {
+        "library": "library",
+        "greatHall": "great-hall"
+      }
+    }
+  },
+  "client": {
+    "keyHint": "Press {key} to open your school book.",
+    "openFailed": "Your school book cannot be opened right now.",
+    "round": "{title} ({round} of {rounds})"
+  }
+}

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/crests.css" />
+    <link rel="stylesheet" href="hud.css" />
+    <link rel="stylesheet" href="location.css" />
+    <link rel="stylesheet" href="restart.css" />
+    <link rel="stylesheet" href="character.css" />
+    <link rel="stylesheet" href="needs.css" />
+    <link rel="stylesheet" href="voice.css" />
+    <link rel="stylesheet" href="combat.css" />
+  </head>
+  <body>
+    <img id="logo" src="logo.png" alt="" />
+
+    <header id="location">
+      <div id="time">
+        <i class="ink"></i>
+        <i class="day" id="day"></i>
+        <i class="twilight" id="twilight"></i>
+        <div class="orbit" id="orbit">
+          <svg viewBox="-56 -56 112 112" aria-hidden="true">
+            <circle class="track" r="30" />
+            <circle class="sun-halo" cy="-30" r="11" />
+            <circle class="sun" cy="-30" r="5.4" />
+            <path class="rays" d="M0 -39.8V-37.6M0 -22.4V-20.2M-9.8 -30H-7.6M7.6 -30H9.8M5.4 -35.4L6.9 -36.9M-5.4 -35.4L-6.9 -36.9M5.4 -24.6L6.9 -23.1M-5.4 -24.6L-6.9 -23.1" />
+            <path class="moon" d="M1.5 24.2A6 6 0 1 0 5.8 31.5A4.7 4.7 0 0 1 1.5 24.2Z" />
+            <path class="stars" d="M-15 22l.5 1.3 1.3.5-1.3.5-.5 1.3-.5-1.3-1.3-.5 1.3-.5ZM14 36l.4 1 1 .4-1 .4-.4 1-.4-1-1-.4 1-.4ZM-9 38l.3.8.8.3-.8.3-.3.8-.3-.8-.8-.3.8-.3ZM19 21l.3.8.8.3-.8.3-.3.8-.3-.8-.8-.3.8-.3Z" />
+          </svg>
+        </div>
+        <svg class="casing" viewBox="-56 -56 112 112" aria-hidden="true">
+          <path class="ground" d="M-46 0A46 46 0 0 0 46 0Z" />
+          <circle class="hoop" r="50" />
+          <circle class="hoop inner" r="46" />
+          <circle class="hours" r="48" />
+          <circle class="hours quarters" r="48" />
+          <path class="horizon" d="M-46 0H46" />
+          <path class="glint" d="M0 -55L1.3 -51.3L5 -50L1.3 -48.7L0 -45L-1.3 -48.7L-5 -50L-1.3 -51.3Z" />
+          <path class="glint" d="M-50 -3L-49.2 -.8L-47 0L-49.2 .8L-50 3L-50.8 .8L-53 0L-50.8 -.8ZM50 -3L50.8 -.8L53 0L50.8 .8L50 3L49.2 .8L47 0L49.2 -.8Z" />
+          <path class="gem" d="M0 45.6L2.6 50L0 54.4L-2.6 50Z" />
+        </svg>
+        <i class="chime" id="chime"></i>
+        <p id="clock"></p>
+      </div>
+      <p id="place-line"><i class="beam"></i><span id="place"></span><i class="beam"></i></p>
+      <div id="restart" hidden>
+        <p id="countdown">
+          <span class="glass">
+            <i class="comet"></i>
+            <svg class="hourglass" id="hourglass" viewBox="-13 -18 26 36" aria-hidden="true">
+              <path class="bulbs" d="M-7.5 -13.5H7.5L1 0L7.5 13.5H-7.5L-1 0Z" />
+              <path class="sand" id="sand-top" d="M-6 -12H6L0 -.8Z" />
+              <path class="sand" id="sand-bottom" d="M-6 12H6L0 .8Z" />
+              <path class="frame" d="M-9.5 -14.5H9.5M-9.5 14.5H9.5" />
+            </svg>
+            <span class="spray"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </span>
+          <span class="label" data-t="restart"></span>
+          <b id="remaining"></b>
+        </p>
+        <p id="reason"></p>
+      </div>
+    </header>
+
+    <aside id="character">
+      <div class="who">
+        <p id="name"></p>
+        <p id="house-name"></p>
+      </div>
+      <p class="entry" id="cash"><b id="cash-amount"></b></p>
+      <p class="entry" id="balance"><b id="balance-amount"></b></p>
+      <p class="entry" id="needs-line" hidden></p>
+      <div class="constellation">
+        <svg class="threads" viewBox="0 0 56 142" aria-hidden="true">
+          <path class="head-star" d="M28 38L29.8 44.2L36 46L29.8 47.8L28 54L26.2 47.8L20 46L26.2 44.2Z" />
+          <path class="thread" d="M28 55L16 83" />
+          <path class="thread second" d="M16 83L38 113L31 131" />
+          <circle class="knot" cx="31" cy="131" r="1.5" />
+          <path class="distant" d="M45 68l.5 1.5 1.5.5-1.5.5-.5 1.5-.5-1.5-1.5-.5 1.5-.5ZM7 99l.4 1.1 1.1.4-1.1.4-.4 1.1-.4-1.1-1.1-.4 1.1-.4ZM47 126l.3.9.9.3-.9.3-.3.9-.3-.9-.9-.3.9-.3Z" />
+        </svg>
+        <span id="house"></span>
+        <i class="twinkle" id="star-cash"></i>
+        <i class="twinkle" id="star-balance"></i>
+        <span class="spray" id="spray-cash"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="spray" id="spray-balance"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="change" id="change-cash"></span>
+        <span class="change" id="change-balance"></span>
+        <svg class="pendants" id="needs" viewBox="0 0 56 142" aria-hidden="true" hidden>
+          <defs>
+            <clipPath id="clip-hunger"><path d="M12 8.2C9.4 5.6 3.4 6.6 3.4 13.6C3.4 19.6 7.6 24.2 12 22.6C16.4 24.2 20.6 19.6 20.6 13.6C20.6 6.6 14.6 5.6 12 8.2Z" /></clipPath>
+            <clipPath id="clip-thirst"><path d="M5 3H19C19 10.4 16.2 14.4 12 14.4C7.8 14.4 5 10.4 5 3Z" /></clipPath>
+          </defs>
+          <path class="cord" d="M31 131L16.4 145M31 131L45.4 145" />
+          <path class="bead" d="M16.4 143.6L17.8 145L16.4 146.4L15 145ZM45.4 143.6L46.8 145L45.4 146.4L44 145Z" />
+          <g transform="translate(2 146) scale(1.2)">
+            <g class="vessel" id="vessel-hunger">
+              <g clip-path="url(#clip-hunger)"><rect class="liquid" x="3" y="6" width="18" height="17.2" /></g>
+              <path class="outline" d="M12 8.2C9.4 5.6 3.4 6.6 3.4 13.6C3.4 19.6 7.6 24.2 12 22.6C16.4 24.2 20.6 19.6 20.6 13.6C20.6 6.6 14.6 5.6 12 8.2Z" />
+              <path class="outline" d="M12 8.2C12 5.6 12.9 3.6 14.6 2.2M11.6 5.6C10.4 3.8 8 3.4 6.6 4C7.6 5.8 9.8 6.4 11.6 5.6Z" />
+              <path class="sparkle" d="M20.4 4.2L21.02 5.98L22.8 6.6L21.02 7.22L20.4 9L19.78 7.22L18 6.6L19.78 5.98Z" />
+            </g>
+          </g>
+          <g transform="translate(31 146) scale(1.2)">
+            <g class="vessel" id="vessel-thirst">
+              <g clip-path="url(#clip-thirst)"><rect class="liquid" x="5" y="3" width="14" height="11.4" /></g>
+              <path class="outline" d="M5 3H19C19 10.4 16.2 14.4 12 14.4C7.8 14.4 5 10.4 5 3Z" />
+              <path class="outline" d="M12 14.4V20.4M7 23.6C7 21.8 9.2 20.4 12 20.4C14.8 20.4 17 21.8 17 23.6Z" />
+              <path class="sparkle" d="M20.6 -.2L21.22 1.58L23 2.2L21.22 2.82L20.6 4.6L19.98 2.82L18.2 2.2L19.98 1.58Z" />
+            </g>
+          </g>
+        </svg>
+        <span class="spray" id="spray-hunger"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="spray" id="spray-thirst"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      </div>
+    </aside>
+
+    <footer id="voice" data-tier="1">
+      <div class="wing left"><p id="tier"></p></div>
+      <div class="circles">
+        <i class="ink"></i>
+        <svg viewBox="-42 -42 84 84" aria-hidden="true">
+          <circle class="hoop" r="38" />
+          <circle class="scale" r="35.6" />
+          <path class="glint" d="M-38 -3L-37.2 -.8L-35 0L-37.2 .8L-38 3L-38.8 .8L-41 0L-38.8 -.8ZM38 -3L38.8 -.8L41 0L38.8 .8L38 3L37.2 .8L35 0L37.2 -.8Z" />
+          <circle class="ring" r="9" />
+          <circle class="ring" r="18" />
+          <circle class="ring" r="27" />
+          <path class="center" d="M0 -4.8L3.3 0L0 4.8L-3.3 0Z" />
+          <path class="muted" d="M-7 7L7 -7" />
+        </svg>
+        <i class="sound"></i>
+        <i class="sound"></i>
+        <i class="pulse" id="pulse"></i>
+      </div>
+      <div class="wing right"><p id="range"></p></div>
+    </footer>
+
+    <div class="frame" id="map-ring" hidden><i class="brass"></i><svg viewBox="-123 -123 246 246" aria-hidden="true"></svg></div>
+    <div class="frame" id="tool-frame" hidden><svg viewBox="-48 -48 96 96" aria-hidden="true"></svg></div>
+    <div id="combat" hidden><i class="brass"></i><svg viewBox="-180 -180 360 360" aria-hidden="true"></svg></div>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/crests.js"></script>
+    <script src="effects.js"></script>
+    <script src="hud.js"></script>
+    <script src="glyphs.js"></script>
+    <script src="combat.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

@@ -1,0 +1,113 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#envelope {
+  left: 103.6rem;
+  top: 17rem;
+  width: 81rem;
+  height: 50rem;
+  background-image: url("art/envelope.webp");
+  transform: rotate(4.5deg);
+}
+
+#envelope p {
+  position: absolute;
+  left: 9.6rem;
+  width: 62rem;
+  line-height: 1.16;
+}
+
+#envelope #full-name {
+  width: 44rem;
+  bottom: 25rem;
+  max-height: 8.4rem;
+  font-style: italic;
+  font-size: 5.6rem;
+}
+
+#address {
+  top: 26rem;
+  font-size: 3.4rem;
+}
+
+#whereabouts {
+  top: 30.6rem;
+  font-size: 3.4rem;
+}
+
+#online {
+  top: 39.6rem;
+  font-size: 2.7rem;
+}
+
+#stamp {
+  position: absolute;
+  left: 61.4rem;
+  top: 7.8rem;
+  display: grid;
+  place-items: center;
+  width: 11.6rem;
+  height: 14.4rem;
+  background: var(--rw-letter-stamp);
+}
+
+#stamp svg {
+  width: 9.2rem;
+  height: 11.2rem;
+}
+
+#stamp svg.plain {
+  overflow: visible;
+}
+
+#postmark {
+  position: absolute;
+  left: 22rem;
+  top: 4.6rem;
+  width: 43rem;
+  height: 17rem;
+}
+
+#postmark path,
+#postmark circle {
+  fill: none;
+  stroke: var(--rw-letter-postmark);
+  stroke-width: 3.4;
+  stroke-linecap: round;
+}
+
+#postmark .thin {
+  stroke-width: 2;
+}
+
+#postmark text {
+  fill: var(--rw-letter-postmark);
+  font: 700 34px "Cinzel", serif;
+  text-anchor: middle;
+  letter-spacing: 1px;
+}
+
+#slip {
+  left: 122rem;
+  top: 69rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  width: 56rem;
+  height: 30rem;
+  padding: 4.6rem 7.4rem;
+  background-image: url("art/slip.webp");
+  font-style: italic;
+  font-size: 3.1rem;
+  line-height: 1.16;
+  transform: rotate(-3deg);
+}
+
+#slip.full {
+  gap: .6rem;
+  font-size: 2.7rem;
+}
+
+#restart {
+  color: var(--pause-red);
+}

@@ -1,0 +1,634 @@
+{
+  "title": "Schule",
+  "window": {
+    "name": "Schulbuch",
+    "about": "Stundenplan, Noten und deine Fächer."
+  },
+  "subjects": {
+    "charms": "Zauberkunst",
+    "defence": "Verteidigung gegen die dunklen Künste",
+    "transfiguration": "Verwandlung",
+    "potions": "Zaubertränke",
+    "herbology": "Kräuterkunde",
+    "flying": "Flugunterricht",
+    "dark_arts": "Privatstunde"
+  },
+  "topics": {
+    "revelio": "Revelio",
+    "levioso": "Levioso",
+    "accio": "Accio",
+    "reparo": "Reparo",
+    "incendio": "Incendio",
+    "wingardium": "Wingardium Leviosa",
+    "glacius": "Glacius",
+    "alohomora": "Alohomora",
+    "arrestomomentum": "Arresto Momentum",
+    "disillusionment": "Desillusionierungszauber",
+    "alohomora_l2": "Alohomora, zweite Stufe",
+    "alohomora_l3": "Alohomora, dritte Stufe",
+    "flipendo": "Flipendo",
+    "expelliarmus": "Expelliarmus",
+    "depulso": "Depulso",
+    "descendo": "Descendo",
+    "diffindo": "Diffindo",
+    "confringo": "Confringo",
+    "petrificus": "Petrificus Totalus",
+    "bombarda": "Bombarda",
+    "fiendfyre": "Dämonsfeuer",
+    "transformation": "Verwandlungszauber",
+    "recipe_wiggenweld": "Wiggenweld-Trank",
+    "recipe_edurus": "Edurus-Trank",
+    "recipe_maxima": "Maxima-Trank",
+    "herb_dittany": "Diptam",
+    "herb_mandrake": "Alraune",
+    "herb_chomping_cabbage": "Chinesischer Kaukohl",
+    "herb_venomous_tentacula": "Giftige Tentakula",
+    "broom_flight": "Besenflug"
+  },
+  "rooms": {
+    "charms_classroom": "Klassenzimmer für Zauberkunst",
+    "defence_classroom": "Klassenzimmer für Verteidigung",
+    "transfiguration_classroom": "Klassenzimmer für Verwandlung",
+    "potions_dungeon": "Kerker für Zaubertränke",
+    "greenhouses": "Gewächshäuser",
+    "flying_lawn": "Flugwiese",
+    "great_hall": "Große Halle",
+    "library": "Bibliothek"
+  },
+  "spots": {
+    "studyDesk": {
+      "name": "Lernpult",
+      "text": "Allein lernen, was dir in deiner Klasse noch fehlt"
+    },
+    "examDesk": {
+      "name": "Prüfungspult",
+      "text": "In der Prüfungswoche die Prüfung ablegen"
+    }
+  },
+  "common": {
+    "tooFast": "Das war zu schnell hintereinander. Warte einen Moment.",
+    "notReady": "Die Schule öffnet gleich. Versuch es in einem Moment noch einmal.",
+    "busy": "Einen Moment, deine letzte Eingabe läuft noch.",
+    "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+    "noCharacter": "Wähle zuerst eine Figur.",
+    "unknownAction": "Das kennt das Schulbuch nicht.",
+    "noPermission": "Dafür fehlt dir das Recht.",
+    "teachersOnly": "Dieser Teil des Schulbuchs gehört den Lehrkräften.",
+    "staffOnly": "Dieser Teil des Schulbuchs gehört dem Team.",
+    "graduated": "Du hast deinen Abschluss schon.",
+    "unknownSubject": "Dieses Fach gibt es nicht.",
+    "unknownTopic": "Diesen Inhalt gibt es nicht.",
+    "chooseYear": "Wähle eine Klasse von 1 bis {years}."
+  },
+  "enrol": {
+    "ownLesson": "Das ist deine eigene Stunde.",
+    "already": "Du bist schon angemeldet.",
+    "notHeld": "Diese Stunde findet nicht mehr statt.",
+    "overdue": "Diese Stunde sollte schon laufen. Anmelden geht wieder, sobald sie beginnt.",
+    "yearTooLow": "Diese Stunde ist erst ab Klasse {year}.",
+    "full": "Diese Stunde ist schon voll.",
+    "unknownLesson": "Diese Stunde gibt es nicht.",
+    "over": "Diese Stunde ist schon vorbei.",
+    "notEnrolled": "Für diese Stunde bist du nicht angemeldet.",
+    "done": "Du bist für „{title}“ angemeldet.",
+    "undone": "Du bist von „{title}“ abgemeldet."
+  },
+  "lesson": {
+    "startInFuture": "Der Beginn muss in der Zukunft liegen.",
+    "tooFarAhead": "Stunden lassen sich höchstens {days} Tage im Voraus planen.",
+    "examWeekOnly": "Prüfungsstunden gehen nur in der Prüfungswoche dieses Schuljahrs.",
+    "examHasNoTopic": "Eine Prüfungsstunde hat keinen Inhalt aus dem Lehrplan.",
+    "topicMismatch": "Dieser Inhalt gehört nicht zu Fach und Klasse der Stunde.",
+    "titleTooLong": "Das Thema darf höchstens {max} Zeichen haben.",
+    "titleMissing": "Gib der Stunde ein Thema.",
+    "examTitle": "Prüfung {subject}",
+    "unknownKind": "Diese Art von Stunde gibt es nicht.",
+    "notYourSubject": "Du unterrichtest {subject} nicht.",
+    "unknownRoom": "Diesen Raum gibt es nicht.",
+    "unknownDuration": "Diese Dauer steht nicht zur Wahl.",
+    "seatsRange": "Plätze gehen von 1 bis {max}.",
+    "tooManyPlanned": "Du hast schon sehr viele Stunden im Plan. Halte oder streiche erst welche.",
+    "overlap": "Zu dieser Zeit hast du schon eine Stunde im Plan.",
+    "created": "Die Stunde „{title}“ steht im Stundenplan.",
+    "notYours": "Das ist nicht deine Stunde.",
+    "cancelledNotice": "Die Stunde „{title}“ bei {teacher} fällt aus.",
+    "alreadyRunning": "Diese Stunde läuft schon. Beende sie stattdessen.",
+    "cannotCancel": "Diese Stunde lässt sich nicht mehr absagen.",
+    "cancelled": "Die Stunde „{title}“ ist abgesagt.",
+    "alreadyHolding": "Du hältst gerade schon eine Stunde.",
+    "cannotStart": "Diese Stunde lässt sich nicht mehr beginnen.",
+    "noLongerTeaching": "Du unterrichtest {subject} nicht mehr.",
+    "tooEarly": "Du kannst frühestens {minutes} Minuten vor dem Beginn anfangen.",
+    "tooLate": "Die Zeit für diese Stunde ist verstrichen.",
+    "startingNotice": "{teacher} beginnt jetzt: „{title}“, {room}.",
+    "started": "Die Stunde „{title}“ läuft.",
+    "examEnded": "Die Prüfungsstunde „{title}“ ist zu Ende.",
+    "endedCounted": "Die Stunde „{title}“ ist zu Ende. Du warst dabei, sie zählt für dich.",
+    "endedNotCounted": "Die Stunde „{title}“ ist zu Ende. Für die Anwesenheit hat es diesmal nicht gereicht.",
+    "noneRunning": "Du hältst gerade keine Stunde.",
+    "alreadyEnding": "Die Stunde wird schon beendet.",
+    "ended": "Die Stunde „{title}“ ist beendet.",
+    "timeUp": "Deine Stunde „{title}“ ist beendet, die Zeit ist um.",
+    "characterNotEnrolled": "Diese Figur ist nicht für deine Stunde angemeldet."
+  },
+  "practice": {
+    "freeTitle": "Diese Stunde hat ein freies Thema, dazu gibt es keine Übung.",
+    "topicGone": "Der Inhalt dieser Stunde steht nicht mehr im Lehrplan.",
+    "nobodyReady": "Gerade kann niemand in deiner Nähe diese Übung machen.",
+    "releasedOne": "Die Übung ist bei {name}.",
+    "releasedMany": "Die Übung ist bei {count} Figuren.",
+    "learned": "Geschafft: Du kannst jetzt {topic}.",
+    "completedNotice": "{name} hat die Übung geschafft.",
+    "notStarted": "Das Lernspiel ließ sich nicht starten. Sag deiner Lehrkraft Bescheid.",
+    "failed": "Das war noch nichts. Bei der nächsten Übung kannst du es wieder versuchen.",
+    "busy": "Du steckst gerade mitten in einer Übung.",
+    "examTitle": "Prüfung: {subject}"
+  },
+  "grading": {
+    "examLessonOnly": "Noten vergibst du in einer Prüfungsstunde.",
+    "unknownGrade": "Diese Note gibt es nicht.",
+    "notNear": "{name} ist gerade nicht bei dir.",
+    "wrongYear": "Diese Prüfung gilt nicht für die Klasse von {name}.",
+    "received": "{teacher} gibt dir in {subject} die Note {grade}.",
+    "given": "{name} hat die Note {grade}."
+  },
+  "selfStudy": {
+    "notStarted": "Das Lernspiel ließ sich nicht starten. Der Versuch zählt nicht.",
+    "failedNoneLeft": "Das war noch nichts. Für heute sind deine Versuche aufgebraucht.",
+    "failedLeft": {
+      "one": "Das war noch nichts. Heute hast du noch einen Versuch.",
+      "other": "Das war noch nichts. Heute hast du noch {count} Versuche."
+    },
+    "notAtDesk": "Dafür musst du an einem Lernpult stehen.",
+    "notLearnable": "Das kannst du am Lernpult nicht lernen.",
+    "alreadyKnown": "Das kannst du schon.",
+    "enoughToday": "Für heute hast du genug gelernt. Morgen geht es weiter.",
+    "noAttemptsLeft": "Für heute sind deine Versuche aufgebraucht.",
+    "started": {
+      "one": "Los geht es: Du musst einen Durchgang schaffen.",
+      "other": "Los geht es: Du musst {count} Durchgänge hintereinander schaffen."
+    }
+  },
+  "exam": {
+    "examWeekOnly": "Prüfungen gibt es nur in der Prüfungswoche.",
+    "examinedByTeacher": "In diesem Fach hat dich schon eine Lehrkraft geprüft.",
+    "alreadyPassed": "Diese Prüfung hast du schon bestanden.",
+    "noAttemptsLeft": "In diesem Fach sind deine Versuche aufgebraucht.",
+    "notStarted": "Das Prüfungsspiel ließ sich nicht starten. Der Versuch zählt nicht.",
+    "teacherGradeStands": "Inzwischen hat dich eine Lehrkraft geprüft, ihre Note gilt.",
+    "passed": "Prüfung in {subject}: Note {grade}, bestanden.",
+    "notPassed": "Prüfung in {subject}: Note {grade}, leider nicht bestanden.",
+    "passedAborted": "Prüfung in {subject}: Note {grade}, bestanden. Die fehlenden Durchgänge zählen als Fehler.",
+    "notPassedAborted": "Prüfung in {subject}: Note {grade}, leider nicht bestanden. Die fehlenden Durchgänge zählen als Fehler.",
+    "notAtDesk": "Dafür musst du an einem Prüfungspult stehen.",
+    "notInYear": "In diesem Fach hast du in deiner Klasse keine Prüfung.",
+    "started": "Die Prüfung in {subject} beginnt: {rounds} Durchgänge, jeder Fehler kostet eine Note."
+  },
+  "reports": {
+    "graduated": "Dein Jahreszeugnis ist da: Du hast deinen Abschluss geschafft.",
+    "promoted": "Dein Jahreszeugnis ist da: Du bist in Klasse {year} versetzt.",
+    "repeating": "Dein Jahreszeugnis ist da: Du wiederholst Klasse {year}. Die Einzelheiten stehen im Schulbuch.",
+    "interim": "Dein Zwischenzeugnis liegt im Schulbuch.",
+    "reminder": "Im Schulbuch wartet ein neues Zeugnis auf dich."
+  },
+  "flying": {
+    "loanBroomGiven": "Für diese Stunde bekommst du einen Leihbesen.",
+    "loanBroomReturned": "Dein Leihbesen ist wieder bei der Schule.",
+    "ownBroomGiven": "Ab jetzt gehört dir ein eigener Besen."
+  },
+  "places": {
+    "unknownKind": "Diese Art von Ort gibt es nicht.",
+    "invalidName": "Der Name darf Buchstaben, Ziffern, Leerzeichen und Bindestriche enthalten und höchstens 24 Zeichen lang sein.",
+    "tooMany": "Mehr als {max} Pulte gehen nicht. Lösch erst eines.",
+    "areaUnknown": "Das Spiel kennt dein Gebiet gerade nicht. Versuch es gleich noch einmal.",
+    "set": {
+      "studyDesk": "Lernpult {name} steht jetzt hier.",
+      "examDesk": "Prüfungspult {name} steht jetzt hier."
+    },
+    "unknownDesk": "Ein Pult mit diesem Namen gibt es nicht.",
+    "removed": "Das Pult {name} ist weg."
+  },
+  "staff": {
+    "switchMissing": "Es fehlt die Angabe, ob das gelten soll oder nicht.",
+    "notPresent": "Diese Figur ist gerade nicht da.",
+    "notTeaching": "{name} unterrichtet {subject} gar nicht.",
+    "teachingOn": {
+      "target": "Du unterrichtest jetzt {subject}. Deine Stunden planst du im Schulbuch.",
+      "actor": "{name} unterrichtet jetzt {subject}."
+    },
+    "teachingOff": {
+      "target": {
+        "plain": "Du unterrichtest {subject} nicht mehr.",
+        "ended": "Du unterrichtest {subject} nicht mehr. Die laufende Stunde ist beendet.",
+        "cancelled": {
+          "one": "Du unterrichtest {subject} nicht mehr. Eine geplante Stunde fällt aus.",
+          "other": "Du unterrichtest {subject} nicht mehr. {count} geplante Stunden fallen aus."
+        },
+        "endedCancelled": {
+          "one": "Du unterrichtest {subject} nicht mehr. Die laufende Stunde ist beendet. Eine geplante Stunde fällt aus.",
+          "other": "Du unterrichtest {subject} nicht mehr. Die laufende Stunde ist beendet. {count} geplante Stunden fallen aus."
+        }
+      },
+      "actor": {
+        "plain": "{name} unterrichtet {subject} nicht mehr.",
+        "ended": "{name} unterrichtet {subject} nicht mehr. Die laufende Stunde ist beendet.",
+        "cancelled": {
+          "one": "{name} unterrichtet {subject} nicht mehr. Eine geplante Stunde fällt aus.",
+          "other": "{name} unterrichtet {subject} nicht mehr. {count} geplante Stunden fallen aus."
+        },
+        "endedCancelled": {
+          "one": "{name} unterrichtet {subject} nicht mehr. Die laufende Stunde ist beendet. Eine geplante Stunde fällt aus.",
+          "other": "{name} unterrichtet {subject} nicht mehr. Die laufende Stunde ist beendet. {count} geplante Stunden fallen aus."
+        }
+      }
+    },
+    "yearSet": {
+      "target": "Du bist jetzt in Klasse {year}.",
+      "actor": "{name} ist jetzt in Klasse {year}."
+    },
+    "topicOn": {
+      "target": "Du kannst jetzt {topic}.",
+      "actor": "{name} kann jetzt {topic}.",
+      "known": "{name} konnte {topic} schon, der Zauber ist neu abgeglichen."
+    },
+    "topicOff": {
+      "actor": "{name} kann {topic} nicht mehr.",
+      "unknown": "{name} konnte {topic} gar nicht."
+    }
+  },
+  "setup": {
+    "title": "Schule",
+    "label": "Name für die Liste",
+    "hint": "Den Namen sieht nur das Team. Steht er schon in der Liste, zieht das Pult hierher um.",
+    "studyDesk": {
+      "name": "Lernpulte",
+      "about": "Hier lernen Schüler allein, wenn gerade keine Lehrkraft da ist.",
+      "missing": "Es gibt noch kein Lernpult. Gelernt wird nur, wenn eine Lehrkraft unterrichtet."
+    },
+    "examDesk": {
+      "name": "Prüfungspulte",
+      "about": "Hier legen Schüler in der Prüfungswoche ihre Prüfungen ab.",
+      "missing": "Es gibt noch kein Prüfungspult. Prüfungen gehen nur bei einer Lehrkraft."
+    },
+    "desk": {
+      "group": "Im Dorf und im Schloss",
+      "name": "Schule",
+      "about": "Das Schulbuch mit der Seite für das Team: Hier machst du Figuren zu Lehrkräften, setzt Schuljahre und verwaltest die Pulte."
+    }
+  },
+  "page": {
+    "title": "Schulbuch",
+    "close": "Schließen",
+    "hint": {
+      "close": "Esc schließt das Schulbuch",
+      "closeKey": "{key} oder Esc schließt das Schulbuch"
+    },
+    "sections": {
+      "overview": "Überblick",
+      "timetable": "Stundenplan",
+      "studyDesk": "Lernpult",
+      "examDesk": "Prüfungspult",
+      "teaching": "Lehrkraft",
+      "staff": "Team"
+    },
+    "grades": {
+      "O": "Ohnegleichen",
+      "E": "Erwartungen übertroffen",
+      "A": "Annehmbar",
+      "M": "Mies",
+      "S": "Schrecklich",
+      "T": "Troll"
+    },
+    "kinds": {
+      "spell": "Zauber",
+      "recipe": "Rezept",
+      "knowledge": "Wissen",
+      "flight": "Fliegen"
+    },
+    "common": {
+      "sections": "Bereiche",
+      "keep": "Doch nicht",
+      "today": "Heute",
+      "tomorrow": "Morgen",
+      "nearDay": "{near}, {date}",
+      "soon": "{day}, {time} Uhr",
+      "year": "Klasse {year}",
+      "examYear": "Prüfung, Klasse {year}",
+      "graduated": "Abschluss",
+      "seats": "{taken} von {seats} Plätzen belegt",
+      "grade": "Note {grade}, {word}",
+      "noGrade": "noch keine Note",
+      "runningNow": "Läuft gerade",
+      "minutes": "{minutes} Minuten",
+      "subjectTitle": "{subject}: {title}",
+      "lessonLine": "{subject}, {year}: {title}"
+    },
+    "overview": {
+      "upcoming": "Die nächsten Stunden",
+      "noUpcoming": "Gerade steht keine Stunde für dich an. Schau später wieder in den Stundenplan.",
+      "youTeach": "du unterrichtest",
+      "notEnrolled": "noch nicht angemeldet",
+      "beforeFirstYear": "Vor dem ersten Schuljahr",
+      "schoolYear": {
+        "first": "Schuljahr {schoolYear}, erstes Halbjahr",
+        "second": "Schuljahr {schoolYear}, zweites Halbjahr",
+        "plain": "Schuljahr {schoolYear}"
+      },
+      "week": "Woche {week} von {weeks}. Das Schuljahr endet am {date}.",
+      "firstYearStarts": "Das erste Schuljahr beginnt am {date}.",
+      "exam": {
+        "graduated": "Du hast deinen Abschluss in der Tasche.",
+        "beforeFirstYear": "Lernen kannst du jetzt schon. Für die Versetzung zählen deine Stunden ab dem ersten Schultag.",
+        "week": "Es ist Prüfungswoche. Deine Prüfungen legst du bei einer Lehrkraft oder am Prüfungspult ab.",
+        "startsIn": {
+          "one": "Die Prüfungswoche beginnt morgen, am {date}.",
+          "other": "Die Prüfungswoche beginnt in {count} Tagen, am {date}."
+        }
+      },
+      "subjects": "Deine Fächer",
+      "subjectsOfYear": "Deine Fächer in Klasse {year}",
+      "noSubjects": "Für deine Klasse steht gerade nichts auf dem Lehrplan.",
+      "compulsory": "Pflichtfach, {grade}",
+      "elective": "Wahlfach, {grade}",
+      "progress": "{learned} von {count} gelernt",
+      "topics": "Lehrplan",
+      "lessons": "Besuchte Stunden",
+      "visits": {
+        "first": "Erstes Halbjahr",
+        "second": "Zweites Halbjahr"
+      },
+      "visit": "{attended} von {required}",
+      "visitPair": "{first} und {second}",
+      "learned": "gelernt",
+      "open": "offen",
+      "reports": "Zeugnisse",
+      "noReports": "Dein erstes Zeugnis bekommst du am Ende des Halbjahrs.",
+      "report": {
+        "interim": "Zwischenzeugnis, Schuljahr {schoolYear}",
+        "annual": "Jahreszeugnis, Schuljahr {schoolYear}",
+        "other": "Zeugnis, Schuljahr {schoolYear}"
+      },
+      "reportLessons": "{lessons} Stunden",
+      "reportGrade": "Note {grade}",
+      "promoted": "versetzt",
+      "notPromoted": "nicht versetzt",
+      "issued": "vom {date}",
+      "newForYou": "neu für dich",
+      "roles": {
+        "teacher": "Lehrkraft",
+        "staff": "Team"
+      }
+    },
+    "timetable": {
+      "intro": "Die Uhrzeiten sind die auf deiner eigenen Uhr. Für die Versetzung zählen nur Stunden deiner eigenen Klasse.",
+      "empty": "In den nächsten Tagen steht noch keine Stunde im Plan. Schau später wieder rein.",
+      "runs": "läuft",
+      "when": "Beginn",
+      "range": "{from} bis {to}",
+      "weekBack": "Eine Woche zurück",
+      "weekForward": "Eine Woche weiter",
+      "noLesson": "keine Stunde",
+      "key": "Zeichen",
+      "seatsFree": "noch frei",
+      "state": {
+        "enrolled": "angemeldet",
+        "own": "du lehrst",
+        "open": {
+          "one": "{count} frei",
+          "other": "{count} frei"
+        },
+        "full": "voll",
+        "other": "andere Klasse",
+        "closed": "gerade zu"
+      },
+      "own": "Das ist deine Stunde.",
+      "enrolled": "Du bist angemeldet.",
+      "enrol": "Anmelden",
+      "unenrol": "Abmelden",
+      "cannotEnrol": "Anmelden geht hier gerade nicht."
+    },
+    "studyDesk": {
+      "intro": "Hier bringst du dir selbst bei, was dir aus deiner Klasse noch fehlt. Ein Versuch besteht aus mehreren Durchgängen am Stück, und der Funke sitzt dir dichter im Nacken als im Unterricht.",
+      "start": "Lernen beginnen",
+      "missing": "Das fehlt dir noch",
+      "nothingMissing": "Aus deiner Klasse fehlt dir nichts mehr.",
+      "attempts": {
+        "one": "Heute hast du {used} von einem Versuch gebraucht.",
+        "other": "Heute hast du {used} von {count} Versuchen gebraucht."
+      },
+      "chosen": "{subject}, {kind}",
+      "block": {
+        "nothingLeft": "Du kannst schon alles, was für deine Klasse auf dem Lehrplan steht.",
+        "notAtDesk": "Zum Lernen musst du an einem Lernpult stehen.",
+        "learnedToday": "Du hast heute schon etwas gelernt. Morgen geht es weiter.",
+        "noAttempts": "Deine Versuche für heute sind aufgebraucht. Morgen geht es weiter."
+      }
+    },
+    "examDesk": {
+      "intro": "Hier legst du deine Prüfung ohne Lehrkraft ab. Es sind mehrere Durchgänge hintereinander, und jeder verpatzte kostet dich eine Note.",
+      "start": "Prüfung beginnen",
+      "subjects": "Deine Prüfungsfächer",
+      "noSubjects": "Für deine Klasse gibt es gerade kein Prüfungsfach.",
+      "week": "Es ist Prüfungswoche.",
+      "weekStarts": "Die Prüfungswoche beginnt am {date}.",
+      "attempts": {
+        "one": "{used} von einem Versuch gebraucht",
+        "other": "{used} von {count} Versuchen gebraucht"
+      },
+      "chosen": "{grade}, {attempts}",
+      "block": {
+        "noSubject": "In deiner Klasse steht gerade kein Prüfungsfach an.",
+        "closed": "In diesem Fach kannst du gerade keine Prüfung ablegen.",
+        "notAtDesk": "Für die Prüfung musst du an einem Prüfungspult stehen."
+      }
+    },
+    "teaching": {
+      "yours": "Deine Stunden",
+      "empty": "Du hast noch keine Stunde im Plan. Links legst du deine erste an.",
+      "toRunning": "Zur laufenden Stunde",
+      "toLesson": "Zur Stunde",
+      "cancel": "Absagen",
+      "cancelAsk": "Wirklich absagen?",
+      "start": "Beginnen",
+      "whenDuration": "{when}, {minutes} Minuten",
+      "enrolled": "{taken} von {seats} angemeldet",
+      "new": "Neue Stunde",
+      "newIntro": "Trag ein, wann und wo du unterrichtest. Die Uhrzeit ist die auf deiner eigenen Uhr.",
+      "create": "Stunde anlegen",
+      "kinds": {
+        "lesson": "Unterricht",
+        "exam": "Prüfung"
+      },
+      "freeTitle": "Freies Thema",
+      "titleFree": "Worum geht es in der Stunde?",
+      "titleOptional": "Nur, wenn sie anders heißen soll",
+      "atMost": "höchstens {seats}",
+      "fields": {
+        "kind": "Art",
+        "subject": "Fach",
+        "year": "Klasse",
+        "topic": "Inhalt",
+        "title": "Thema",
+        "room": "Raum",
+        "day": "Tag",
+        "time": "Uhrzeit",
+        "hour": "Stunde",
+        "hourShort": "Std.",
+        "minute": "Minute",
+        "minuteShort": "Min.",
+        "oclock": "Uhr",
+        "duration": "Dauer",
+        "minutes": "Minuten",
+        "seats": "Plätze"
+      },
+      "warn": {
+        "noSubject": "Dir ist noch kein Fach zugeteilt, in dem du unterrichten kannst.",
+        "noRoom": "Es ist noch kein Raum eingetragen, in dem du unterrichten kannst.",
+        "title": "Schreib dazu, worum es in der Stunde geht.",
+        "time": "Die Uhrzeit braucht eine Stunde von 0 bis 23 und Minuten von 0 bis 59.",
+        "past": "Die Stunde muss in der Zukunft beginnen.",
+        "seats": "Plätze: eine ganze Zahl von 1 bis {max}."
+      }
+    },
+    "lesson": {
+      "students": "Anwesenheit",
+      "releaseAll": "Übung für alle freigeben",
+      "release": "Übung freigeben",
+      "end": "Stunde beenden",
+      "endAsk": "Wirklich beenden?",
+      "plan": "Stunden planen",
+      "empty": "Für diese Stunde hat sich niemand angemeldet.",
+      "since": {
+        "one": "läuft seit einer Minute",
+        "other": "läuft seit {count} Minuten"
+      },
+      "nearCount": "{near} von {enrolled} Angemeldeten sind bei dir",
+      "hint": {
+        "exam": "Gib jeder Figur, die du geprüft hast, ihre Note. Sie ersetzt eine Note vom Prüfungspult.",
+        "practice": "Gib die Übung frei, sobald du den Inhalt erklärt hast. Wer scheitert, darf bei der nächsten Freigabe wieder ran.",
+        "free": "Diese Stunde hat ein freies Thema und deshalb keine Übung."
+      },
+      "offline": "nicht im Spiel",
+      "near": "bei dir",
+      "away": "zu weit weg",
+      "there": {
+        "one": "eine Minute dabei",
+        "other": "{count} Minuten dabei"
+      },
+      "therePresent": {
+        "one": "eine Minute dabei, zählt als anwesend",
+        "other": "{count} Minuten dabei, zählt als anwesend"
+      },
+      "knows": "kann den Inhalt schon",
+      "practice": {
+        "none": "noch keine Übung",
+        "running": "übt gerade",
+        "completed": "hat es geschafft",
+        "failed": "ist gescheitert"
+      },
+      "gradeFor": "Note für {name}"
+    },
+    "staff": {
+      "sheets": {
+        "character": "Figur",
+        "topics": "Inhalte",
+        "desks": "Pulte",
+        "looks": "Vorlagen"
+      },
+      "deskKinds": {
+        "studyDesk": "Lernpult",
+        "examDesk": "Prüfungspult"
+      },
+      "online": "Gerade im Spiel",
+      "nobodyOnline": "Gerade ist niemand im Spiel.",
+      "teachers": "Alle Lehrkräfte",
+      "noTeachers": "Noch unterrichtet niemand. Wähle oben eine Figur und gib ihr ein Fach.",
+      "teaches": "lehrt {subjects}",
+      "offline": "gerade nicht im Spiel",
+      "noCharacter": "Wähle links eine Figur aus, die gerade im Spiel ist.",
+      "setYear": "Klasse setzen",
+      "teaching": "Unterrichtet",
+      "topicLine": "{subject}, Klasse {year}",
+      "give": "Geben",
+      "take": "Nehmen",
+      "takeAsk": "Wirklich nehmen?",
+      "topicIdPlaceholder": "Fehlt etwas? Kennung aus dem Lehrplan",
+      "noDesks": "Noch steht nirgends ein Pult.",
+      "newDesk": "Neues Pult",
+      "newDeskIntro": "Es entsteht dort, wo du gerade stehst, und schaut in deine Blickrichtung.",
+      "deskName": "Name des Pults",
+      "place": "Hier setzen",
+      "delete": "Löschen",
+      "deleteAsk": "Wirklich löschen?",
+      "looksIntro": "Diese Lektionen bringt das Spiel selbst mit. Zauber aus dieser Liste nutzen die fertige Zeichnung, alle anderen Inhalte bekommen einen eigenen Zeichenweg.",
+      "noLooks": "Die Liste meldet der erste Spieler, der sich nach dem Start verbindet. Bisher ist noch keine angekommen.",
+      "warn": {
+        "topicId": "Trag erst die Kennung des Inhalts ein, so wie sie im Lehrplan steht.",
+        "deskName": "Gib dem Pult einen kurzen Namen, damit du es wiederfindest."
+      }
+    },
+    "preview": {
+      "subjects": {
+        "charms": "Zauberkunst",
+        "defence": "Verteidigung gegen die dunklen Künste",
+        "transfiguration": "Verwandlung",
+        "potions": "Zaubertränke",
+        "herbology": "Kräuterkunde",
+        "flying": "Flugunterricht"
+      },
+      "topics": {
+        "revelio": "Revelio",
+        "levioso": "Levioso",
+        "accio": "Accio",
+        "reparo": "Reparo",
+        "incendio": "Incendio",
+        "wingardium": "Wingardium Leviosa",
+        "glacius": "Glacius",
+        "flipendo": "Flipendo",
+        "expelliarmus": "Expelliarmus",
+        "depulso": "Depulso",
+        "descendo": "Descendo",
+        "transformation": "Verwandlungszauber",
+        "recipe_edurus": "Edurus-Trank",
+        "herb_chomping_cabbage": "Chinesischer Kaukohl",
+        "broom_flight": "Besenflug"
+      },
+      "rooms": {
+        "charms_classroom": "Klassenzimmer für Zauberkunst",
+        "defence_classroom": "Klassenzimmer für Verteidigung",
+        "transfiguration_classroom": "Klassenzimmer für Verwandlung",
+        "potions_dungeon": "Kerker für Zaubertränke",
+        "greenhouses": "Gewächshäuser",
+        "flying_lawn": "Flugwiese",
+        "great_hall": "Große Halle",
+        "library": "Bibliothek"
+      },
+      "titles": {
+        "annualExam": "Jahresprüfung",
+        "mandrakes": "Alraunen umtopfen, ohne dabei ohnmächtig zu werden"
+      },
+      "reasons": {
+        "full": "In dieser Stunde ist kein Platz mehr frei.",
+        "otherYear": "Diese Stunde ist für Klasse 4. Du bist in Klasse 3.",
+        "passed": "Du hast diese Prüfung schon bestanden.",
+        "byTeacher": "Deine Note in diesem Fach hat dir eine Lehrkraft gegeben.",
+        "noAttempts": "Deine Versuche in diesem Fach sind aufgebraucht.",
+        "notExamWeek": "Prüfungen gibt es nur in der Prüfungswoche."
+      },
+      "replies": {
+        "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+        "nothing": "In der Vorschau passiert nichts.",
+        "teachersOnly": "Dieser Teil des Schulbuchs gehört den Lehrkräften."
+      },
+      "places": {
+        "library": "bibliothek",
+        "greatHall": "grosse-halle"
+      }
+    }
+  },
+  "client": {
+    "keyHint": "Mit {key} öffnest du dein Schulbuch.",
+    "openFailed": "Dein Schulbuch lässt sich gerade nicht öffnen.",
+    "round": "{title} ({round} von {rounds})"
+  }
+}

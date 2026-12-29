@@ -1,0 +1,183 @@
+{
+  "title": "Travel",
+  "failed": "That did not work. Please try again in a moment.",
+  "tooFast": "Not so fast. One moment.",
+  "notReady": "Nothing is running here yet. Please try again in a moment.",
+  "noCharacter": "Choose a character first.",
+  "spot": {
+    "fireplace": "Travel by floo powder",
+    "stop": "Take a carriage"
+  },
+  "floo": {
+    "discovered": "You can now reach this fireplace through the floo network: {title}.",
+    "unknown": "You do not know this fireplace yet."
+  },
+  "blocks": {
+    "unconscious": "You are not going anywhere while unconscious.",
+    "weak": "You are still too weak to travel. Get some rest first.",
+    "duel": "Nobody leaves in the middle of a duel.",
+    "frozen": "You are being held in place and cannot leave.",
+    "noclip": "You cannot travel while you are flying through walls.",
+    "fight": {
+      "one": "You were fighting a moment ago. You can leave in {count} second.",
+      "other": "You were fighting a moment ago. You can leave in {count} seconds."
+    }
+  },
+  "journey": {
+    "underway": "You are already on your way.",
+    "left": "You are no longer standing in the right place.",
+    "cancelled": "The journey was called off. You get your money back.",
+    "noArrival": "The journey did not work out. You get your money back.",
+    "noMoney": "You do not have enough galleons for that.",
+    "noCash": "You do not have that much with you.",
+    "tooMany": "You have been travelling a lot. No more than {amount} journeys in {minutes} minutes are possible.",
+    "refund": "Refund for a journey that was called off",
+    "memo": {
+      "floo": "Floo powder to {place}",
+      "carriage": "Carriage to {place}"
+    }
+  },
+  "place": {
+    "gone": "This place no longer exists.",
+    "notAllowed": "Only the staff can set up fireplaces and stops.",
+    "badTitle": "The name needs {min} to {max} characters.",
+    "tooMany": "No more than {max} places are possible.",
+    "noArea": "Your surroundings are still loading. Please try again in a moment.",
+    "changed": "Saved: {title}.",
+    "moved": "{title} is here now.",
+    "removed": "{title} has been taken down.",
+    "saved": {
+      "fireplace": "{title} is now part of the floo network.",
+      "stop": "{title} is now a stop. Next it needs a line."
+    },
+    "none": {
+      "fireplace": "There is no fireplace of the floo network here.",
+      "stop": "No carriage stops here."
+    }
+  },
+  "line": {
+    "gone": "This line no longer runs.",
+    "priceChanged": "The price has just changed. Please take another look.",
+    "badStops": "A line connects two different stops.",
+    "otherArea": "These two places are not on the same map, no carriage runs between them.",
+    "badPrice": "A ride costs {min} to {max} galleons.",
+    "badSeconds": "A ride takes {min} to {max} seconds.",
+    "saved": "A carriage now runs between {from} and {to}, in both directions.",
+    "removed": "The line has been cancelled."
+  },
+  "chronicle": {
+    "firstFloo": "Travelled by floo powder for the first time, from {from} to {to}."
+  },
+  "setup": {
+    "title": "Travel",
+    "label": "Name of the place",
+    "turned": "Turn around on arrival",
+    "fireplace": {
+      "name": "Fireplaces",
+      "about": "Players travel from fireplace to fireplace with Floo powder. Stand in front of it and look into it.",
+      "missing": "There is no fireplace yet. The Floo network needs at least two.",
+      "onlyOne": "There is only one fireplace. It does not lead anywhere yet.",
+      "toAll": "Known to everybody from the start",
+      "known": "known to everybody",
+      "hidden": "has to be discovered"
+    },
+    "stop": {
+      "name": "Carriage stops",
+      "about": "The carriages leave from here. Which stops are connected, what a ride costs and how long it takes is set under “More settings”.",
+      "missing": "There is no stop yet. A carriage line needs at least two.",
+      "onlyOne": "There is only one stop. A carriage line needs two.",
+      "noLine": "No carriage runs between the stops yet. Add a line under “More settings”.",
+      "lines": "goes to {titles}",
+      "alone": "no line yet"
+    },
+    "desk": {
+      "group": "In the village and the castle",
+      "name": "Fireplaces and carriages",
+      "about": "Connect stops, set the price and length of a ride and manage the fireplaces."
+    }
+  },
+  "page": {
+    "title": "Travel",
+    "close": "Close",
+    "free": "free of charge",
+    "coins": {
+      "one": "{amount} galleon",
+      "other": "{amount} galleons"
+    },
+    "metres": "{amount} m",
+    "kilometres": "{amount} km",
+    "seconds": {
+      "one": "{count} second",
+      "other": "{count} seconds"
+    },
+    "minutes": {
+      "one": "{amount} minute",
+      "other": "{amount} minutes"
+    },
+    "network": {
+      "left": "To your left",
+      "right": "To your right",
+      "fromAccount": "Your pouch is not enough, we take it from your account.",
+      "tooLittle": "You cannot afford this right now."
+    },
+    "floo": {
+      "choose": "Where would you like to go? Choose a fireplace.",
+      "empty": "You do not know any other fireplace yet. Go exploring: once you have stood at one, you can reach it from here.",
+      "go": "Call the name",
+      "unknown": {
+        "one": "There is one fireplace in the network you do not know yet.",
+        "other": "There are {count} fireplaces in the network you do not know yet."
+      }
+    },
+    "stop": {
+      "choose": "The carriage is waiting. Where would you like to go?",
+      "empty": "No carriage leaves from here at the moment.",
+      "go": "Get in"
+    },
+    "ride": {
+      "called": "You call out loud and clear:",
+      "from": "From {place} to",
+      "left": "{time} to go",
+      "nearly": "Almost there"
+    },
+    "errors": {
+      "name": "The place still needs a name.",
+      "price": "Possible are {min} to {max} galleons.",
+      "seconds": "Possible are {min} to {max} seconds."
+    },
+    "staff": {
+      "places": "All places",
+      "new": "New place",
+      "name": "Name",
+      "kind": {
+        "fireplace": "Fireplace",
+        "stop": "Stop"
+      },
+      "knownToAll": "Known to everyone",
+      "isKnown": "known to everyone",
+      "turned": "Turn around on arrival",
+      "turnedMove": "Turn around when moving",
+      "create": "Set up here",
+      "save": "Save",
+      "move": "Move here",
+      "remove": "Take down",
+      "sure": "Really take it down?",
+      "goodToKnow": "Good to know",
+      "about": {
+        "fireplace": "The place is set up where you are standing. Stand in front of the fireplace and look into the fire. Whoever arrives turns around and steps into the room. A journey costs {coins} everywhere.",
+        "stop": "The place is set up where you are standing. Whoever gets off looks towards you as long as turning around is on. Set up two stops first, then choose one of them and add the line."
+      },
+      "lines": "Lines from here",
+      "linesHint": "Every line runs in both directions.",
+      "linesEmpty": "There is no second stop yet.",
+      "noLine": "no line",
+      "price": "Galleons",
+      "seconds": "Seconds",
+      "link": "Add",
+      "relink": "Change",
+      "unlink": "Cancel line",
+      "mapOpen": "Fast travel on the game's own map is allowed.",
+      "mapClosed": "Fast travel on the game's own map is closed."
+    }
+  }
+}

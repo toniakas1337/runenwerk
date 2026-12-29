@@ -1,0 +1,182 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.entry {
+  position: relative;
+  display: grid;
+  grid-template-columns: 6.4rem minmax(0, 1fr);
+  align-items: center;
+  gap: 1.6rem;
+  width: 100%;
+  min-height: 8.6rem;
+  padding: .6rem .4rem;
+  text-align: left;
+}
+
+.entry:focus-visible {
+  outline-offset: -.2rem;
+}
+
+.entry-words {
+  display: grid;
+  min-width: 0;
+}
+
+.entry strong {
+  color: var(--rw-paper);
+  font: 400 2.6rem/1.15 var(--rw-ornate);
+  overflow-wrap: anywhere;
+  transition: color 160ms;
+}
+
+.entry em {
+  color: var(--rw-gold-light);
+  font-style: normal;
+}
+
+.entry.unread strong {
+  color: var(--rw-gleam);
+}
+
+.entry.howler.unread .remark {
+  color: var(--rw-ember);
+}
+
+.entry:hover strong,
+.entry[aria-current="true"] strong {
+  color: var(--rw-gold-light);
+}
+
+.entry[aria-current="true"]::after {
+  content: "";
+  position: absolute;
+  left: 8.4rem;
+  right: 0;
+  bottom: .4rem;
+  height: var(--rw-hairline);
+  background: linear-gradient(90deg, var(--rw-gold-light), transparent);
+}
+
+.seal {
+  width: 6.4rem;
+  height: 6.4rem;
+  overflow: visible;
+  transition: transform 260ms var(--rw-spring);
+}
+
+.entry:hover .seal {
+  transform: rotate(-10deg) scale(1.08);
+}
+
+.seal-drop {
+  fill: var(--rw-seal-read);
+}
+
+.seal-ring {
+  fill: none;
+  stroke: rgb(var(--rw-gold-rgb) / .3);
+  stroke-width: 1.2;
+}
+
+.seal-rune {
+  fill: none;
+  stroke: var(--rw-seal-read-rune);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.unread .seal {
+  filter: drop-shadow(0 0 1rem rgb(var(--rw-gold-rgb) / .6));
+}
+
+.unread .seal-drop {
+  fill: var(--rw-gold);
+}
+
+.unread .seal-rune {
+  stroke: var(--rw-metal-line);
+}
+
+.howler .seal-drop {
+  fill: #6b211b;
+}
+
+.howler .seal-rune {
+  stroke: #e0a08e;
+}
+
+.howler.unread .seal {
+  filter: drop-shadow(0 0 1.2rem rgb(240 100 60 / .8));
+  animation: tremble 340ms linear infinite;
+}
+
+.howler.unread .seal-drop {
+  fill: #c93a2b;
+}
+
+.howler.unread .seal-rune {
+  stroke: #ffe9d2;
+}
+
+#mailbox-count {
+  padding: 0 0 1rem 8.4rem;
+}
+
+#mailbox-empty,
+#reports-empty {
+  margin-top: 16rem;
+  font-size: 2.2rem;
+}
+
+#blocks,
+#suspensions,
+#flying {
+  margin-top: 3rem;
+}
+
+.names li {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  min-height: 4.4rem;
+}
+
+.names li > span {
+  overflow-wrap: anywhere;
+}
+
+.names .remark {
+  flex: none;
+}
+
+.names .button {
+  flex: none;
+  height: 3.8rem;
+}
+
+#order {
+  padding-top: .4rem;
+}
+
+#order .input {
+  margin-top: 0;
+}
+
+#to {
+  font: 400 2.6rem/1 var(--rw-ornate);
+}
+
+#kind-label {
+  margin-top: 3rem;
+}
+
+#kinds .level {
+  height: 4.8rem;
+  font: 400 2.6rem/1 var(--rw-ornate);
+}
+
+#kind-hint {
+  min-height: 7.4rem;
+  margin: 1rem 0 1.6rem;
+  color: var(--rw-paper);
+}

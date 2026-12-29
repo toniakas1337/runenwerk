@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/book.css" />
+    <link rel="stylesheet" href="homework.css" />
+    <link rel="stylesheet" href="answers.css" />
+    <link rel="stylesheet" href="desk.css" />
+  </head>
+  <body>
+    <main class="stage" id="hall" data-t-aria-label="title" hidden>
+      <div class="book" id="book">
+        <section class="spread" data-spread="open">
+          <div class="page">
+            <div id="open-head"></div>
+            <div class="page-scroll fills" id="open-list"></div>
+          </div>
+          <div class="page" id="task"></div>
+        </section>
+        <section class="spread" data-spread="quiz" hidden>
+          <div class="page">
+            <div id="quiz-head"></div>
+            <div class="page-scroll fills" id="quiz-list"></div>
+            <div class="page-actions">
+              <button class="button" id="quiz-submit" type="button" data-t="quiz.submit"></button>
+              <button class="button quiet" id="quiz-back" type="button" data-t="back"></button>
+            </div>
+          </div>
+          <div class="page" id="quiz-card"></div>
+        </section>
+        <section class="spread" data-spread="essay" hidden>
+          <div class="page">
+            <div id="essay-head"></div>
+            <div class="page-scroll fills">
+              <p class="asked" id="essay-question"></p>
+              <p class="page-empty" data-t="essay.hint"></p>
+            </div>
+            <div class="page-actions">
+              <button class="button" id="essay-hand" type="button" data-t="open.hand"></button>
+              <button class="button quiet" id="essay-back" type="button" data-t="back"></button>
+            </div>
+          </div>
+          <div class="page">
+            <label class="input wide" id="essay-frame">
+              <textarea id="essay-text" spellcheck="false" data-t-placeholder="essay.placeholder" data-t-aria-label="essay.label"></textarea>
+            </label>
+            <p class="remark" id="essay-count" aria-live="off"></p>
+          </div>
+        </section>
+        <section class="spread" data-spread="done" hidden>
+          <div class="page">
+            <div id="done-head"></div>
+            <div class="page-scroll fills" id="done-list"></div>
+          </div>
+          <div class="page" id="record"></div>
+        </section>
+        <section class="spread" data-spread="works" hidden>
+          <div class="page">
+            <div id="works-head"></div>
+            <div class="page-scroll fills" id="works-list"></div>
+          </div>
+          <div class="page" id="papers"></div>
+        </section>
+        <section class="spread" data-spread="sheet" hidden>
+          <div class="page" id="paper"></div>
+          <div class="page" id="verdict"></div>
+        </section>
+        <section class="spread" data-spread="set" hidden>
+          <div class="page" id="order"></div>
+          <div class="page" id="source"></div>
+        </section>
+        <header class="book-foot">
+          <h1 class="ornate" data-t="title"></h1>
+        </header>
+        <footer class="book-foot">
+          <p id="owner"></p>
+          <button class="button quiet" id="close" type="button" data-t="close"></button>
+        </footer>
+      </div>
+    </main>
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="kit/pages.js"></script>
+    <script src="kit/book.js"></script>
+    <script src="kit/forms.js"></script>
+    <script src="words.js"></script>
+    <script src="open.js"></script>
+    <script src="answers.js"></script>
+    <script src="essay.js"></script>
+    <script src="done.js"></script>
+    <script src="desk.js"></script>
+    <script src="sheet.js"></script>
+    <script src="assign.js"></script>
+    <script src="homework.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

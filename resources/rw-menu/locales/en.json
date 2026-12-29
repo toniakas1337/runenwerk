@@ -1,0 +1,192 @@
+{
+  "sections": {
+    "personal": "Personal",
+    "school": "School",
+    "belongings": "Belongings",
+    "emotes": "Emotes",
+    "actions": "Actions",
+    "options": "Options"
+  },
+  "entries": {
+    "wand": "Put wand away",
+    "gait": "Walk or jog",
+    "duty": "Duty on or off",
+    "jobs": "My jobs",
+    "schoolbook": "Schoolbook",
+    "chronicle": "My chronicle",
+    "post": "Owl post",
+    "wave": "Wave",
+    "bow": "Bow",
+    "clap": "Clap",
+    "laugh": "Laugh",
+    "sit": "Sit down",
+    "all-emotes": "All emotes",
+    "stop-emote": "Stop emote",
+    "duel-accept": "Accept duel",
+    "duel-decline": "Decline duel",
+    "duel-challenge": "Challenge to a duel",
+    "duel-withdraw": "Withdraw challenge",
+    "duel-forfeit": "Forfeit",
+    "revive": "Help up",
+    "report": "Report something",
+    "unstuck": "I am stuck",
+    "main-menu": "Main menu",
+    "handbook": "Handbook",
+    "hud": "Hud on or off",
+    "voice": "Voice range",
+    "potions": "Ingredients and potions",
+    "staff-panel": "Staff panel",
+    "eat": "Food and drink",
+    "curfew-catch": "Caught!",
+    "curfew": "Punishment book",
+    "club": "Duelling club",
+    "trade": "Trade",
+    "pet": "My pet",
+    "pranks": "Prank box",
+    "library": "My books",
+    "pranks-catch": "Got you!",
+    "lodging": "Lodging",
+    "societies": "Secret societies",
+    "housetask": "Weekly task",
+    "paper": "School newspaper",
+    "rumors": "Rumour mill",
+    "secret-sign": "Secret sign",
+    "homework": "Homework"
+  },
+  "shortcuts": {
+    "to-handbook": "Handbook",
+    "to-emote-menu": "Emote menu",
+    "to-staff-panel": "Staff panel",
+    "to-schoolbook": "Schoolbook"
+  },
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw",
+    "slytherin": "Slytherin"
+  },
+  "grade": "Grade {grade}",
+  "client": {
+    "greeting": "Hold {wheel} for the radial menu. Press {menu} to open the main menu.",
+    "wand": {
+      "away": "Your wand is put away.",
+      "drawn": "You are holding your wand again.",
+      "blocked": "You cannot use your wand right now.",
+      "draw": "Draw wand"
+    },
+    "gait": {
+      "walk": "You are walking now.",
+      "jog": "You are jogging now."
+    },
+    "duel": {
+      "challengedBy": "{name} challenges you to a duel",
+      "challenged": "You are challenged to a duel"
+    }
+  },
+  "page": {
+    "title": "Menu",
+    "close": "Close",
+    "wheel": {
+      "label": "Radial menu",
+      "hint": "Release to run · Release in the middle or press Esc to close",
+      "point": "Point at a section"
+    },
+    "menu": {
+      "label": "Main menu",
+      "areas": "Areas"
+    },
+    "areas": {
+      "character": "Character",
+      "bank": "Bank",
+      "cup": "House cup",
+      "hud": "Hud",
+      "keys": "Keys"
+    },
+    "character": {
+      "noHouse": "No house yet",
+      "job": "Job",
+      "jobOnDuty": "Job, on duty",
+      "jobOffDuty": "Job, off duty",
+      "noJob": "Your character has no job yet.",
+      "staff": "On the staff",
+      "cash": "In the pouch",
+      "account": "In the account"
+    },
+    "coins": {
+      "one": "{amount} galleon",
+      "other": "{amount} galleons"
+    },
+    "bank": {
+      "balance": {
+        "one": "galleon in your account",
+        "other": "galleons in your account"
+      },
+      "unreadable": "Your account cannot be read right now.",
+      "accountNumber": "Account number",
+      "note": "Banking is done at the counter in Hogsmeade. There you deposit, withdraw and transfer to other accounts."
+    },
+    "cup": {
+      "note": "The hourglasses in the entrance hall fill up along with it. The Great Hall flies the banners of the house that is in the lead."
+    },
+    "hud": {
+      "note": "Here you show and hide parts of our hud. Your choice is saved on your computer. You always see the announcement before a restart.",
+      "on": "Whole hud",
+      "location": "Place and time",
+      "character": "Character, house and pouch",
+      "voice": "Voice and range",
+      "spells": "Spells",
+      "health": "Health and potions",
+      "hints": "Show keys",
+      "map": "Ring around the map"
+    },
+    "voice": {
+      "title": "Voice range",
+      "whisper": "Whisper",
+      "normal": "Normal",
+      "shout": "Shout",
+      "range": "{metres} m",
+      "note": "In the game you switch it with the key from the list under Keys. When you reconnect, you speak at normal range again."
+    },
+    "keys": {
+      "note": "You switch your spell sets with F1, F3, F4, with 5 to 8 or with the mouse wheel. All other keys are those of the game. You find them in the settings under Controls."
+    },
+    "emotes": {
+      "label": "Emotes",
+      "search": "Search emotes",
+      "favorites": "Favourites",
+      "mark": "Mark {name} as a favourite",
+      "unmark": "Remove {name} from your favourites",
+      "stop": "Stop emote",
+      "noHit": "There is no emote for “{search}”.",
+      "none": "There are no emotes on this server yet.",
+      "hint": "The star marks your favourites. The first eight are on your emote wheel."
+    },
+    "shortcuts": {
+      "label": "Go to"
+    }
+  },
+  "preview": {
+    "job": "Healer",
+    "grade": "Healer in training",
+    "role": "Moderation",
+    "dance": "Dance",
+    "cheer": "Cheer",
+    "altWheel": "Alt + mouse wheel",
+    "leftAlt": "Left Alt",
+    "keys": {
+      "menu": "Open the main menu",
+      "wheel": "Radial menu while you hold the key",
+      "handbook": "Open the handbook",
+      "emoteMenu": "Open the emote menu",
+      "emoteWheel": "Emote wheel while you hold the key",
+      "stopEmote": "Stop the running emote",
+      "interact": "Interact with things and characters",
+      "talk": "Talk while you hold the key",
+      "voice": "Switch the voice range",
+      "gait": "Switch between walking and jogging",
+      "staffPanel": "Open the staff panel",
+      "chat": "Open the chat",
+      "cursor": "Show the mouse pointer while you hold the key"
+    }
+  }
+}

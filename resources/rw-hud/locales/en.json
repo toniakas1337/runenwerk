@@ -1,0 +1,61 @@
+{
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw",
+    "slytherin": "Slytherin"
+  },
+  "places": {
+    "hogwarts": "Hogwarts",
+    "hogsmeade": "Hogsmeade",
+    "grounds": "Grounds"
+  },
+  "restart": {
+    "defaultReason": "We are rolling out a new version.",
+    "maintenance": "A maintenance restart is already running. It cannot be changed in the game.",
+    "range": "The delay has to be between 1 and {max} minutes.",
+    "announced": {
+      "one": "The server restarts in one minute. {reason}",
+      "other": "The server restarts in {count} minutes. {reason}"
+    },
+    "cancelled": "The restart is cancelled. You can keep playing.",
+    "now": "The server restarts now. See you in a moment.",
+    "mark": {
+      "one": "One minute until the restart.",
+      "other": "{count} minutes until the restart."
+    },
+    "stuck": "The restart does not work on its own right now. The staff is taking care of it.",
+    "none": "No restart is scheduled.",
+    "staffOnly": "This command is reserved for the staff.",
+    "usage": "How it works: /restart <minutes from 1 to {max}> [reason] or /restart cancel"
+  },
+  "client": {
+    "tier": {
+      "whisper": "Voice range: Whisper",
+      "normal": "Voice range: Normal",
+      "shout": "Voice range: Shout"
+    }
+  },
+  "page": {
+    "title": "HUD",
+    "restart": "Restart in",
+    "cash": "{amount} galleons in the pouch",
+    "balance": "{amount} in the account",
+    "tier": {
+      "whisper": "Whisper",
+      "normal": "Normal",
+      "shout": "Shout"
+    },
+    "needs": {
+      "hungry": "hungry",
+      "thirsty": "thirsty",
+      "both": "hungry and thirsty"
+    },
+    "noMicrophone": "No microphone",
+    "reach": {
+      "both": "{meters} m range · Key {key}",
+      "range": "{meters} m range",
+      "key": "Key {key}"
+    }
+  }
+}

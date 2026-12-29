@@ -1,0 +1,245 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.backdrop {
+  background:
+    radial-gradient(ellipse 34% 44% at 16% 64%, rgb(196 128 60 / .5), transparent 70%),
+    radial-gradient(ellipse 28% 48% at 84% 28%, rgb(96 130 170 / .46), transparent 70%),
+    linear-gradient(#1b1e24, #0d0f13);
+}
+
+.backdrop.bright {
+  background: linear-gradient(#9fb6cf, #d9c7a6 46%, #5d6f4c 47%, #33402f);
+}
+
+#desk {
+  --rw-halo-width: 200rem;
+  --rw-halo-height: 136rem;
+  position: relative;
+  flex: none;
+  width: 134rem;
+  height: 100rem;
+  text-shadow: 0 0 .8rem rgb(var(--rw-ink-rgb) / 1), 0 .1rem .3rem #000;
+}
+
+#desk .button:not(.quiet) {
+  text-shadow: none;
+}
+
+#haze {
+  left: -14rem;
+  top: -16rem;
+  width: 162rem;
+  height: 46rem;
+}
+
+#mist {
+  left: -22rem;
+  top: -10rem;
+  width: 96rem;
+  height: 128rem;
+}
+
+#medallion {
+  --rw-dial-size: 23rem;
+  --rw-ink-inset: 1rem;
+  position: absolute;
+  left: 55.5rem;
+  top: 0;
+}
+
+#medallion .wreath {
+  transform-origin: 0 0;
+  animation: orbit 240s linear infinite;
+}
+
+.owl-line {
+  fill: none;
+  stroke: var(--rw-gold);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.owl-line.bold {
+  stroke: var(--rw-gold-light);
+  stroke-width: 2.6;
+}
+
+.owl-fill {
+  fill: rgb(var(--rw-gold-rgb) / .1);
+}
+
+.owl-eye {
+  fill: var(--rw-gleam);
+}
+
+.owl-pupil {
+  fill: var(--rw-ink);
+}
+
+.owl-eyes {
+  transform-origin: 0 -24px;
+  animation: blink 6.4s ease-in-out infinite;
+}
+
+.owl-wing {
+  transform-origin: 0 -20px;
+}
+
+.owl-post {
+  fill: var(--rw-owl-letter);
+  stroke: var(--rw-gold-deep);
+  stroke-width: 1.4;
+}
+
+.owl-seal {
+  fill: var(--rw-owl-seal);
+}
+
+#medallion.busy .owl-wing {
+  animation: flap 260ms ease-in-out infinite alternate;
+}
+
+#medallion.away #owl {
+  animation: fly-off 1500ms ease-in both;
+}
+
+#tabs {
+  position: absolute;
+  top: 8rem;
+  left: 0;
+  width: 100%;
+}
+
+#tabs button {
+  position: absolute;
+  top: 0;
+  width: 26rem;
+  height: 7rem;
+  color: var(--rw-paper-muted);
+  font: italic 400 3.2rem/1 var(--rw-ornate);
+  text-align: center;
+  transition: color 180ms;
+}
+
+#tabs button::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -.65rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-left: -.6rem;
+  border: var(--rw-hairline) solid var(--rw-gold);
+  background: var(--rw-ink);
+  transform: rotate(45deg);
+  transition: background 180ms, box-shadow 260ms, transform 420ms var(--rw-spring);
+}
+
+#tabs [data-tab="mailbox"] {
+  left: 16rem;
+}
+
+#tabs [data-tab="writing"] {
+  left: 80rem;
+}
+
+#tabs [data-tab="review"] {
+  left: 105rem;
+}
+
+#tabs button:hover,
+#tabs button[aria-current="true"] {
+  color: var(--rw-gold-light);
+}
+
+#tabs button[aria-current="true"]::after {
+  background: var(--rw-gleam);
+  box-shadow: 0 0 1.4rem .2rem rgb(var(--rw-gold-rgb) / .85);
+  transform: rotate(225deg);
+}
+
+.panel {
+  position: absolute;
+  left: 1.4rem;
+  top: 24rem;
+  width: 46.6rem;
+  height: 67rem;
+  padding: 1rem 1.6rem 2.4rem;
+  -webkit-mask-image: linear-gradient(#000 calc(100% - 2.4rem), transparent);
+  mask-image: linear-gradient(#000 calc(100% - 2.4rem), transparent);
+  animation: gather 240ms var(--rw-soft) backwards;
+}
+
+#foot {
+  position: absolute;
+  left: 3rem;
+  right: 3rem;
+  bottom: 1.4rem;
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+#purse {
+  margin-right: auto;
+}
+
+#actions {
+  position: absolute;
+  left: 54rem;
+  right: 2rem;
+  top: 85.6rem;
+  min-height: 4.8rem;
+  gap: 2.4rem;
+}
+
+#actions .button {
+  flex: none;
+  font-size: 1.75rem;
+}
+
+#actions .remark {
+  margin-right: auto;
+}
+
+.button.quiet[data-asks] {
+  color: var(--rw-ember);
+}
+
+.button.quiet[data-asks]::after {
+  background: var(--rw-ember);
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+.toasts {
+  top: auto;
+  bottom: .2rem;
+}
+
+.toast {
+  max-width: 78rem;
+  padding: 1.2rem 6rem;
+}
+
+@keyframes orbit {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes blink {
+  0%, 94%, 100% { transform: scaleY(1); }
+  97% { transform: scaleY(.06); }
+}
+
+@keyframes flap {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(1.34) translateY(-6px); }
+}
+
+@keyframes fly-off {
+  0% { transform: none; opacity: 1; }
+  45% { transform: translate(6rem, -16rem) scale(.7) rotate(8deg); opacity: 0; }
+  46% { transform: translate(-3rem, 4rem) scale(.6); opacity: 0; }
+  100% { transform: none; opacity: 1; }
+}

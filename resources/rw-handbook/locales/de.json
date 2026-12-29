@@ -1,0 +1,247 @@
+{
+  "keyNames": {
+    "altWheel": "Alt + Mausrad"
+  },
+  "windows": {
+    "handbook": {
+      "name": "Handbuch",
+      "about": "Tasten, Befehle und die ersten Schritte."
+    },
+    "rules": {
+      "name": "Regeln",
+      "about": "Woran wir uns hier alle halten."
+    },
+    "report": {
+      "name": "Etwas melden",
+      "about": "Sag dem Team Bescheid, wenn etwas nicht stimmt."
+    }
+  },
+  "keys": {
+    "pauseMenu": "Den Brief mit Karte, Inventar, Einstellungen und Spiel beenden öffnen",
+    "map": "Karte öffnen",
+    "inventory": "Inventar öffnen",
+    "microphone": "Mikrofon und Verbindung einstellen",
+    "mainMenu": "Hauptmenü öffnen",
+    "radialMenu": "Radialmenü, solange du die Taste hältst",
+    "handbook": "Handbuch öffnen",
+    "emoteMenu": "Emote-Menü öffnen",
+    "schoolbook": "Schulbuch öffnen: Stundenplan, Fächer, Zeugnisse",
+    "emoteWheel": "Emote-Rad, solange du die Taste hältst",
+    "gait": "Zwischen Gehen und Joggen wechseln, laufendes Emote beenden",
+    "interact": "Mit Dingen und Figuren interagieren",
+    "talk": "Sprechen, solange du die Taste hältst",
+    "voiceRange": "Sprachreichweite umschalten",
+    "voiceRangeWheel": "Sprachreichweite größer oder kleiner stellen",
+    "duelAccept": "Forderung zum Duell annehmen",
+    "duelDecline": "Forderung zum Duell ablehnen oder zurückziehen",
+    "revive": "Einer bewusstlosen Figur neben dir aufhelfen"
+  },
+  "report": {
+    "unavailable": "Meldungen aus dem Spiel gehen gerade nicht. Öffne bitte im Discord ein Ticket.",
+    "usage": "So geht es: /report und dahinter in ein, zwei Sätzen, was passiert ist.",
+    "cooldown": {
+      "one": "Deine letzte Meldung ist gerade erst raus. In {count} Sekunde kannst du die nächste schicken.",
+      "other": "Deine letzte Meldung ist gerade erst raus. In {count} Sekunden kannst du die nächste schicken."
+    },
+    "sent": "Deine Meldung ist beim Team angekommen. Danke dir.",
+    "failed": "Die Meldung kam nicht durch. Versuch es gleich noch einmal oder öffne im Discord ein Ticket."
+  },
+  "unstuck": {
+    "noCharacter": "Wähle zuerst eine Figur.",
+    "waiting": "Bleib stehen, es geht gleich los.",
+    "cooldown": {
+      "one": "Das geht erst in {count} Minute wieder. Hängst du wirklich fest, schreib /report.",
+      "other": "Das geht erst in {count} Minuten wieder. Hängst du wirklich fest, schreib /report."
+    },
+    "wait": {
+      "one": "Bleib {count} Sekunde stehen, dann bringen wir dich an einen sicheren Ort.",
+      "other": "Bleib {count} Sekunden stehen, dann bringen wir dich an einen sicheren Ort."
+    },
+    "moved": "Du hast dich bewegt, also hängst du nicht fest. Falls doch, schreib /unstuck noch einmal und bleib stehen.",
+    "failed": "Das hat nicht geklappt. Schreib /report, dann hilft dir das Team."
+  },
+  "client": {
+    "greeting": "Mit {key} öffnest du unser Handbuch."
+  },
+  "preview": {
+    "serverName": "Unser Server",
+    "rulebook": "example.org/regeln"
+  },
+  "page": {
+    "title": "Handbuch",
+    "close": "Schließen",
+    "hint": "Mit {key} öffnest du das Handbuch jederzeit wieder.",
+    "chaptersLabel": "Kapitel",
+    "form": {
+      "counter": "{count} von {max} Zeichen",
+      "tooShort": "Schreib bitte in ein, zwei Sätzen, was passiert ist."
+    },
+    "chapters": {
+      "first-steps": {
+        "title": "Erste Schritte",
+        "arrival": "Deine Figur kommt am Bahnsteig an. Von dort führt dich eine Markierung zu Ollivander nach Hogsmeade. Bei ihm kaufst du vom Startgeld deinen ersten Zauberstab.",
+        "hat": "Danach geht es zum Sprechenden Hut. Du nennst ihm dein Wunschhaus und ein Alternativhaus, und er teilt dich ein. In das Alternativhaus kommst du nur, wenn dein Wunschhaus gerade deutlich voller ist als die anderen.",
+        "troubleTitle": "Wenn etwas hakt",
+        "trouble": "Reagiert Ollivander nicht auf die Taste zum Interagieren, schreib im Laden **/wand** in den Chat. Hat sich die Zeremonie nicht geöffnet, hilft **/sorting**.",
+        "hudTitle": "Unsere Anzeige",
+        "hud": "Oben in der Mitte siehst du, wo du gerade bist und wie spät es im Spiel ist. Rechts stehen deine Figur, ihr Haus und die Galleonen im Beutel, unten deine Sprachreichweite.",
+        "needsTitle": "Essen und Trinken",
+        "needs": "Bei uns bekommt deine Figur mit der Zeit Hunger und Durst, so langsam, dass an einem Abend ein, zwei Mahlzeiten reichen. Wer satt ist, steckt im Kampf etwas mehr weg, wer hungrig ist, etwas weniger. Verhungern kann niemand. An den Tischen der Großen Halle isst du umsonst, und zu den Essenszeiten wirst du dort richtig satt. Im Gasthaus bestellst du für ein paar Galleonen und lässt dir Proviant einpacken. Das alles findest du im Radialmenü unter Sachen bei „Essen und Trinken“. Die beiden kleinen Anhänger unter deinem Wappen zeigen dir, wie es um Hunger und Durst steht.",
+        "homeworkTitle": "Hausaufgaben und Bücher",
+        "homework": "In der Bibliothek stehen richtige Bücher: Schulbücher für jedes Fach, Geschichte und Sagen, Nachschlagewerke und etwas für den Abend. Die Schulbücher deiner Klasse hast du immer dabei, du findest sie im Radialmenü unter Schule. Alles andere liest du an den Regalen. Hausaufgaben gibt deine Lehrkraft auf, und wenn sie nichts aufgibt, macht es der Stundenplan. Lies das Kapitel, beantworte die Fragen und schreib einen Aufsatz, falls einer verlangt ist. Gute Hausaufgaben helfen deinem Zeugnis und bringen deinem Haus ein paar Punkte. Was du vergisst, bleibt im Heft stehen, und deine Lehrkraft kann dich nachsitzen lassen."
+      },
+      "voice": {
+        "title": "Sprechen",
+        "inGame": "Gesprochen wird bei uns über die Stimme im Spiel. Alles, was du sagst, sagt deine Figur. Dich hören nur die, die in deiner Nähe stehen.",
+        "range": "Wie weit deine Stimme trägt, schaltest du mit einer Taste um: Flüstern, Normal oder Rufen. Ein Kreis am Boden zeigt dir kurz, wie weit man dich gerade hört.",
+        "microphone": "Mikrofon und Sprechtaste stellst du in den Einstellungen des Spiels unter ArcaneMP ein. Musik und Soundboards haben im Mikrofon nichts verloren."
+      },
+      "keys": {
+        "title": "Tasten",
+        "radialTitle": "Radialmenü",
+        "radial": "Solange du die Taste hältst, liegt ein Ring um die Bildmitte. Fahr mit der Maus auf einen der Bereiche, dann auf den Eintrag, den du willst, und lass die Taste los. Lässt du in der Mitte los, passiert nichts. Im Ring findest du Emotes, deinen Dienst, das Duell, den Handel und unter Optionen den Weg zu einer Meldung ans Team. Fordert dich jemand zum Duell, nimmst du dort unter Aktionen an oder lehnst ab.",
+        "wand": "Unter Persönliches steckst du deinen Zauberstab weg und ziehst ihn wieder. Solange er weggesteckt ist, zauberst du nicht aus Versehen. Beginnt ein Duell, ziehen wir ihn für dich. Unter Meine Chronik liegt dort auch das Tagebuch deiner Figur. Das meiste schreibt sich darin von selbst, ein paar Zeilen am Tag kannst du selbst dazusetzen. Wer neben dir steht, darf darin blättern, aber nur in dem, was du nicht verbirgst.",
+        "housing": "Ebenfalls unter Persönliches liegt Wohnen. Dort siehst du, welche Zimmer und Wohnungen gerade frei sind, und lässt dir den Weg auf der Karte zeigen. Gemietet wird direkt an der Tür. Dort steht auch, was die Woche kostet. Schlüssel gibst du an Leute weiter, die neben dir stehen, und in der Truhe lagerst du deine Sachen. Reicht das Geld einmal nicht, sagen wir dir Bescheid und du hast noch ein paar Tage Zeit. Deine Sachen bewahren wir in jedem Fall für dich auf.",
+        "societies": "Zu dritt könnt ihr einen Geheimbund gründen. Stellt euch zusammen, öffnet unter Persönliches „Geheimbünde“ und sucht euch einen Namen und ein Zeichen aus. Euer Oberhaupt verbirgt irgendwo im Schloss einen Eingang, den nur ihr seht. Dahinter liegt ein Raum, der euch gehört. Gäste klopfen dort an und flüstern euer Losungswort, dann entscheidet ihr, ob ihr aufmacht. Mit dem geheimen Zeichen erkennt ihr euch, ohne dass andere etwas merken. Das Team kann Geheimbünde einsehen, damit niemand sie für Gemeinheiten außerhalb des Spiels benutzt.",
+        "belongings": "Unter Sachen liegt deine Eulenpost: Du schreibst anderen Figuren gegen ein kleines Porto einen Brief, oder du schickst einen Heuler, den alle in der Nähe hören. Geht ein Brief zu weit, meldest du ihn direkt darunter.",
+        "pets": "Dort findest du auch Mein Tier: Du rufst dein Tier, fütterst es oder schickst es weg. Kaufen kannst du eins in den Tierläden, die auf der Karte stehen.",
+        "rumors": "Unter Sachen liegt auch die Gerüchteküche. Dort schreibst du Zettel, auch ohne Namen. Du legst sie irgendwo hin, schiebst sie unter einer Tür durch oder steckst sie jemandem zu. An den Schwarzen Brettern hängst du Aushänge auf. Und wenn du in den Gängen stehen bleibst, schnappst du auf, was dort getuschelt wird, und erzählst es weiter. Andere erfahren nicht, von wem etwas kommt, unser Team sieht es aber. Beleidigungen gegen Mitspieler und alles Sexuelle haben dort nichts zu suchen. Findest du so etwas, melde es direkt am Text.",
+        "paper": "Unter Schule liegt die Schülerzeitung. Dort liest du die neueste Ausgabe und alle älteren, und über Selbst schreiben fängst du einen eigenen Artikel an. Die Redaktion liest ihn und nimmt ihn an oder gibt ihn dir mit einer Anmerkung zurück. Du kannst einen Decknamen benutzen. Der verbirgt dich vor den Lesern, unser Team sieht trotzdem, wer geschrieben hat.",
+        "gaitTitle": "Gehen und Joggen",
+        "gait": "Deine Figur geht von sich aus, statt zu joggen. Mit der Taste aus der Liste wechselst du zum Joggen und wieder zurück, das geht auch im Radialmenü unter Persönliches. Sprinten kannst du wie gewohnt.",
+        "rangeTitle": "Sprachreichweite",
+        "range": "Hältst du Alt und drehst am Mausrad, stellst du deine Sprachreichweite größer oder kleiner. Mit der Taste aus der Liste schaltest du sie der Reihe nach durch.",
+        "menuTitle": "Hauptmenü",
+        "menu": "Das Hauptmenü zeigt deine Figur mit Haus, Berufen und Geld, dein Bankkonto und den Stand im Hauspokal. Unter Anzeige blendest du Teile unserer Anzeige aus und stellst deine Sprachreichweite ein.",
+        "loadoutsTitle": "Zaubersätze",
+        "loadouts": "Deine Zaubersätze wechselst du mit F1, F3, F4, mit 5 bis 8 oder mit dem Mausrad. F2 gehört bei uns dem Hauptmenü, den zweiten Satz erreichst du über die 6.",
+        "rest": "Mit Esc bekommst du einen Brief von uns. Darin stehen Karte, Inventar, Ausrüstung, deine Bücher, die Einstellungen und Spiel beenden. Das Spiel läuft weiter, während du liest. Talente, Aufträge, Sammlungen, Herausforderungen und die Eulenpost des Spiels gehören zum Einzelspieler, die haben wir abgeschaltet. Karte und Inventar haben eigene Tasten, die änderst du in den Einstellungen unter Steuerung. Dort findest du auch alle anderen Tasten des Spiels."
+      },
+      "commands": {
+        "title": "Befehle",
+        "intro": "Befehle schreibst du in den Chat.",
+        "help": {
+          "command": "/help",
+          "text": "Öffnet dieses Handbuch."
+        },
+        "report": {
+          "command": "/report Text",
+          "text": "Schickt dem Team eine Meldung, zum Beispiel bei einem Regelverstoß."
+        },
+        "unstuck": {
+          "command": "/unstuck",
+          "text": "Bringt deine Figur an einen sicheren Ort, wenn sie feststeckt."
+        },
+        "emote": {
+          "command": "/e Name",
+          "text": "Spielt ein Emote, zum Beispiel /e wave."
+        },
+        "emoteStop": {
+          "command": "/e c",
+          "text": "Beendet das laufende Emote."
+        },
+        "emotes": {
+          "command": "/emotes",
+          "text": "Zeigt die Namen aller Emotes."
+        },
+        "housepoints": {
+          "command": "/housepoints",
+          "text": "Zeigt den Stand im Hauspokal."
+        },
+        "job": {
+          "command": "/job",
+          "text": "Zeigt die Berufe deiner Figur."
+        },
+        "duty": {
+          "command": "/duty",
+          "text": "Meldet deine Figur in ihrem Beruf zum Dienst an und ab."
+        },
+        "duel": {
+          "command": "/duel",
+          "text": "Fordert wie das Radialmenü zum Duell. Dazu gehören /accept, /decline und /forfeit."
+        },
+        "bank": {
+          "command": "/bank",
+          "text": "Öffnet am Bankschalter dein Konto, falls die Taste dort nicht reagiert."
+        },
+        "wand": {
+          "command": "/wand",
+          "text": "Kauft bei Ollivander deinen ersten Zauberstab."
+        },
+        "sorting": {
+          "command": "/sorting",
+          "text": "Öffnet die Zeremonie beim Sprechenden Hut noch einmal."
+        },
+        "account": {
+          "command": "/account",
+          "text": "Zeigt die Kennung deines Spielkontos."
+        }
+      },
+      "emotes": {
+        "title": "Emotes",
+        "menu": "Mit Emotes winkt deine Figur, setzt sich hin, liest oder verschränkt die Arme. Alle findest du im Emote-Menü, dort kannst du auch suchen. Kennst du den Namen, geht es schneller über den Chat, zum Beispiel **/e wave**.",
+        "wheel": "Markierst du im Menü ein Emote mit dem Stern, landet es auf deinem Emote-Rad. Dort haben acht Favoriten Platz. Du hältst die Taste für das Rad, wählst mit der Maus und lässt los.",
+        "stop": "Ein laufendes Emote beendest du mit der Taste aus der Liste unter Tasten, im Radialmenü unter Emotes oder indem du losläufst.",
+        "extrasTitle": "Drumherum",
+        "extras": "Dazu kommen kleine Beschäftigungen wie Drachen steigen lassen, Feuerwerk oder eine Regenwolke über dem Kopf. Sie stehen im Menü unter einem eigenen Reiter."
+      },
+      "housepoints": {
+        "title": "Hauspunkte",
+        "cup": "Die vier Häuser sammeln Punkte für den Hauspokal. Den Stand zeigt dir **/housepoints**, und die Stundengläser in der Eingangshalle füllen sich mit. In der Großen Halle hängen die Banner des Hauses, das gerade vorn liegt.",
+        "awards": "Lehrkräfte vergeben Punkte und ziehen sie ab, Vertrauensschüler können nur abziehen. Beides geschieht im Rollenspiel und mit Grund, und alle lesen es im Chat.",
+        "housetasksTitle": "Die Wochenaufgabe",
+        "housetasks": "Jede Woche bekommen alle vier Häuser dieselbe Aufgabe, zum Beispiel Tränke brauen, Briefe schreiben oder sich duellieren. Ihr müsst nichts abgeben, es zählt von selbst mit. Wie viel ein Haus schaffen soll, richtet sich danach, wie viele von euch gerade aktiv sind. Pro Tag und Woche zählt von jeder Figur nur eine bestimmte Menge, ihr braucht also einander. Am Sonntagabend wird ausgezählt: Punkte gibt es für jedes Haus, das die Aufgabe schafft, und noch einmal für das Haus, das am weitesten gekommen ist. Die Aufgabe findest du im Radialmenü unter Schule.",
+        "staffTitle": "Für Lehrkräfte und Vertrauensschüler",
+        "staff": "**/housepoints Haus Zahl Grund**, zum Beispiel /housepoints ravenclaw 10 Saubere Antwort im Unterricht. Für einen Abzug setzt du ein Minus vor die Zahl.",
+        "commonRoomsTitle": "Gemeinschaftsräume",
+        "commonRooms": "Der Eingang zu deinem Gemeinschaftsraum öffnet sich nur für dein Haus.",
+        "curfewTitle": "Sperrstunde",
+        "curfew": "Nachts gehören Schüler in ihren Gemeinschaftsraum, die Nachtglocke sagt dir Bescheid. Wer trotzdem durchs Schloss schleicht, kann von Lehrkräften, Vertrauensschülern und dem Hausmeister erwischt werden. Das steht dann im Strafbuch und kann dein Haus Punkte kosten. Das Strafbuch findest du im Radialmenü unter Persönliches. In der Bibliothek stehen Regale, die tagsüber angekettet sind. Nachts lassen sich ihre Bücher lesen, wenn du sie im Griff behältst. Schlägt eines zu, hört man das.",
+        "pranksTitle": "Streiche",
+        "pranks": "Scherzartikel kaufst du am Tresen und benutzt sie aus der Tasche oder aus der Streichkiste im Radialmenü unter Sachen. Danach können dich Lehrkräfte, Vertrauensschüler und der Hausmeister eine Weile auf frischer Tat schnappen. Kommst du davon, wächst dein Ruf. Wirst du geschnappt, kostet das Hauspunkte und du putzt Pokale."
+      },
+      "duel": {
+        "title": "Duell",
+        "challenge": "Ein Duell forderst du im Radialmenü unter Aktionen. Gefordert wird die Figur, die vor dir steht, sonst die nächste in deiner Nähe. Wer gefordert wird, sieht eine Karte am oberen Bildrand und antwortet mit den beiden Tasten, die dort stehen. Nach 30 Sekunden verfällt die Forderung. Aufgeben kannst du im Radialmenü.",
+        "spells": "Duellzauber wie Expelliarmus gibt es nur im Duell. Sie liegen dann in einem zweiten Zaubersatz und verschwinden danach wieder. Im Schloss kann außerhalb von Duell und Unterricht niemand einer anderen Figur schaden, draußen schon.",
+        "defeat": "Wer verliert, geht in die Knie und steht gleich wieder auf. Bei uns stirbt keine Figur.",
+        "club": "Jedes ausgefochtene Duell zählt für die Rangliste im Duellierklub, gegen dieselbe Figur höchstens dreimal am Tag. Du findest den Klub im Radialmenü unter Schule. Lädt eine Lehrkraft zum Klubabend ein, trägst du dich dort für das Turnier ein, solange du in der Nähe bist."
+      },
+      "money-and-jobs": {
+        "title": "Geld und Berufe",
+        "money": "Bezahlt wird bei uns in Galleonen. Die trägst du im Beutel bei dir, oder du legst sie bei der Bank aufs Konto. An dein Konto kommst du nur am Bankschalter in Hogsmeade. Dort zahlst du ein, hebst ab und überweist an andere Konten. Für eine Überweisung brauchst du die Kontonummer der anderen Figur, deine eigene steht oben im Bankmenü. Mit jemandem neben dir handelst du über das Radialmenü unter Aktionen: Ihr legt beide auf den Tisch, was ihr tauschen wollt, und getauscht wird erst, wenn beide zustimmen. An den Verkaufstresen kaufst du mit der Interaktionstaste, auch wenn gerade niemand dahintersteht.",
+        "travelTitle": "Reisen",
+        "travel": "An manchen Kaminen reist du mit Flohpulver: Taste zum Interagieren drücken, Kamin aussuchen, Namen rufen. Einen Kamin kennst du, sobald du einmal davorgestanden hast. Günstiger sind die Kutschen, die zwischen festen Haltestellen fahren. Dafür dauert die Fahrt länger. Direkt nach einem Kampf, im Duell oder geschwächt kommst du nicht weg.",
+        "pocketMoneyTitle": "Taschengeld",
+        "pocketMoney": "Schülerfiguren bekommen für jede gespielte Stunde ein kleines Taschengeld aufs Konto.",
+        "jobsTitle": "Berufe",
+        "jobs": "Die ersten Berufe sind Lehrkraft, Heiler, Alchemist, Wirt und Hausmeister. Einen Beruf bekommt deine Figur vom Team, frag dort einfach nach.",
+        "duty": "Mit **/duty** meldest du dich an und ab, und **/job** zeigt, was deine Figur hat. Gehalt gibt es für die Zeit im Dienst, es landet auf dem Konto. Tränke brauen darf jede Figur, die das Rezept im Unterricht gelernt hat: Zutaten sammelst du draußen, gerührt wird am Kessel. Starke Tränke brauen und an andere verkaufen dürfen nur Alchemisten im Dienst, der Laden mit dem Trankregal nimmt dir aber immer ein paar Fläschchen ab. Was du dabeihast, zeigt das Radialmenü unter Optionen."
+      },
+      "rules": {
+        "title": "Regeln in Kürze",
+        "age": "Das Mindestalter dieses Servers gilt für alle, die hier spielen.",
+        "sexualContent": "Sexuelle Inhalte sind ausnahmslos verboten, auch im Rollenspiel und auch einvernehmlich, denn die Figuren sind minderjährig.",
+        "inCharacter": "Im Spiel bleibst du in der Rolle. Unsere Geschichte spielt um das Jahr 1891, Handys oder Discord kennt deine Figur also nicht.",
+        "knowledge": "Deine Figur weiß nur, was sie im Spiel erfahren hat. Beim Spielen sitzt du nicht mit Mitspielern in einem Sprachchat außerhalb des Spiels.",
+        "fairPlay": "Deine Figur tut nur, was sie kann, und du lässt anderen die Wahl, wie ihre Figur reagiert.",
+        "attacks": "Ohne Anlass im Rollenspiel greifst du niemanden an.",
+        "stop": "Geht dir eine Szene persönlich zu weit, schreibst du „Stopp“ in den Chat. Die Szene endet dann sofort, ohne Begründung und ohne Diskussion.",
+        "defeat": "Figuren sterben nicht. Wer besiegt wird, erholt sich und kehrt nicht in denselben Streit zurück, um sich sofort zu rächen.",
+        "leaving": "Mitten in einer Szene verlässt du das Spiel nicht, um ihr zu entgehen.",
+        "bugs": "Fehler meldest du, statt sie auszunutzen. Cheats und veränderte Clients sind verboten.",
+        "full": "Das vollständige Regelwerk steht auf **{url}** und gilt genauso."
+      },
+      "get-help": {
+        "title": "Hilfe holen",
+        "intro": "Schreib uns hier, wenn jemand gegen die Regeln spielt oder etwas nicht stimmt. Die Meldung geht direkt ans Team, zusammen mit deinem Ort und den Figuren in deiner Nähe.",
+        "placeholder": "Was ist passiert?",
+        "send": "Meldung abschicken",
+        "stuckTitle": "Deine Figur hängt fest",
+        "stuck": "Wähl im Radialmenü unter Aktionen „Ich hänge fest“ und bleib stehen. Nach kurzer Zeit bringen wir deine Figur an einen sicheren Ort.",
+        "otherTitle": "Alles andere",
+        "other": "Für Fragen, Einsprüche und Fehler öffnest du im Discord ein Ticket. Über Regeln oder Szenen diskutieren wir nicht im Spiel."
+      }
+    }
+  }
+}

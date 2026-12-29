@@ -1,0 +1,35 @@
+{
+  "name": "rw-housing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lodgings for rent: rooms and flats behind doors in the world, with a weekly rent, keys to share and a chest.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/housing.css",
+      "page/common.js",
+      "page/home.js",
+      "page/keys.js",
+      "page/offer.js",
+      "page/chest.js",
+      "page/staff.js",
+      "page/rooms.js",
+      "page/inspection.js",
+      "page/housing.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters", "db", "notify", "inventory", "money", "world"],
+    "optional": ["permissions", "groups", "jobs", "downed", "alchemy", "chronicle"]
+  }
+}

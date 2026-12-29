@@ -1,0 +1,64 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.preview {
+  background: linear-gradient(#9fb6cf, #d9c7a6 46%, #5d6f4c 47%, #33402f);
+}
+
+.asked {
+  color: var(--rw-paper);
+  font: italic 400 2.4rem/1.35 var(--rw-ornate);
+  overflow-wrap: anywhere;
+}
+
+.asked + .prose {
+  margin-top: 1.2rem;
+}
+
+.note {
+  max-width: 50rem;
+  padding-bottom: 1.4rem;
+  line-height: 1.35;
+}
+
+.prose {
+  max-width: 54rem;
+  color: var(--rw-paper);
+  font: 400 2.4rem/1.45 var(--rw-ornate);
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+.prose p + p {
+  margin-top: 1.2rem;
+}
+
+.line .button {
+  white-space: nowrap;
+}
+
+.facts + .page-scroll {
+  margin-top: 1.6rem;
+}
+
+#essay-question {
+  padding-bottom: 2rem;
+}
+
+#essay-frame {
+  flex: 1;
+  min-height: 0;
+  margin-top: 0;
+}
+
+#essay-frame textarea {
+  height: 100%;
+  font: 400 2.4rem/1.45 var(--rw-ornate);
+  scrollbar-width: thin;
+  scrollbar-color: var(--rw-gold-deep) transparent;
+}
+
+#essay-count {
+  flex: none;
+  padding-top: 1rem;
+  font-variant-numeric: tabular-nums;
+}

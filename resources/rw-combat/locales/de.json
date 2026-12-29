@@ -1,0 +1,62 @@
+{
+  "potion": {
+    "name": "Wiggenweld-Trank"
+  },
+  "wing": {
+    "title": "Krankenflügel",
+    "woken": "Du wachst im Krankenflügel auf.",
+    "wokenWeak": "Du wachst im Krankenflügel auf und bist noch eine Weile geschwächt.",
+    "recovered": "Du bist wieder bei Kräften.",
+    "noArea": "Das Spiel kennt dein Gebiet gerade nicht. Versuch es gleich noch einmal.",
+    "wrongArea": "Hier geht das nicht. Der Krankenflügel muss im Schloss oder auf den Ländereien liegen.",
+    "set": "Krankenflügel gesetzt. Wer bewusstlos war, wacht ab sofort hier auf.",
+    "noneSet": "Es ist kein Krankenflügel gesetzt.",
+    "removed": "Krankenflügel gelöscht. Bis ein neuer gesetzt ist, geht es nach {fallback}.",
+    "missing": "Es ist noch kein Krankenflügel gesetzt, bis dahin geht es nach {fallback}. Stell dich an ein Bett und nimm /hospitalwing set.",
+    "shown": "Krankenflügel: {area} ({x}, {y}, {z})",
+    "staffOnly": "Den Krankenflügel legt das Team fest.",
+    "usage": "So geht es: /hospitalwing set, /hospitalwing remove, /hospitalwing show.",
+    "failed": "Das hat nicht geklappt. Einzelheiten stehen im Server-Log."
+  },
+  "help": {
+    "title": "Aufhelfen",
+    "tooFar": "Du bist zu weit weg. Bleib beim Aufhelfen dicht dabei.",
+    "healerOnly": "Gerade kann nur ein Heiler im Dienst aufhelfen.",
+    "needsPotion": "Dafür brauchst du einen {potion}, oder du holst einen Heiler.",
+    "gone": "{name} liegt nicht mehr hier.",
+    "potionGone": "Dein {potion} ist nicht mehr da.",
+    "done": "Du hast {name} aufgeholfen.",
+    "received": "{name} hat dir aufgeholfen. Du bist noch wacklig auf den Beinen.",
+    "nobody": "In deiner Nähe liegt niemand, dem du aufhelfen könntest."
+  },
+  "setup": {
+    "title": "Krankenflügel",
+    "wing": {
+      "name": "Aufwachort",
+      "about": "Hier wacht auf, wer bewusstlos war und keine Hilfe bekommen hat. Der Ort muss im Schloss oder draußen auf der großen Karte liegen.",
+      "missing": "Der Aufwachort fehlt. Bewusstlose wachen bis dahin am Krankenflügel des Spiels auf."
+    }
+  },
+  "page": {
+    "title": "Ohnmacht",
+    "potionFallback": "Heiltrank",
+    "downed": {
+      "title": "Du bist bewusstlos",
+      "until": "bis du im Krankenflügel aufwachst",
+      "soon": "Du wachst gleich im Krankenflügel auf",
+      "helper": "{name} hilft dir gerade auf.",
+      "advice": "Ein Heiler oder jemand mit einem {potion} kann dir vorher aufhelfen."
+    },
+    "weak": {
+      "title": "Geschwächt",
+      "remaining": "noch {time}"
+    },
+    "help": {
+      "helping": "Du hilfst auf",
+      "near": "Bewusstlos neben dir",
+      "stay": "Bleib dicht dabei, bis es geschafft ist.",
+      "action": "aufhelfen",
+      "menu": "Aufhelfen findest du im Radialmenü."
+    }
+  }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="models.title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/book.css" />
+    <link rel="stylesheet" href="models.css" />
+  </head>
+  <body>
+    <main class="stage" id="study" data-t-aria-label="models.title" hidden>
+      <div class="book" id="book">
+        <section class="spread" data-spread="models" data-t-aria-label="models.title" hidden>
+          <div class="page">
+            <div class="pane" id="goods-pane">
+              <header class="page-head">
+                <h2 class="page-title" data-t="models.goods"></h2>
+              </header>
+              <label class="input wide"><input id="goods-search" maxlength="40" autocomplete="off" spellcheck="false" data-t-placeholder="models.search" data-t-aria-label="models.search" /></label>
+              <div class="page-scroll fills" id="goods-list"></div>
+            </div>
+            <div class="pane" id="pick-pane" hidden>
+              <header class="page-head">
+                <h2 class="page-title" data-t="models.change"></h2>
+              </header>
+              <div class="choice-row" id="sources"></div>
+              <label class="input wide" id="pick-field"><input id="pick-search" autocomplete="off" spellcheck="false" /></label>
+              <p class="remark" id="pick-hint"></p>
+              <div class="page-scroll fills" id="pick-list"></div>
+              <div class="page-actions">
+                <button class="button" id="pick-try" type="button" data-t="models.try"></button>
+                <button class="button quiet" id="pick-back" type="button" data-t="models.back"></button>
+              </div>
+            </div>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" id="good-name"></h2>
+              <p class="remark" id="good-origin"></p>
+            </header>
+            <p id="model-name"></p>
+            <p class="page-empty" id="good-hint"></p>
+            <div id="dials"></div>
+            <div class="page-actions" id="good-actions">
+              <button class="button" id="save" type="button" data-t="models.save"></button>
+              <button class="button quiet" id="change" type="button" data-t="models.change"></button>
+              <button class="button quiet" id="reset" type="button" data-t="models.reset"></button>
+            </div>
+          </div>
+        </section>
+
+        <header class="book-foot"><h1 class="ornate" data-t="models.title"></h1></header>
+        <footer class="book-foot"><button class="button quiet" id="leave" type="button" data-t="models.close"></button></footer>
+      </div>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="kit/pages.js"></script>
+    <script src="kit/book.js"></script>
+    <script src="models.js"></script>
+    <script src="modelspreview.js"></script>
+  </body>
+</html>

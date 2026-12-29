@@ -1,0 +1,425 @@
+{
+  "title": "Rumour mill",
+  "failed": "That did not work. Try again in a moment.",
+  "tooFast": "Not so fast. Give it a moment.",
+  "notReady": "Nobody is whispering here yet. Try again in a moment.",
+  "noCharacter": "Choose a character first.",
+  "noPlace": "That is not possible here right now.",
+  "suspended": "You may not write or pass anything on at the moment. Your rumour mill tells you until when.",
+  "words": {
+    "link": "Web addresses do not belong on paper. Please take them out.",
+    "blocked": "There is a word in it we do not want to read here. Please put it differently.",
+    "empty": "There is nothing written yet.",
+    "tooLong": "That is too long. No more than {max} characters fit."
+  },
+  "notes": {
+    "spot": "Folded note",
+    "spotDoor": "Note under the door",
+    "spotText": "Read",
+    "full": {
+      "one": "You can only carry one note.",
+      "other": "You already carry {count} notes. Put one away first."
+    },
+    "tooManyToday": {
+      "one": "You write no more than one note a day. Go on tomorrow.",
+      "other": "You have already written {count} notes today. Go on tomorrow."
+    },
+    "written": "The note is written and in your pocket.",
+    "notYours": "You no longer have that note.",
+    "crowded": "There are enough notes lying here. Find another place.",
+    "atBoard": "There is a notice board here. Better pin your note to it.",
+    "tooManyLying": {
+      "one": "One of your notes is already lying about. Wait until somebody finds it.",
+      "other": "{count} of your notes are already lying about. Wait until somebody finds one."
+    },
+    "underDoor": "The note is under the door.",
+    "laid": "The note is lying there. Now be off.",
+    "gone": "The note is no longer there.",
+    "left": "You are too far away.",
+    "taken": "You have pocketed the note.",
+    "torn": "Nothing but scraps are left of the note.",
+    "reported": "You have reported this note. The team will look at it.",
+    "waiting": {
+      "one": "There is a note in your pocket you have not read yet.",
+      "other": "There are {count} notes in your pocket you have not read yet."
+    }
+  },
+  "slip": {
+    "found": "There is a note in your pocket that was not there before.",
+    "gone": "That person is no longer standing next to you.",
+    "tooManyToday": {
+      "one": "You have already slipped somebody a note today. Go on tomorrow.",
+      "other": "You have already slipped {count} notes today. Go on tomorrow."
+    },
+    "tooManyToOne": "{name} has had enough notes from you today.",
+    "full": "{name} has no room for another note.",
+    "noticed": "{name} has just slipped a note into your pocket. You noticed.",
+    "caught": "{name} has the note now, but noticed you.",
+    "done": "{name} has the note and noticed nothing."
+  },
+  "boards": {
+    "spot": "Look at the notice board",
+    "gone": "This board no longer exists.",
+    "badTitle": "The name needs {min} to {max} characters.",
+    "tooMany": "No more than {max} boards are allowed.",
+    "created": "The board “{title}” is up.",
+    "noModel": "This board is part of the building and cannot be turned.",
+    "turned": "The board has been turned.",
+    "removed": "The board “{title}” is gone.",
+    "left": "You are no longer standing at the board.",
+    "none": "There is no notice board here."
+  },
+  "notices": {
+    "full": "There is no room left on the board.",
+    "tooManyHere": {
+      "one": "One of your notices is already on this board.",
+      "other": "{count} of your notices are already on this board."
+    },
+    "tooManyToday": {
+      "one": "You have already pinned up a notice today. Go on tomorrow.",
+      "other": "You have already pinned up {count} notices today. Go on tomorrow."
+    },
+    "pinned": "Your notice is up.",
+    "gone": "The notice is no longer on this board.",
+    "notYours": "That is not your notice.",
+    "unpinned": "You have taken your notice down.",
+    "notWarden": "Only teachers, prefects and the caretaker may tear this down.",
+    "confiscated": "You have torn the notice down and pocketed it.",
+    "tornOff": "You have torn the notice down and thrown it away. Your pocket was full."
+  },
+  "talk": {
+    "down": "You are in no state to gossip.",
+    "tooManyAlive": {
+      "one": "One of your rumours is already going round. Wait until it has died down.",
+      "other": "{count} of your rumours are already going round. Wait until one has died down."
+    },
+    "tooManyToday": {
+      "one": "You have already started a rumour today. Go on tomorrow.",
+      "other": "You have already started {count} rumours today. Go on tomorrow."
+    },
+    "started": "You have let it slip. Whoever lingers here will pick it up.",
+    "gone": "Nobody talks about that any more.",
+    "alreadyHere": "They are already whispering about it here. Tell it somewhere else.",
+    "toldEnough": "You have told it often enough. Now it is up to others.",
+    "tooManyTold": {
+      "one": "You have already gossiped once today. Go on tomorrow.",
+      "other": "You have already gossiped {count} times today. Go on tomorrow."
+    },
+    "told": "You have passed it on. Whoever lingers here will pick it up.",
+    "forgotten": "Already forgotten.",
+    "heard": "“{text}”",
+    "heardTitle": "Whispers"
+  },
+  "reports": {
+    "staff": "Somebody has reported a note, a notice or a rumour.",
+    "staffOpen": {
+      "one": "One text in the rumour mill has been reported. Please have a look at it.",
+      "other": "{count} texts in the rumour mill have been reported. Please have a look at them."
+    },
+    "own": "You wrote that yourself.",
+    "tooMany": "You have reported a lot just now. Wait a little or talk to the team.",
+    "already": "You have already reported that.",
+    "hidden": "Thank you. Several people have reported it, so nobody sees it until we decide.",
+    "sent": "Thank you. The team will look at it, you no longer see it.",
+    "gone": "That no longer exists."
+  },
+  "staff": {
+    "badReason": "Add a reason, 3 to {max} characters.",
+    "gone": "There is nothing left to decide here.",
+    "notAllowed": "Only the team may do that.",
+    "ownText": "This is about you. Somebody else from the team has to deal with it.",
+    "alreadyGone": "The text is already out of the game.",
+    "removed": {
+      "one": "The text has been removed.",
+      "other": "{count} texts have been removed."
+    },
+    "removedAndSuspended": {
+      "one": "One text has been removed, the writing ban starts now.",
+      "other": "{count} texts have been removed, the writing ban starts now."
+    },
+    "bannedFor": {
+      "one": "{count} day",
+      "other": "{count} days"
+    },
+    "released": "The text stays. The reports are settled.",
+    "lifted": "The writing ban has been lifted.",
+    "liftedNotice": "You may write again."
+  },
+  "removed": {
+    "note": "We have removed one of your notes ({reason}).",
+    "notice": "We have removed one of your notices ({reason}).",
+    "rumor": "We have stopped one of your rumours ({reason}).",
+    "suspended": {
+      "one": "You may not write or pass anything on for one day.",
+      "other": "You may not write or pass anything on for {count} days."
+    }
+  },
+  "chronicle": {
+    "firstRumor": "Started a first rumour. Luckily nobody knows where it came from.",
+    "famousRumor": "A rumour of one's own has reached the whole school."
+  },
+  "setup": {
+    "title": "Rumours",
+    "board": {
+      "name": "Notice boards",
+      "about": "Players put up their notes here and read what the others have written.",
+      "missing": "There is no notice board yet, nobody can put anything up.",
+      "label": "Name on the board",
+      "model": "Put up a board",
+      "bare": "without a board of its own"
+    },
+    "desk": {
+      "group": "What players write and found",
+      "name": "Rumours and notice boards",
+      "about": "Check reports, remove rumours and notes and manage the notice boards."
+    }
+  },
+  "page": {
+    "title": "Rumour mill",
+    "close": "Close",
+    "back": "Back",
+    "hint": "Esc closes the book",
+    "hours": {
+      "one": "{count} hour",
+      "other": "{count} hours"
+    },
+    "days": {
+      "one": "{count} day",
+      "other": "{count} days"
+    },
+    "sections": {
+      "label": "Sections",
+      "talk": "Gossip",
+      "notes": "Notes",
+      "reports": "Reports",
+      "texts": "All texts",
+      "bans": "Bans",
+      "boards": "Boards"
+    },
+    "talk": {
+      "title": "What people say",
+      "intro": "Linger in the corridors and you will pick up what is whispered there.",
+      "none": "Nothing has reached your ears yet. Go where people stand together.",
+      "new": "Start a rumour",
+      "newHint": "You let it slip where you are standing. For {time}, everybody who lingers there will hear it.",
+      "pickedUp": "picked up {day}",
+      "fromYou": "yours, {day}",
+      "heard": "Have you heard?",
+      "own": "Your rumour",
+      "heardAt": "Picked up",
+      "startedAt": "Started",
+      "state": "Right now",
+      "spread": "Spread",
+      "tell": "Pass it on here",
+      "tellHint": "They will whisper about it here for {time}. Words get lost on the way.",
+      "tellsLeft": {
+        "one": "You can tell it one more time.",
+        "other": "You can tell it {count} more times."
+      },
+      "toldEnough": "You have told it often enough. Now it is up to others.",
+      "forget": "Forget it",
+      "forgetSure": "It will be gone from your book, and you will not pick it up again.",
+      "forgetDo": "Yes, forget it"
+    },
+    "freshness": {
+      "fresh": "still quite new",
+      "going": "going round",
+      "fading": "soon forgotten"
+    },
+    "spread": {
+      "nobody": "Nobody has heard it so far.",
+      "few": "A few know about it.",
+      "some": "Word is getting around.",
+      "everybody": "Half the school is talking about it."
+    },
+    "notes": {
+      "title": "Your notes",
+      "intro": "Written by you, found, or secretly slipped to you.",
+      "none": "You carry no notes.",
+      "new": "Write a note",
+      "newHint": "The finished note goes into your pocket first.",
+      "folded": "A folded note",
+      "unread": "not read yet",
+      "yours": "yours, unsigned",
+      "own": "Your note",
+      "found": "The note says",
+      "lay": "Leave it here",
+      "layHint": "Left lying, it stays for {time} unless somebody takes it. For a door, stand right in front of it.",
+      "door": "Push it under the door",
+      "slip": "Slip it to somebody",
+      "slipHint": "Whose pocket does the note go into? Sometimes they notice.",
+      "slipNobody": "Nobody is closer to you than {metres} metres.",
+      "lookAgain": "Look around again",
+      "tear": "Tear it up",
+      "tearSure": "Nobody can read it after that, not even you.",
+      "tearDo": "Yes, tear it up"
+    },
+    "writing": {
+      "title": "Heading",
+      "hand": "Handwriting",
+      "sign": "Sign with your name",
+      "anonymous": "Others will not know it was you. Our team can see who it came from, though.",
+      "signed": "Your name is below it, everybody can read it.",
+      "no": {
+        "title": "It still needs a heading.",
+        "text": "There is nothing written yet."
+      },
+      "note": {
+        "text": "Your text, {left} characters left",
+        "submit": "Write the note"
+      },
+      "notice": {
+        "text": "Your text, {left} characters left",
+        "submit": "Pin it up"
+      },
+      "rumor": {
+        "text": "What do you tell them? {left} characters left",
+        "submit": "Let it slip"
+      }
+    },
+    "hands": {
+      "neat": "neat",
+      "hasty": "hasty",
+      "block": "Capitals"
+    },
+    "sheet": {
+      "unsigned": "unsigned"
+    },
+    "report": {
+      "do": "Report",
+      "title": "Report to the team",
+      "text": "Report insults against players and anything sexual. Quarrels and mockery between characters are part of the game.",
+      "reason": "What is wrong with it?",
+      "short": "Please add a few words.",
+      "send": "Report"
+    },
+    "ban": {
+      "text": "Until {until} you may not write or pass anything on. You can still read and listen.",
+      "reason": "Reason: {reason}"
+    },
+    "board": {
+      "label": "Notice board",
+      "count": {
+        "one": "One notice is up.",
+        "other": "{count} notices are up."
+      },
+      "full": "The board is full.",
+      "fullHint": "There is no room left. Wait until a notice is taken down.",
+      "none": "The board is empty. Make a start.",
+      "choose": "Choose a notice to read all of it here.",
+      "write": "Pin something up",
+      "writeHint": "Your notice stays up for {time}.",
+      "scrap": "Somebody has torn something down here.",
+      "unpin": "Take it down",
+      "unpinSure": "Your notice will be gone.",
+      "unpinDo": "Yes, take it down",
+      "confiscate": "Tear it down",
+      "confiscateSure": "You take the notice with you. A scrap of paper stays on the board, so everybody sees that something was here.",
+      "confiscateDo": "Yes, tear it down"
+    },
+    "found": {
+      "label": "Note found",
+      "lying": "Somebody has left a note here.",
+      "door": "A note is sticking out from under the door.",
+      "take": "Pocket it",
+      "leave": "Leave it"
+    },
+    "kinds": {
+      "note": "Note",
+      "notice": "Notice",
+      "rumor": "Rumour"
+    },
+    "kindsMany": {
+      "note": "Notes",
+      "notice": "Notices",
+      "rumor": "Rumours"
+    },
+    "states": {
+      "carried": "in somebody's pocket",
+      "lying": "lying about",
+      "pinned": "on a board",
+      "talked": "going round",
+      "gone": "no longer in the game",
+      "removed": "removed by the team",
+      "hidden": "hidden until the team decides"
+    },
+    "trail": {
+      "write": "{who} wrote the note",
+      "lay": "{who} left it lying",
+      "door": "{who} pushed it under a door",
+      "take": "{who} picked it up",
+      "tear": "{who} tore it up",
+      "slip": "{who} slipped it to {other}",
+      "pin": "{who} pinned up the notice",
+      "unpin": "{who} took it down again",
+      "confiscate": "{who} tore it down",
+      "start": "{who} started the rumour",
+      "tell": "{who} passed it on",
+      "report": "{who} reported the text",
+      "remove": "{who} removed the text",
+      "release": "{who} dismissed the reports",
+      "suspend": "{who} banned {other} from writing"
+    },
+    "staff": {
+      "reports": "Reports",
+      "reportsIntro": "The oldest are at the top.",
+      "noReports": "No open reports.",
+      "reportCount": {
+        "one": "One report",
+        "other": "{count} reports"
+      },
+      "texts": "All texts",
+      "search": "Text or character",
+      "searchDo": "Search",
+      "allKinds": "Everything",
+      "noTexts": "Nothing found.",
+      "nothing": "No text chosen",
+      "choose": "Choose a text on the left. You will see here who wrote it and what has happened to it.",
+      "author": "Written by",
+      "account": "{name}, account {account}",
+      "signature": "Signature",
+      "isSigned": "with a name",
+      "isAnonymous": "none",
+      "state": "State",
+      "written": "Time",
+      "place": "Place",
+      "trail": "History",
+      "own": "You wrote this text. Somebody else from the team has to deal with it.",
+      "remove": "Remove",
+      "removeText": "The text disappears everywhere at once. Its author gets to read your reason.",
+      "removeDo": "Remove",
+      "ban": "Writing ban",
+      "banNone": "none",
+      "banDays": {
+        "one": "{count} day",
+        "other": "{count} days"
+      },
+      "takeAll": "Everything else from this account, too",
+      "release": "Keep the text",
+      "releaseText": "This settles the reports. If the text was hidden, it can be seen again.",
+      "releaseDo": "Keep it",
+      "bans": "Writing bans",
+      "bansHow": "How to ban somebody",
+      "bansIntro": "You set a ban when you remove a text. It applies to the whole account. Whoever is banned can read and listen, but cannot write, leave, slip or pass on anything.",
+      "noBans": "Nobody is banned at the moment.",
+      "until": "until {until}",
+      "lift": "Lift the ban",
+      "liftText": "{name} can write again right away.",
+      "liftDo": "Lift",
+      "boards": "Notice boards",
+      "noBoards": "There is no notice board yet.",
+      "boardNew": "Put up a board",
+      "boardNewIntro": "It appears where you are standing and looking.",
+      "boardName": "Name",
+      "boardShort": "The name is too short.",
+      "boardModel": "Add a wooden board",
+      "boardModelHint": "Switch this off if there is already a board on the wall.",
+      "boardCreate": "Put it up",
+      "boardTurn": "Turn",
+      "boardRemove": "Remove the board",
+      "boardRemoveSure": "“{title}” disappears together with all notices on it.",
+      "boardRemoveDo": "Remove",
+      "reason": "Reason"
+    }
+  }
+}

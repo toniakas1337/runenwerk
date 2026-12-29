@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/book.css" />
+    <link rel="stylesheet" href="sheet.css" />
+    <link rel="stylesheet" href="rumors.css" />
+    <link rel="stylesheet" href="board.css" />
+    <link rel="stylesheet" href="staff.css" />
+  </head>
+  <body>
+    <main class="stage" id="hall" data-t-aria-label="title" hidden>
+      <div class="book" id="book">
+        <section class="spread" data-spread="talk" data-t-aria-label="sections.talk" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="talk.title"></h2>
+              <p class="remark" data-t="talk.intro"></p>
+            </header>
+            <div class="page-scroll fills" id="talk-list"></div>
+            <div class="page-band">
+              <button class="button quiet" id="talk-new" type="button" data-key="talk-new" data-t="talk.new"></button>
+            </div>
+          </div>
+          <div class="page">
+            <div id="talk-head"></div>
+            <div class="page-scroll fills" id="talk-body"></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="notes" data-t-aria-label="sections.notes" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="notes.title"></h2>
+              <p class="remark" data-t="notes.intro"></p>
+            </header>
+            <div class="page-scroll fills" id="note-list"></div>
+            <div class="page-band">
+              <button class="button quiet" id="note-new" type="button" data-key="note-new" data-t="notes.new"></button>
+            </div>
+          </div>
+          <div class="page">
+            <div id="note-head"></div>
+            <div class="page-scroll fills" id="note-body"></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="reports" data-t-aria-label="sections.reports" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="staff.reports"></h2>
+              <p class="remark" data-t="staff.reportsIntro"></p>
+            </header>
+            <div class="page-scroll fills" id="report-list"></div>
+          </div>
+          <div class="page" id="report-detail"></div>
+        </section>
+
+        <section class="spread" data-spread="texts" data-t-aria-label="sections.texts" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="staff.texts"></h2>
+            </header>
+            <form class="form-row" id="search-form">
+              <label class="input wide search"><span data-t="staff.search"></span><input id="search" maxlength="40" autocomplete="off" spellcheck="false" /></label>
+              <button class="button quiet" data-t="staff.searchDo"></button>
+            </form>
+            <div class="choice-row" id="kinds"></div>
+            <div class="page-scroll fills" id="text-list"></div>
+          </div>
+          <div class="page" id="text-detail"></div>
+        </section>
+
+        <section class="spread" data-spread="bans" data-t-aria-label="sections.bans" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="staff.bans"></h2>
+            </header>
+            <div class="page-scroll fills" id="ban-list"></div>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="staff.bansHow"></h2>
+            </header>
+            <p data-t="staff.bansIntro"></p>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="boards" data-t-aria-label="sections.boards" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="staff.boards"></h2>
+            </header>
+            <div class="page-scroll fills" id="board-list"></div>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="staff.boardNew"></h2>
+              <p class="remark" data-t="staff.boardNewIntro"></p>
+            </header>
+            <div id="board-form"></div>
+          </div>
+        </section>
+
+        <header class="book-foot"><h1 class="ornate" data-t="title"></h1></header>
+        <footer class="book-foot"><p data-t="hint"></p><button class="button quiet leave" type="button" data-t="close"></button></footer>
+      </div>
+    </main>
+
+    <main class="stage" id="wall" data-t-aria-label="board.label" hidden>
+      <div class="toasts" aria-live="polite"></div>
+      <div id="board">
+        <div class="halo"></div>
+        <div id="board-frame"></div>
+        <header id="board-head">
+          <h2 class="page-title" id="board-title"></h2>
+          <p class="remark" id="board-state"></p>
+        </header>
+        <div class="page-scroll" id="board-sheets"></div>
+        <section id="board-side">
+          <div class="page-scroll fills" id="board-read"></div>
+          <div id="board-deeds"></div>
+        </section>
+        <footer id="board-foot"><button class="button quiet" id="board-write" type="button" data-t="board.write"></button><button class="button quiet leave" type="button" data-t="close"></button></footer>
+      </div>
+    </main>
+
+    <main class="stage" id="floor" data-t-aria-label="found.label" hidden>
+      <div class="toasts" aria-live="polite"></div>
+      <div id="found">
+        <div class="halo"></div>
+        <p class="ornate" id="found-place"></p>
+        <div id="found-sheet"></div>
+        <div id="found-deeds"></div>
+      </div>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="kit/pages.js"></script>
+    <script src="kit/book.js"></script>
+    <script src="kit/forms.js"></script>
+    <script src="common.js"></script>
+    <script src="sheet.js"></script>
+    <script src="writing.js"></script>
+    <script src="talk.js"></script>
+    <script src="satchel.js"></script>
+    <script src="board.js"></script>
+    <script src="found.js"></script>
+    <script src="staff.js"></script>
+    <script src="places.js"></script>
+    <script src="rumors.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "failed": "That did not work. Try again in a moment.",
+  "standings": "House cup: {standings}",
+  "award": {
+    "forbidden": "Only teachers award house points, prefects deduct them. /housepoints shows the standings.",
+    "usage": "How it works: /housepoints <house> <number from -{max} to {max}> <reason>, for example /housepoints ravenclaw 10 Neat answer in class",
+    "deductOnly": "As a prefect you can only deduct points.",
+    "cooldown": {
+      "one": "Just a moment, you can do that again in {count} second.",
+      "other": "Just a moment, you can do that again in {count} seconds."
+    },
+    "tooFew": {
+      "one": "{house} only has {count} point left.",
+      "other": "{house} only has {count} points left."
+    },
+    "given": {
+      "one": "{count} point to {house}. {reason}",
+      "other": "{count} points to {house}. {reason}"
+    },
+    "deducted": {
+      "one": "{count} point from {house}. {reason}",
+      "other": "{count} points from {house}. {reason}"
+    }
+  },
+  "role": {
+    "forbidden": "This command is reserved for the staff.",
+    "usage": "How it works: /{command} <me, name or #number> <on or off>. The role applies to the character that is being played right now.",
+    "on": "{name} is now {role}.",
+    "off": "{name} is no longer {role}.",
+    "onTarget": "Your character {name} is now {role}.",
+    "offTarget": "Your character {name} is no longer {role}."
+  },
+  "roles": {
+    "prefect": "prefect"
+  },
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw",
+    "slytherin": "Slytherin"
+  }
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="travel.css" />
+    <link rel="stylesheet" href="ride.css" />
+  </head>
+  <body>
+    <main class="stage" id="travel" hidden>
+      <div id="hearth">
+        <div class="halo"></div>
+        <svg class="layer" id="threads" aria-hidden="true"></svg>
+
+        <section class="wing" id="left-wing">
+          <h2 class="ornate" id="left-title"></h2>
+          <p class="remark" id="left-hint"></p>
+          <ul class="scroll" id="left-rows"></ul>
+        </section>
+
+        <div class="dial" id="center">
+          <div class="ink"></div>
+          <svg class="layer" id="device" viewBox="-250 -250 500 500" aria-hidden="true"></svg>
+          <div class="flare"></div>
+          <div class="dial-content" id="network">
+            <p class="remark" id="here"></p>
+            <h1 id="target"></h1>
+            <p class="remark" id="facts"></p>
+            <p class="remark" id="payment"></p>
+            <button class="button" id="go" type="button"></button>
+          </div>
+          <form class="dial-content" id="office" novalidate>
+            <h1 id="office-title"></h1>
+            <div id="kinds" role="radiogroup"></div>
+            <label class="input" id="field-name"><span data-t="staff.name"></span><input id="place-name" maxlength="32" autocomplete="off" spellcheck="false" /></label>
+            <div id="switches"></div>
+            <p class="input-error" id="office-error" role="alert"></p>
+            <div class="buttons">
+              <button class="button" id="save" type="submit"></button>
+            </div>
+            <div class="buttons" id="more">
+              <button class="button quiet" id="move" type="button" data-t="staff.move"></button>
+              <button class="button quiet" id="remove" type="button"></button>
+            </div>
+          </form>
+        </div>
+
+        <section class="wing" id="right-wing">
+          <h2 class="ornate" id="right-title"></h2>
+          <p class="remark" id="right-hint"></p>
+          <ul class="scroll" id="right-rows"></ul>
+          <form id="line" novalidate>
+            <div class="fields">
+              <label class="input large" id="field-price"><span data-t="staff.price"></span><input id="price" inputmode="numeric" maxlength="6" autocomplete="off" /></label>
+              <label class="input large" id="field-seconds"><span data-t="staff.seconds"></span><input id="seconds" inputmode="numeric" maxlength="4" autocomplete="off" /></label>
+            </div>
+            <p class="input-error" id="line-error" role="alert"></p>
+            <div class="buttons">
+              <button class="button" id="link" type="submit"></button>
+              <button class="button quiet" id="unlink" type="button" data-t="staff.unlink"></button>
+            </div>
+          </form>
+        </section>
+
+        <p class="remark" id="note"></p>
+        <footer id="footer">
+          <kbd>Esc</kbd>
+          <button class="button quiet" id="leave" type="button" data-t="close"></button>
+        </footer>
+      </div>
+    </main>
+
+    <section id="ride" hidden>
+      <div id="scenery"></div>
+      <div id="ride-words">
+        <p class="ornate" id="ride-from"></p>
+        <h1 id="ride-to"></h1>
+        <div id="road"><i id="passed"></i></div>
+        <p class="remark" id="ride-time"></p>
+      </div>
+    </section>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="preview.js"></script>
+    <script src="device.js"></script>
+    <script src="network.js"></script>
+    <script src="ride.js"></script>
+    <script src="staff.js"></script>
+    <script src="travel.js"></script>
+  </body>
+</html>

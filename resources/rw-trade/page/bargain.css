@@ -1,0 +1,204 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.side {
+  --consent-light: #7fc79a;
+  --consent: #2f7a50;
+  --consent-deep: #143c26;
+}
+
+.side .page-head {
+  padding-bottom: 1rem;
+}
+
+.given {
+  flex: none;
+}
+
+.laid li,
+.coin-line {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  min-height: 3.2rem;
+  background: linear-gradient(90deg, rgb(var(--rw-gold-rgb) / .22), rgb(var(--rw-gold-rgb) / .1)) no-repeat 0 100% / 100% var(--rw-hairline);
+  font: 400 2.3rem/1.2 var(--rw-ornate);
+}
+
+.laid span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.laid em,
+.coin-line em,
+.coin-line input {
+  flex: none;
+  color: var(--rw-gold-light);
+  font: 400 2.3rem/1.2 var(--rw-ornate);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.coin-line {
+  min-height: 4.8rem;
+  background: linear-gradient(var(--rw-gold), var(--rw-gold)) no-repeat 0 100% / 100% var(--rw-hairline);
+}
+
+.coin-line span {
+  flex: 1;
+}
+
+.coin-line input {
+  width: 9rem;
+  height: 3.4rem;
+  border-bottom: var(--rw-hairline) solid var(--rw-gold-light);
+  user-select: text;
+}
+
+.coin-line input:focus,
+.count:focus {
+  outline: 0;
+}
+
+.coin-line input:focus {
+  box-shadow: 0 .1rem 0 var(--rw-gold-light);
+}
+
+.side .page-sub {
+  margin-top: 1.8rem;
+}
+
+.stock-row {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 3.8rem;
+}
+
+.stock-name {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.stock-row .remark {
+  flex: none;
+  margin-right: 1.4rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.count {
+  flex: none;
+  width: 5.4rem;
+  height: 3.2rem;
+  border-bottom: var(--rw-hairline) solid var(--rw-gold-deep);
+  font-variant-numeric: lining-nums tabular-nums;
+  text-align: center;
+  user-select: text;
+}
+
+.count:focus {
+  border-bottom-color: var(--rw-gold-light);
+}
+
+.laid-out .stock-name,
+.laid-out .count {
+  color: var(--rw-gold-light);
+}
+
+.consent {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  height: 11.8rem;
+}
+
+.consent-seal {
+  flex: none;
+  width: 6.4rem;
+  height: 6.4rem;
+  overflow: visible;
+}
+
+.consent-place {
+  fill: none;
+  stroke: var(--rw-gold-deep);
+  stroke-width: 2;
+  stroke-dasharray: 5 6;
+}
+
+.consent-wax {
+  opacity: 0;
+  filter: drop-shadow(0 4px 5px rgb(0 0 0 / .6));
+}
+
+.consent-ring,
+.consent-sign {
+  fill: none;
+  stroke: #d8f5e0;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: .8;
+}
+
+.agreed .consent-place {
+  opacity: 0;
+}
+
+.agreed .consent-wax {
+  opacity: 1;
+  animation: press-consent 340ms var(--rw-spring) backwards;
+}
+
+.mood {
+  flex: 1;
+  min-width: 0;
+}
+
+.mood strong {
+  display: block;
+  color: var(--rw-paper-muted);
+  font: 400 2.3rem/1.2 var(--rw-ornate);
+}
+
+.agreed .mood strong {
+  color: var(--rw-green);
+}
+
+#theirs .page-sigil {
+  margin: auto 0;
+}
+
+.sealed .page > :not(.given):not(.consent),
+.sealed .consent .button,
+.sealed .book-foot {
+  opacity: 0;
+  transition: opacity 240ms;
+}
+
+.sealed .page,
+.sealed .book-foot {
+  pointer-events: none;
+}
+
+.sealed .coin-line input {
+  border-color: transparent;
+}
+
+.sealed .given {
+  transition: transform 1000ms 200ms var(--rw-soft);
+}
+
+.sealed #mine .given {
+  transform: translateX(70.5rem);
+}
+
+.sealed #theirs .given {
+  transform: translateX(-70.5rem);
+}
+
+@keyframes press-consent {
+  from { transform: scale(1.7) rotate(-24deg); opacity: 0; }
+}

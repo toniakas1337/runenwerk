@@ -1,0 +1,192 @@
+{
+  "sections": {
+    "personal": "Persönliches",
+    "school": "Schule",
+    "belongings": "Sachen",
+    "emotes": "Emotes",
+    "actions": "Aktionen",
+    "options": "Optionen"
+  },
+  "entries": {
+    "wand": "Zauberstab wegstecken",
+    "gait": "Gehen oder joggen",
+    "duty": "Dienst an oder aus",
+    "jobs": "Meine Berufe",
+    "schoolbook": "Schulbuch",
+    "chronicle": "Meine Chronik",
+    "post": "Eulenpost",
+    "wave": "Winken",
+    "bow": "Verbeugen",
+    "clap": "Klatschen",
+    "laugh": "Lachen",
+    "sit": "Hinsetzen",
+    "all-emotes": "Alle Emotes",
+    "stop-emote": "Emote beenden",
+    "duel-accept": "Duell annehmen",
+    "duel-decline": "Duell ablehnen",
+    "duel-challenge": "Zum Duell fordern",
+    "duel-withdraw": "Forderung zurückziehen",
+    "duel-forfeit": "Aufgeben",
+    "revive": "Aufhelfen",
+    "report": "Etwas melden",
+    "unstuck": "Ich hänge fest",
+    "main-menu": "Hauptmenü",
+    "handbook": "Handbuch",
+    "hud": "Anzeige an oder aus",
+    "voice": "Sprachreichweite",
+    "potions": "Zutaten und Tränke",
+    "staff-panel": "Team-Panel",
+    "eat": "Essen und Trinken",
+    "curfew-catch": "Erwischt!",
+    "curfew": "Strafbuch",
+    "club": "Duellierklub",
+    "trade": "Handeln",
+    "pet": "Mein Tier",
+    "pranks": "Streichkiste",
+    "library": "Meine Bücher",
+    "pranks-catch": "Geschnappt!",
+    "lodging": "Wohnen",
+    "societies": "Geheimbünde",
+    "housetask": "Wochenaufgabe",
+    "paper": "Schülerzeitung",
+    "rumors": "Gerüchteküche",
+    "secret-sign": "Geheimes Zeichen",
+    "homework": "Hausaufgaben"
+  },
+  "shortcuts": {
+    "to-handbook": "Handbuch",
+    "to-emote-menu": "Emote-Menü",
+    "to-staff-panel": "Team-Panel",
+    "to-schoolbook": "Schulbuch"
+  },
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw",
+    "slytherin": "Slytherin"
+  },
+  "grade": "Stufe {grade}",
+  "client": {
+    "greeting": "Halte {wheel} für das Radialmenü. Mit {menu} öffnest du das Hauptmenü.",
+    "wand": {
+      "away": "Dein Zauberstab ist weggesteckt.",
+      "drawn": "Du hältst deinen Zauberstab wieder in der Hand.",
+      "blocked": "Gerade kannst du deinen Zauberstab nicht benutzen.",
+      "draw": "Zauberstab ziehen"
+    },
+    "gait": {
+      "walk": "Du gehst jetzt.",
+      "jog": "Du joggst jetzt."
+    },
+    "duel": {
+      "challengedBy": "{name} fordert dich zum Duell",
+      "challenged": "Du wirst zum Duell gefordert"
+    }
+  },
+  "page": {
+    "title": "Menü",
+    "close": "Schließen",
+    "wheel": {
+      "label": "Radialmenü",
+      "hint": "Loslassen führt aus · In der Mitte loslassen oder Esc schließt",
+      "point": "Zeig auf einen Bereich"
+    },
+    "menu": {
+      "label": "Hauptmenü",
+      "areas": "Bereiche"
+    },
+    "areas": {
+      "character": "Charakter",
+      "bank": "Bank",
+      "cup": "Hauspokal",
+      "hud": "Anzeige",
+      "keys": "Tasten"
+    },
+    "character": {
+      "noHouse": "Noch ohne Haus",
+      "job": "Beruf",
+      "jobOnDuty": "Beruf, im Dienst",
+      "jobOffDuty": "Beruf, nicht im Dienst",
+      "noJob": "Deine Figur hat noch keinen Beruf.",
+      "staff": "Im Team",
+      "cash": "Im Beutel",
+      "account": "Auf dem Konto"
+    },
+    "coins": {
+      "one": "{amount} Galleone",
+      "other": "{amount} Galleonen"
+    },
+    "bank": {
+      "balance": {
+        "one": "Galleone auf deinem Konto",
+        "other": "Galleonen auf deinem Konto"
+      },
+      "unreadable": "Dein Konto lässt sich gerade nicht lesen.",
+      "accountNumber": "Kontonummer",
+      "note": "Bankgeschäfte laufen bei uns am Schalter in Hogsmeade. Dort zahlst du ein, hebst ab und überweist an andere Konten."
+    },
+    "cup": {
+      "note": "Die Stundengläser in der Eingangshalle füllen sich mit. In der Großen Halle hängen die Banner des Hauses, das gerade vorn liegt."
+    },
+    "hud": {
+      "note": "Hier blendest du Teile unserer Anzeige ein und aus. Deine Wahl bleibt auf deinem Rechner gespeichert. Die Ankündigung vor einem Neustart siehst du immer.",
+      "on": "Ganze Anzeige",
+      "location": "Ort und Uhrzeit",
+      "character": "Figur, Haus und Beutel",
+      "voice": "Stimme und Reichweite",
+      "spells": "Zauber",
+      "health": "Leben und Tränke",
+      "hints": "Tasten anzeigen",
+      "map": "Ring um die Karte"
+    },
+    "voice": {
+      "title": "Sprachreichweite",
+      "whisper": "Flüstern",
+      "normal": "Normal",
+      "shout": "Rufen",
+      "range": "{metres} m",
+      "note": "Im Spiel schaltest du sie mit der Taste aus der Liste unter Tasten weiter. Wenn du neu verbindest, sprichst du wieder in normaler Reichweite."
+    },
+    "keys": {
+      "note": "Deine Zaubersätze wechselst du mit F1, F3, F4, mit 5 bis 8 oder mit dem Mausrad. Alle anderen Tasten sind die des Spiels. Du findest sie in den Einstellungen unter Steuerung."
+    },
+    "emotes": {
+      "label": "Emotes",
+      "search": "Emote suchen",
+      "favorites": "Favoriten",
+      "mark": "{name} als Favorit merken",
+      "unmark": "{name} nicht mehr als Favorit merken",
+      "stop": "Emote beenden",
+      "noHit": "Zu „{search}“ gibt es kein Emote.",
+      "none": "Auf diesem Server gibt es noch keine Emotes.",
+      "hint": "Mit dem Stern merkst du dir Emotes. Die ersten acht liegen auf deinem Emote-Rad."
+    },
+    "shortcuts": {
+      "label": "Weiter zu"
+    }
+  },
+  "preview": {
+    "job": "Heiler",
+    "grade": "Heiler in Ausbildung",
+    "role": "Moderation",
+    "dance": "Tanzen",
+    "cheer": "Jubeln",
+    "altWheel": "Alt + Mausrad",
+    "leftAlt": "Linke Alt-Taste",
+    "keys": {
+      "menu": "Hauptmenü öffnen",
+      "wheel": "Radialmenü, solange du die Taste hältst",
+      "handbook": "Handbuch öffnen",
+      "emoteMenu": "Emote-Menü öffnen",
+      "emoteWheel": "Emote-Rad, solange du die Taste hältst",
+      "stopEmote": "Laufendes Emote beenden",
+      "interact": "Mit Dingen und Figuren interagieren",
+      "talk": "Sprechen, solange du die Taste hältst",
+      "voice": "Sprachreichweite umschalten",
+      "gait": "Zwischen Gehen und Joggen wechseln",
+      "staffPanel": "Team-Panel öffnen",
+      "chat": "Chat öffnen",
+      "cursor": "Mauszeiger zeigen, solange du die Taste hältst"
+    }
+  }
+}

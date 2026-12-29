@@ -1,0 +1,185 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#cup {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 11.6rem;
+  display: flex;
+  justify-content: center;
+  gap: .9rem;
+}
+
+#cup-note {
+  top: 41.6rem;
+  width: 41rem;
+}
+
+.glass {
+  position: relative;
+  width: 10.8rem;
+  text-align: center;
+}
+
+.glass::before {
+  content: "";
+  position: absolute;
+  left: -2rem;
+  right: -2rem;
+  top: 6rem;
+  height: 14rem;
+  background: radial-gradient(closest-side, rgb(var(--rw-house-rgb) / .3), transparent);
+  opacity: .75;
+}
+
+.glass.leading::before {
+  top: 0;
+  height: 21rem;
+  background: radial-gradient(closest-side, rgb(var(--rw-house-rgb) / .42), transparent);
+  opacity: 1;
+}
+
+.hourglass {
+  position: relative;
+  display: block;
+  width: 10.8rem;
+  height: 18rem;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+.frame path,
+.frame rect,
+.frame circle {
+  fill: var(--rw-gold);
+}
+
+.frame .shade {
+  fill: var(--rw-gold-deep);
+}
+
+.frame .pillar {
+  fill: none;
+  stroke: var(--rw-gold);
+  stroke-width: 3;
+}
+
+.glass-ground {
+  fill: rgb(205 220 255 / .06);
+}
+
+.glass-edge {
+  fill: none;
+  stroke: rgb(236 230 212 / .6);
+  stroke-width: 1;
+}
+
+.reflection {
+  fill: none;
+  stroke: rgb(255 255 255 / .4);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+
+.gem-deep {
+  fill: var(--rw-house-deep);
+}
+
+.gem {
+  fill: var(--rw-house);
+}
+
+.gem-light,
+.grain {
+  fill: var(--rw-house-light);
+}
+
+.grain,
+.flash {
+  opacity: 0;
+}
+
+.flash {
+  fill: #fff;
+}
+
+.glass .crest {
+  position: absolute;
+  left: 50%;
+  top: 16.5rem;
+  width: 3.6rem;
+  height: 4.3rem;
+  margin-left: -1.8rem;
+}
+
+.glass .crown {
+  position: absolute;
+  left: 50%;
+  top: -2.3rem;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin-left: -.7rem;
+}
+
+.points {
+  display: block;
+  margin-top: 3.4rem;
+  font: 400 3.4rem/1 var(--rw-ornate);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 1.6rem rgb(var(--rw-house-rgb) / .8);
+}
+
+.glass.leading .points {
+  color: var(--rw-gold-light);
+}
+
+.house-name {
+  display: block;
+  margin-top: .5rem;
+  color: var(--rw-paper-muted);
+  line-height: 1.2;
+}
+
+.glass.leading .house-name {
+  color: var(--rw-paper);
+}
+
+.area.shown .heap {
+  animation: rise 900ms var(--rw-soft) backwards;
+  animation-delay: calc(var(--delay) + var(--n) * 60ms);
+}
+
+.area.shown .grain {
+  animation: fall 1100ms linear infinite;
+  animation-delay: calc(var(--k) * 367ms);
+}
+
+.area.shown .flash {
+  animation: blink 2600ms ease-in-out infinite;
+  animation-delay: calc(var(--k) * 900ms + 600ms);
+}
+
+.area.shown .crown {
+  animation: pulse 2400ms ease-in-out infinite alternate;
+}
+
+@keyframes rise {
+  from { transform: translateY(var(--rise)); }
+}
+
+@keyframes fall {
+  0% { transform: translateY(0); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(var(--fall)); opacity: 0; }
+}
+
+@keyframes blink {
+  0%, 70%, 100% { opacity: 0; }
+  80% { opacity: 1; }
+}
+
+@keyframes pulse {
+  from { transform: scale(.85); }
+  to { transform: scale(1.35); }
+}

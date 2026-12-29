@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="handbook.css" />
+    <link rel="stylesheet" href="chapters.css" />
+  </head>
+  <body>
+    <main class="stage" id="hall" data-t-aria-label="title" hidden>
+      <div id="veil"></div>
+      <div id="book">
+        <div id="dial">
+          <div class="ink"></div>
+          <svg class="layer" id="limbus" viewBox="-300 -300 600 600" aria-hidden="true"></svg>
+          <div class="layer" id="rune-ring"><svg viewBox="-300 -300 600 600" aria-hidden="true"></svg></div>
+          <svg class="layer" id="pointer" viewBox="-300 -300 600 600" aria-hidden="true"></svg>
+          <div class="flare"></div>
+          <header id="lens">
+            <p class="engraved" id="server-name"></p>
+            <p class="ornate" id="title" data-t="title"></p>
+            <div id="mark">
+              <svg id="sign" viewBox="-2 -2 20 26" aria-hidden="true"><path pathLength="1" d="" /></svg>
+            </div>
+            <p class="remark" id="hint"></p>
+            <button class="button quiet" id="close" type="button"></button>
+          </header>
+          <nav id="stations" data-t-aria-label="chaptersLabel"></nav>
+        </div>
+
+        <div class="scroll prose" id="content">
+        <section data-chapter="first-steps" data-rune="7" hidden>
+          <h1 data-t="chapters.first-steps.title"></h1>
+          <p data-t="chapters.first-steps.arrival"></p>
+          <p data-t="chapters.first-steps.hat"></p>
+          <h2 data-t="chapters.first-steps.troubleTitle"></h2>
+          <p data-t="chapters.first-steps.trouble"></p>
+          <h2 data-t="chapters.first-steps.hudTitle"></h2>
+          <p data-t="chapters.first-steps.hud"></p>
+          <h2 data-t="chapters.first-steps.needsTitle"></h2>
+          <p data-t="chapters.first-steps.needs"></p>
+          <h2 data-t="chapters.first-steps.homeworkTitle"></h2>
+          <p data-t="chapters.first-steps.homework"></p>
+        </section>
+
+        <section data-chapter="voice" data-rune="1" hidden>
+          <h1 data-t="chapters.voice.title"></h1>
+          <p data-t="chapters.voice.inGame"></p>
+          <p data-t="chapters.voice.range"></p>
+          <p data-t="chapters.voice.microphone"></p>
+        </section>
+
+        <section data-chapter="keys" data-rune="4" hidden>
+          <h1 data-t="chapters.keys.title"></h1>
+          <ul class="stars pairs" id="keys"></ul>
+          <h2 data-t="chapters.keys.radialTitle"></h2>
+          <p data-t="chapters.keys.radial"></p>
+          <p data-t="chapters.keys.wand"></p>
+          <p data-t="chapters.keys.housing"></p>
+          <p data-t="chapters.keys.societies"></p>
+          <p data-t="chapters.keys.belongings"></p>
+          <p data-t="chapters.keys.pets"></p>
+          <p data-t="chapters.keys.rumors"></p>
+          <p data-t="chapters.keys.paper"></p>
+          <h2 data-t="chapters.keys.gaitTitle"></h2>
+          <p data-t="chapters.keys.gait"></p>
+          <h2 data-t="chapters.keys.rangeTitle"></h2>
+          <p data-t="chapters.keys.range"></p>
+          <h2 data-t="chapters.keys.menuTitle"></h2>
+          <p data-t="chapters.keys.menu"></p>
+          <h2 data-t="chapters.keys.loadoutsTitle"></h2>
+          <p data-t="chapters.keys.loadouts"></p>
+          <p data-t="chapters.keys.rest"></p>
+        </section>
+
+        <section data-chapter="commands" data-rune="0" hidden>
+          <h1 data-t="chapters.commands.title"></h1>
+          <p data-t="chapters.commands.intro"></p>
+          <ul class="stars pairs">
+            <li><strong data-t="chapters.commands.help.command"></strong><span data-t="chapters.commands.help.text"></span></li>
+            <li><strong data-t="chapters.commands.report.command"></strong><span data-t="chapters.commands.report.text"></span></li>
+            <li><strong data-t="chapters.commands.unstuck.command"></strong><span data-t="chapters.commands.unstuck.text"></span></li>
+            <li><strong data-t="chapters.commands.emote.command"></strong><span data-t="chapters.commands.emote.text"></span></li>
+            <li><strong data-t="chapters.commands.emoteStop.command"></strong><span data-t="chapters.commands.emoteStop.text"></span></li>
+            <li><strong data-t="chapters.commands.emotes.command"></strong><span data-t="chapters.commands.emotes.text"></span></li>
+            <li><strong data-t="chapters.commands.housepoints.command"></strong><span data-t="chapters.commands.housepoints.text"></span></li>
+            <li><strong data-t="chapters.commands.job.command"></strong><span data-t="chapters.commands.job.text"></span></li>
+            <li><strong data-t="chapters.commands.duty.command"></strong><span data-t="chapters.commands.duty.text"></span></li>
+            <li><strong data-t="chapters.commands.duel.command"></strong><span data-t="chapters.commands.duel.text"></span></li>
+            <li><strong data-t="chapters.commands.bank.command"></strong><span data-t="chapters.commands.bank.text"></span></li>
+            <li><strong data-t="chapters.commands.wand.command"></strong><span data-t="chapters.commands.wand.text"></span></li>
+            <li><strong data-t="chapters.commands.sorting.command"></strong><span data-t="chapters.commands.sorting.text"></span></li>
+            <li><strong data-t="chapters.commands.account.command"></strong><span data-t="chapters.commands.account.text"></span></li>
+          </ul>
+        </section>
+
+        <section data-chapter="emotes" data-rune="8" hidden>
+          <h1 data-t="chapters.emotes.title"></h1>
+          <p data-t="chapters.emotes.menu"></p>
+          <p data-t="chapters.emotes.wheel"></p>
+          <p data-t="chapters.emotes.stop"></p>
+          <h2 data-t="chapters.emotes.extrasTitle"></h2>
+          <p data-t="chapters.emotes.extras"></p>
+        </section>
+
+        <section data-chapter="housepoints" data-rune="11" hidden>
+          <h1 data-t="chapters.housepoints.title"></h1>
+          <p data-t="chapters.housepoints.cup"></p>
+          <p data-t="chapters.housepoints.awards"></p>
+          <h2 data-t="chapters.housepoints.housetasksTitle"></h2>
+          <p data-t="chapters.housepoints.housetasks"></p>
+          <h2 data-t="chapters.housepoints.staffTitle"></h2>
+          <p data-t="chapters.housepoints.staff"></p>
+          <h2 data-t="chapters.housepoints.commonRoomsTitle"></h2>
+          <p data-t="chapters.housepoints.commonRooms"></p>
+          <h2 data-t="chapters.housepoints.curfewTitle"></h2>
+          <p data-t="chapters.housepoints.curfew"></p>
+          <h2 data-t="chapters.housepoints.pranksTitle"></h2>
+          <p data-t="chapters.housepoints.pranks"></p>
+        </section>
+
+        <section data-chapter="duel" data-rune="3" hidden>
+          <h1 data-t="chapters.duel.title"></h1>
+          <p data-t="chapters.duel.challenge"></p>
+          <p data-t="chapters.duel.spells"></p>
+          <p data-t="chapters.duel.defeat"></p>
+          <p data-t="chapters.duel.club"></p>
+        </section>
+        <section data-chapter="money-and-jobs" data-rune="10" hidden>
+          <h1 data-t="chapters.money-and-jobs.title"></h1>
+          <p data-t="chapters.money-and-jobs.money"></p>
+          <h2 data-t="chapters.money-and-jobs.travelTitle"></h2>
+          <p data-t="chapters.money-and-jobs.travel"></p>
+          <h2 data-t="chapters.money-and-jobs.pocketMoneyTitle"></h2>
+          <p data-t="chapters.money-and-jobs.pocketMoney"></p>
+          <h2 data-t="chapters.money-and-jobs.jobsTitle"></h2>
+          <p data-t="chapters.money-and-jobs.jobs"></p>
+          <p data-t="chapters.money-and-jobs.duty"></p>
+        </section>
+
+        <section data-chapter="rules" data-rune="9" hidden>
+          <h1 data-t="chapters.rules.title"></h1>
+          <ul class="stars">
+            <li data-t="chapters.rules.age"></li>
+            <li data-t="chapters.rules.sexualContent"></li>
+            <li data-t="chapters.rules.inCharacter"></li>
+            <li data-t="chapters.rules.knowledge"></li>
+            <li data-t="chapters.rules.fairPlay"></li>
+            <li data-t="chapters.rules.attacks"></li>
+            <li data-t="chapters.rules.stop"></li>
+            <li data-t="chapters.rules.defeat"></li>
+            <li data-t="chapters.rules.leaving"></li>
+            <li data-t="chapters.rules.bugs"></li>
+          </ul>
+          <p id="rules-line" hidden></p>
+        </section>
+
+        <section data-chapter="get-help" data-rune="5" hidden>
+          <h1 data-t="chapters.get-help.title"></h1>
+          <p data-t="chapters.get-help.intro"></p>
+          <label class="input wide" id="field">
+            <textarea id="text" maxlength="300" data-t-placeholder="chapters.get-help.placeholder" data-t-aria-label="chapters.get-help.placeholder"></textarea>
+          </label>
+          <p class="input-error" id="error" role="alert"></p>
+          <div id="send-row">
+            <button class="button" id="report" type="button" data-t="chapters.get-help.send"></button>
+            <span id="counter"></span>
+          </div>
+          <h2 data-t="chapters.get-help.stuckTitle"></h2>
+          <p data-t="chapters.get-help.stuck"></p>
+          <h2 data-t="chapters.get-help.otherTitle"></h2>
+          <p data-t="chapters.get-help.other"></p>
+        </section>
+        </div>
+      </div>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="dial.js"></script>
+    <script src="handbook.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

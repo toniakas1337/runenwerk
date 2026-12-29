@@ -1,0 +1,149 @@
+{
+  "title": "Sperrstunde",
+  "noCharacter": "Wähl erst eine Figur aus.",
+  "notReady": "Das Strafbuch liegt noch nicht bereit. Versuch es gleich noch einmal.",
+  "failed": "Das hat nicht geklappt. Versuch es bitte gleich noch einmal.",
+  "roles": {
+    "teacher": "Lehrkraft",
+    "prefect": "Vertrauensschüler",
+    "caretaker": "Hausmeister"
+  },
+  "catch": {
+    "forbidden": "Erwischen dürfen nur Lehrkräfte, Vertrauensschüler und der Hausmeister im Dienst.",
+    "daytime": "Gerade ist keine Sperrstunde, da darf jeder durch die Gänge laufen.",
+    "nobody": "Vor dir steht niemand, der jetzt im Bett sein müsste.",
+    "gone": "Zu spät, die Gelegenheit ist vorbei.",
+    "again": "{name} ist gerade erst erwischt worden.",
+    "wait": {
+      "one": "Horch erst noch eine Sekunde in den Gang.",
+      "other": "Horch erst noch {count} Sekunden in den Gang."
+    },
+    "reason": "{name} war während der Sperrstunde unterwegs",
+    "done": "Erwischt! Du hast {student} ins Strafbuch eingetragen.",
+    "donePoints": {
+      "one": "Erwischt! Du hast {student} ins Strafbuch eingetragen. Das kostet {house} einen Punkt.",
+      "other": "Erwischt! Du hast {student} ins Strafbuch eingetragen. Das kostet {house} {count} Punkte."
+    },
+    "caught": "{catcher} hat dich während der Sperrstunde erwischt. Das steht jetzt im Strafbuch.",
+    "caughtPoints": {
+      "one": "{catcher} hat dich während der Sperrstunde erwischt. Das kostet {house} einen Punkt.",
+      "other": "{catcher} hat dich während der Sperrstunde erwischt. Das kostet {house} {count} Punkte."
+    }
+  },
+  "lookUp": {
+    "forbidden": "Im Strafbuch nachschlagen dürfen nur Lehrkräfte, Vertrauensschüler und der Hausmeister im Dienst.",
+    "gone": "Dafür müsst ihr nebeneinander stehen."
+  },
+  "measure": {
+    "forbidden": "Orte ausmessen darf nur das Team.",
+    "unknown": "Das Spiel hat deinen Ort noch nicht gemeldet.",
+    "outside": "Region {region}, zählt nicht zum Schloss. Position {x}, {y}, {z}.",
+    "allowed": "Region {region}, hier darf deine Figur nachts sein. Position {x}, {y}, {z}.",
+    "closed": "Region {region}, hier gilt nachts die Sperrstunde. Position {x}, {y}, {z}."
+  },
+  "chronicle": {
+    "caught": "Heute Nacht hat mich {catcher} auf dem Gang erwischt. Nächstes Mal ziehe ich die Schuhe aus.",
+    "catcher": "{student} wollte sich nachts an mir vorbeischleichen. Daraus wurde nichts."
+  },
+  "setup": {
+    "title": "Sperrstunde",
+    "name": "Nachts erlaubte Orte",
+    "about": "Gemeinschaftsräume und Krankenflügel erkennen wir am Namen der Region. Stell dich hinein und lies hier nach, ob das stimmt. Wenn nicht, erlaubst du den Ort selbst.",
+    "label": "Name des Orts",
+    "who": "Wer darf hier nachts sein?",
+    "radius": "Umkreis in Metern",
+    "everyone": "Alle",
+    "note": "{who}, {metres} m Umkreis",
+    "fromFile": "Aus den Einstellungen {number}",
+    "saved": "{title} ist nachts erlaubt ({who}).",
+    "removed": "{title} ist nachts nicht mehr erlaubt.",
+    "gone": "Diesen Ort gibt es nicht mehr.",
+    "badTitle": "Der Name braucht zwischen {min} und {max} Zeichen.",
+    "badHouse": "Dieses Haus gibt es nicht.",
+    "badRadius": "Der Umkreis liegt zwischen 1 und {max} Metern.",
+    "tooMany": "Mehr als {max} Orte gehen nicht. Entfern erst einen.",
+    "here": {
+      "outside": "Du stehst außerhalb des Schlosses, hier gilt keine Sperrstunde. Region: {region}",
+      "open": "Hier dürfen nachts alle sein. Region: {region}",
+      "houses": "Hier dürfen nachts nur diese Häuser sein: {houses}. Region: {region}",
+      "closed": "Hier darf nachts niemand sein. Region: {region}"
+    }
+  },
+  "page": {
+    "title": "Strafbuch",
+    "close": "Schließen",
+    "state": {
+      "on": "Sperrstunde",
+      "off": "Die Gänge sind frei"
+    },
+    "hours": "{start} bis {end} Uhr",
+    "dial": "Nachtuhr",
+    "tabs": {
+      "label": "Seiten des Strafbuchs",
+      "own": "Über mich",
+      "tonight": "Diese Nacht",
+      "person": "Nachschlagen"
+    },
+    "houses": {
+      "gryffindor": "Gryffindor",
+      "hufflepuff": "Hufflepuff",
+      "ravenclaw": "Ravenclaw",
+      "slytherin": "Slytherin"
+    },
+    "count": {
+      "never": "Noch nie erwischt",
+      "one": "Einmal erwischt",
+      "other": "{count} Mal erwischt"
+    },
+    "spanYear": "in diesem Schuljahr",
+    "spanDays": {
+      "one": "seit gestern",
+      "other": "in den letzten {count} Tagen"
+    },
+    "lost": {
+      "one": "{count} Hauspunkt verloren",
+      "other": "{count} Hauspunkte verloren"
+    },
+    "points": {
+      "none": "ohne Abzug",
+      "one": "{count} Punkt",
+      "other": "{count} Punkte"
+    },
+    "caughtBy": "von {name}",
+    "caughtByRole": "von {name}, {role}",
+    "tonightCount": {
+      "one": "Einmal wurde jemand erwischt",
+      "other": "{count} Mal wurde jemand erwischt"
+    },
+    "tonightNote": "seit Beginn der letzten Sperrstunde",
+    "empty": {
+      "own": "Über dich steht hier nichts. Entweder schläfst du nachts, oder du bist gut.",
+      "tonight": "Diese Nacht ist noch niemand eingetragen.",
+      "person": "Über {name} steht hier nichts.",
+      "choose": "Such dir oben jemanden aus."
+    },
+    "nearby": {
+      "choose": "Neben dir stehen",
+      "nobody": "Zum Nachschlagen muss jemand höchstens {metres} Meter neben dir stehen."
+    },
+    "bell": {
+      "startTitle": "Die Nachtglocke schlägt",
+      "nightTitle": "Es ist Sperrstunde",
+      "endTitle": "Der Morgen graut",
+      "start": {
+        "student": "Ab in den Gemeinschaftsraum. Wer sich jetzt noch herumtreibt, sollte leise sein.",
+        "catcher": "Die Schüler gehören jetzt ins Bett. Zeit für eine Runde durch die Gänge.",
+        "other": "Für die Schüler ist der Tag vorbei. Du darfst weiter durchs Schloss gehen."
+      },
+      "night": {
+        "student": "Eigentlich müsstest du im Gemeinschaftsraum sein. Lass dich nicht erwischen.",
+        "catcher": "Wer jetzt noch durch die Gänge schleicht, gehört ins Bett.",
+        "other": "Die Schüler sollten schlafen. Du darfst weiter durchs Schloss gehen."
+      },
+      "end": "Die Sperrstunde ist vorbei, die Gänge gehören wieder allen.",
+      "hint1": "Da war doch etwas …",
+      "hint2": "Irgendwo ganz in der Nähe knarrt eine Diele.",
+      "hint3": "Du hörst leise Schritte."
+    }
+  }
+}

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/book.css" />
+    <link rel="stylesheet" href="trade.css" />
+    <link rel="stylesheet" href="fields.css" />
+    <link rel="stylesheet" href="bargain.css" />
+    <link rel="stylesheet" href="ledger.css" />
+  </head>
+  <body>
+    <main class="stage" id="market" data-t-aria-label="title" hidden>
+      <div class="book" id="book">
+        <section class="spread" data-spread="people" data-t-aria-label="sections.people" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="people.title"></h2>
+              <p class="remark" id="people-hint" data-t="people.hint"></p>
+            </header>
+            <p class="page-empty" id="people-empty"></p>
+            <div class="page-scroll" id="people"></div>
+            <div class="page-actions" id="people-again">
+              <button class="button quiet" id="look-again" type="button" data-t="people.again"></button>
+            </div>
+          </div>
+          <div class="page">
+            <div id="people-head"></div>
+            <ol id="steps">
+              <li data-t="people.ask"></li>
+              <li data-t="people.lay"></li>
+              <li data-t="people.agree"></li>
+            </ol>
+            <div class="page-actions" id="waiting-actions">
+              <button class="button" id="withdraw" type="button" data-t="waiting.withdraw"></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="trade" data-t-aria-label="sections.trade" hidden>
+          <div class="page side" id="mine">
+            <header class="page-head"><h2 class="page-title" data-t="trade.youGive"></h2></header>
+            <div class="given">
+              <ol class="laid"></ol>
+              <label class="coin-line"><span id="coins-label"></span><input id="coins" inputmode="numeric" maxlength="6" autocomplete="off" /></label>
+            </div>
+            <h3 class="page-sub" data-t="trade.bag"></h3>
+            <p class="page-empty" id="bag-empty" data-t="trade.bagEmpty"></p>
+            <ul class="page-scroll fills" id="bag"></ul>
+            <div class="page-band consent">
+              <p class="mood"><strong></strong><span class="remark" id="deal-note"></span></p>
+              <button class="button" id="agree" type="button"></button>
+            </div>
+          </div>
+          <div class="page side" id="theirs">
+            <header class="page-head"><h2 class="page-title" id="other-title"></h2></header>
+            <div class="given">
+              <ol class="laid"></ol>
+              <p class="coin-line"><span data-t="columns.coins"></span><em id="other-coins"></em></p>
+            </div>
+            <div class="page-band consent">
+              <p class="mood"><strong></strong><span class="remark" id="other-note"></span></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="shop" data-t-aria-label="sections.shop" hidden>
+          <div class="page">
+            <div id="shop-head"></div>
+            <div class="columns" id="shop-columns"><span data-t="columns.goods"></span><span data-t="columns.pieces"></span><span data-t="columns.coins"></span></div>
+            <div class="page-scroll fills ledger" id="shop-goods"></div>
+          </div>
+          <div class="page">
+            <div id="buy-head"></div>
+            <form class="bill" id="buy-form" novalidate>
+              <p class="bill-row"><span data-t="fields.price"></span><em id="buy-price"></em></p>
+              <div class="bill-row">
+                <span data-t="fields.amount"></span>
+                <div class="amount">
+                  <button class="amount-step" type="button" data-step="-1" data-t-aria-label="trade.less">−</button>
+                  <label class="input"><input id="buy-amount" inputmode="numeric" maxlength="5" autocomplete="off" data-t-aria-label="fields.amount" /></label>
+                  <button class="amount-step" type="button" data-step="1" data-t-aria-label="trade.more">+</button>
+                </div>
+              </div>
+              <p class="bill-row total"><span data-t="shop.total"></span><em id="buy-total"></em></p>
+              <p id="buy-note"></p>
+              <p class="input-error" role="alert"></p>
+              <button class="button" type="submit" data-t="shop.buy"></button>
+            </form>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="goods" data-t-aria-label="sections.goods" hidden>
+          <div class="page">
+            <div id="goods-head"></div>
+            <div class="columns" id="goods-columns"><span data-t="columns.goods"></span><span data-t="columns.pieces"></span><span data-t="columns.coins"></span></div>
+            <div class="page-scroll fills ledger" id="goods"></div>
+            <div class="page-band" id="till">
+              <p id="till-sum"></p>
+              <button class="button" id="empty-till" type="button" data-t="keeper.empty"></button>
+            </div>
+          </div>
+          <div class="page">
+            <div id="ware-head"></div>
+            <form class="bill" id="price-form" novalidate>
+              <div class="bill-row">
+                <span data-t="fields.price"></span>
+                <label class="input"><input id="new-price" inputmode="numeric" maxlength="6" autocomplete="off" data-t-aria-label="fields.price" /></label>
+                <button class="button quiet" type="submit" data-t="keeper.price"></button>
+              </div>
+              <p class="input-error" role="alert"></p>
+            </form>
+            <form class="bill" id="back-form" novalidate>
+              <div class="bill-row">
+                <span data-t="fields.amount"></span>
+                <div class="amount">
+                  <button class="amount-step" type="button" data-step="-1" data-t-aria-label="trade.less">−</button>
+                  <label class="input"><input id="back-amount" inputmode="numeric" maxlength="5" autocomplete="off" data-t-aria-label="fields.amount" /></label>
+                  <button class="amount-step" type="button" data-step="1" data-t-aria-label="trade.more">+</button>
+                </div>
+                <button class="button quiet" type="submit" data-t="keeper.takeBack"></button>
+              </div>
+              <p class="input-error" role="alert"></p>
+            </form>
+            <div class="page-actions">
+              <button class="button" id="restock" type="button" data-t="keeper.restock"></button>
+              <button class="button quiet" id="clear" type="button" data-t="keeper.clear"></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="bag" data-t-aria-label="sections.bag" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="trade.bag"></h2>
+              <p class="remark" data-t="keeper.bagHint"></p>
+            </header>
+            <div class="columns" id="wares-columns"><span data-t="columns.goods"></span><span data-t="columns.pieces"></span></div>
+            <div class="page-scroll fills ledger" id="wares"></div>
+          </div>
+          <div class="page">
+            <div id="offer-head"></div>
+            <form class="bill" id="offer-form" novalidate>
+              <div class="bill-row">
+                <span data-t="fields.amount"></span>
+                <div class="amount">
+                  <button class="amount-step" type="button" data-step="-1" data-t-aria-label="trade.less">−</button>
+                  <label class="input"><input id="offer-amount" inputmode="numeric" maxlength="5" autocomplete="off" data-t-aria-label="fields.amount" /></label>
+                  <button class="amount-step" type="button" data-step="1" data-t-aria-label="trade.more">+</button>
+                </div>
+              </div>
+              <div class="bill-row">
+                <span data-t="fields.price"></span>
+                <label class="input"><input id="offer-price" inputmode="numeric" maxlength="6" autocomplete="off" data-t-aria-label="fields.price" /></label>
+              </div>
+              <p class="remark" id="offer-note"></p>
+              <p class="input-error" role="alert"></p>
+              <button class="button" type="submit" data-t="keeper.stock"></button>
+            </form>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="staff" data-t-aria-label="sections.staff" hidden>
+          <div class="page">
+            <header class="page-head"><h2 class="page-title" data-t="staff.counters"></h2></header>
+            <div class="columns" id="counters-columns"><span data-t="columns.counter"></span><span data-t="columns.pieces"></span><span data-t="columns.till"></span></div>
+            <div class="page-scroll fills ledger" id="counters"></div>
+            <div class="page-actions">
+              <button class="button quiet" id="new-counter" type="button" data-t="staff.new"></button>
+            </div>
+          </div>
+          <form class="page" id="counter-form" novalidate>
+            <div id="counter-head"></div>
+            <div class="field" id="title-row">
+              <span class="caption" data-t="staff.name"></span>
+              <label class="input wide"><input id="counter-title" maxlength="32" autocomplete="off" spellcheck="false" data-t-aria-label="staff.name" /></label>
+            </div>
+            <h3 class="page-sub" data-t="staff.ownerTitle"></h3>
+            <p class="remark" data-t="staff.ownerHint"></p>
+            <div class="field">
+              <span class="caption" data-t="staff.owner"></span>
+              <label class="input wide"><input id="owner" maxlength="64" autocomplete="off" spellcheck="false" data-t-aria-label="staff.owner" /></label>
+            </div>
+            <div class="page-scroll fills" id="owners"></div>
+            <div class="page-band">
+              <p id="owner-note"></p>
+              <p class="input-error" role="alert"></p>
+              <div class="page-actions">
+                <button class="button" id="counter-save" type="submit"></button>
+                <button class="button quiet risky" id="counter-remove" type="button" data-key="remove" data-t="staff.remove"></button>
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <header class="book-foot"><h1 class="ornate" data-t="title"></h1></header>
+        <footer class="book-foot">
+          <p id="hint"></p>
+          <button class="button quiet" id="leave" type="button"></button>
+        </footer>
+      </div>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="kit/pages.js"></script>
+    <script src="kit/book.js"></script>
+    <script src="preview.js"></script>
+    <script src="orders.js"></script>
+    <script src="fields.js"></script>
+    <script src="people.js"></script>
+    <script src="bargain.js"></script>
+    <script src="counter.js"></script>
+    <script src="staff.js"></script>
+    <script src="trade.js"></script>
+  </body>
+</html>

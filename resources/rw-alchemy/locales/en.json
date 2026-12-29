@@ -1,0 +1,268 @@
+{
+  "title": "Alchemy",
+  "failed": "That did not work. Try again in a moment.",
+  "tooFast": "Not so hasty. Give it a moment.",
+  "busy": "You are still busy.",
+  "noCharacter": "Choose a character first.",
+  "left": "You are standing too far away.",
+  "coins": {
+    "one": "{count} galleon",
+    "other": "{count} galleons"
+  },
+  "views": {
+    "cauldron": "At the cauldron",
+    "shelf": "Potion shelf",
+    "satchel": "Satchel"
+  },
+  "ingredients": {
+    "dittany": "Dittany",
+    "horklump": "Horklump juice",
+    "ashwinder": "Ashwinder eggs",
+    "leech": "Leech juice",
+    "wolfhair": "Wolf fur",
+    "spiderfang": "Spider fang"
+  },
+  "recipes": {
+    "wiggenweld": "Wiggenweld Potion",
+    "edurus": "Edurus Potion",
+    "maxima": "Maxima Potion"
+  },
+  "spots": {
+    "cauldron": {
+      "name": "Cauldron",
+      "text": "Brew and bottle potions"
+    },
+    "shelf": {
+      "name": "Potion shelf",
+      "text": "Buy and sell potions"
+    },
+    "patch": {
+      "text": "Gather with care"
+    }
+  },
+  "gather": {
+    "done": {
+      "one": "You put {count} × {name} in your satchel.",
+      "other": "You put {count} × {name} in your satchel."
+    },
+    "taken": "Someone is already gathering here. Find another spot.",
+    "enough": "You have gathered enough for today. More will grow by tomorrow.",
+    "left": "You walked away before you were done.",
+    "failed": "It slipped through your fingers. Try again."
+  },
+  "brew": {
+    "unknown": "We do not know that recipe.",
+    "notLearned": "You learn this recipe in class",
+    "onlyAlchemists": "You have to be an alchemist on duty for this",
+    "missing": "You are still missing ingredients",
+    "refused": "{reason}.",
+    "running": "One of your potions is already simmering. Bottle that one first.",
+    "noStir": "You are not stirring this cauldron.",
+    "nothing": "You have no potion here.",
+    "elsewhere": "Your potion is simmering in another cauldron.",
+    "notReady": "The potion needs a little longer.",
+    "noRoom": "That many bottles of {name} do not fit in your satchel.",
+    "good": "Nicely stirred. Now the potion only has to steep.",
+    "perfect": "Flawlessly stirred! That makes one bottle more.",
+    "spoiled": "It hisses, it smokes, and the ingredients are gone.",
+    "ready": "{name}: your potion is done and waiting in the cauldron.",
+    "collected": {
+      "one": "You fill {count} bottle of {name}.",
+      "other": "You fill {count} bottles of {name}."
+    }
+  },
+  "trade": {
+    "onlyAlchemists": "Only alchemists on duty may sell potions.",
+    "badAmount": "There are not that many bottles. Check the amount again.",
+    "badPrice": "The price has to be a whole number from 1.",
+    "tooDear": "Nobody here asks more than {max} galleons a bottle.",
+    "notNear": "You have to stand closer together for that.",
+    "pending": "Your last offer is still open.",
+    "buyerBusy": "They are already looking at another offer.",
+    "offered": "Offer made. Now we wait.",
+    "askTitle": "An offer",
+    "ask": "{seller} offers you {amount} × {name} for {coins} in total.",
+    "yes": "Buy",
+    "no": "Rather not",
+    "declined": "Your offer was declined.",
+    "noAnswer": "Nobody answered your offer.",
+    "noRoom": "That many bottles do not fit in their satchel.",
+    "noMoney": "You do not have that many galleons in your pouch.",
+    "buyerNoMoney": "Sadly their pouch is too light for that.",
+    "stockGone": "You no longer have that many bottles.",
+    "failed": "The deal fell through. Goods and money are back where they were.",
+    "bought": "You bought {amount} × {name} for {coins}.",
+    "sold": "You sold {amount} × {name} for {coins}."
+  },
+  "shelf": {
+    "shop": "From the shop",
+    "someone": "Unknown",
+    "gone": "That is no longer on the shelf.",
+    "own": "These are your own goods. You can simply take them back.",
+    "priceChanged": "The price has just changed. Have another look.",
+    "full": "No more than {max} of your bottles fit on the shelves.",
+    "notWanted": "The shop does not take this potion.",
+    "enough": "The shop buys at most {max} bottles a day from you.",
+    "memo": "Potions sold: {amount} × {name}",
+    "stocked": "{amount} × {name} are now on the shelf.",
+    "takenBack": "You took back {amount} × {name}.",
+    "income": "{amount} × {name} were sold from your shelf. {coins} went to your account.",
+    "bought": "You bought {amount} × {name} for {coins}.",
+    "sold": "The shop takes {amount} × {name} for {coins}."
+  },
+  "places": {
+    "kinds": {
+      "cauldron": "Cauldron",
+      "shelf": "Potion shelf"
+    },
+    "notAllowed": "Only the staff may do that.",
+    "usage": "Usage: /alchemy set <kind>, /alchemy remove <name>, /alchemy list.",
+    "unknownKind": "There is no such kind. Possible are: {kinds}.",
+    "tooMany": "No more than {max} places are possible. Remove one first.",
+    "noArea": "The game does not know your area right now. Try again in a moment.",
+    "unknown": "There is no place {name}.",
+    "shelfFilled": "Alchemists still have goods on this shelf. They have to take them back first.",
+    "saved": "{kind} set ({name}). The place works from now on.",
+    "removed": "{kind} removed ({name}).",
+    "none": "There are no places yet."
+  },
+  "setup": {
+    "title": "Potions",
+    "cauldron": {
+      "name": "Cauldrons",
+      "about": "Players brew their potions here.",
+      "missing": "There is no cauldron yet, nobody can brew."
+    },
+    "shelf": {
+      "name": "Potion shelves",
+      "about": "Players buy potions here, and alchemists put their goods on the shelf.",
+      "missing": "There is no potion shelf yet. Potions only change hands directly."
+    },
+    "patch": {
+      "name": "Ingredients",
+      "about": "Players gather one ingredient here. Every ingredient needs at least one patch of its own.",
+      "label": "Ingredient",
+      "missing": "Nobody can find these ingredients yet: {names}."
+    }
+  },
+  "page": {
+    "title": "Alchemy",
+    "close": "Close",
+    "hint": "Just close this to walk away",
+    "stirHint": "Space or a click as soon as the spoon reaches a glow",
+    "coins": {
+      "one": "{amount} galleon",
+      "other": "{amount} galleons"
+    },
+    "tabs": {
+      "label": "Choice",
+      "ingredients": "Ingredients",
+      "recipes": "Recipes",
+      "potions": "Offer",
+      "places": "Places",
+      "buy": "Buy",
+      "sell": "To the shop",
+      "stock": "Stock",
+      "mine": "My goods"
+    },
+    "side": {
+      "yield": "Makes",
+      "yieldNote": {
+        "one": "bottle",
+        "other": "bottles"
+      },
+      "time": "Steeps",
+      "timeNote": {
+        "one": "minute",
+        "other": "minutes"
+      },
+      "cash": "In your pouch",
+      "cashNote": {
+        "one": "galleon",
+        "other": "galleons"
+      },
+      "gathered": "Gathered today",
+      "sold": "Sold to the shop today",
+      "ofDay": "of {max}"
+    },
+    "cauldron": {
+      "start": "Stir",
+      "strong": "Strong potion",
+      "needs": "{amount} needed, {held} with you",
+      "none": "There is no recipe here right now.",
+      "simmers": "still steeping",
+      "ready": "The potion is done",
+      "collect": "Bottle it",
+      "elsewhere": "It is simmering in another cauldron",
+      "stirring": "Keep stirring evenly"
+    },
+    "ingredients": {
+      "title": "Your ingredients",
+      "hint": "You gather outside, and something grows back every day.",
+      "empty": "No ingredients in your satchel yet."
+    },
+    "recipes": {
+      "title": "Recipes",
+      "hint": "You learn new recipes in class.",
+      "empty": "There are no recipes right now.",
+      "known": "learned",
+      "unknown": "unknown",
+      "strong": "alchemists only"
+    },
+    "potions": {
+      "title": "Offer potions",
+      "hint": "Pick a potion and someone near you.",
+      "empty": "You have no potions with you right now.",
+      "nobody": "There is nobody here to offer anything to.",
+      "closed": "Only alchemists on duty may sell.",
+      "to": "To whom",
+      "submit": "Offer"
+    },
+    "places": {
+      "title": "Set places",
+      "hint": "The place is created exactly where you stand.",
+      "here": "Set here",
+      "remove": "Remove",
+      "empty": "There are no places yet."
+    },
+    "buy": {
+      "title": "On the shelf",
+      "hint": "You pay from your pouch.",
+      "empty": "The shelf is empty. Maybe someone is brewing right now.",
+      "submit": "Buy for {coins}",
+      "own": "These are your own goods.",
+      "sellOwn": "Sell your own potions"
+    },
+    "sell": {
+      "title": "Sell to the shop",
+      "hint": "The shop pays little, but it always takes some.",
+      "empty": "You carry no potions the shop would take.",
+      "submit": "Sell for {coins}"
+    },
+    "stock": {
+      "title": "Stock the shelf",
+      "hint": "What sells ends up as money on your account.",
+      "empty": "You have no potions with you right now.",
+      "submit": "Put on the shelf"
+    },
+    "mine": {
+      "title": "My goods",
+      "hint": "What does not sell, you simply take back.",
+      "empty": "None of your goods are on the shelf.",
+      "submit": "Take back"
+    },
+    "fields": {
+      "amount": "Amount",
+      "price": "Price per bottle",
+      "total": "Price in total"
+    },
+    "errors": {
+      "amount": "Enter an amount between 1 and {max}.",
+      "price": "Enter a price between 1 and {max}."
+    },
+    "gather": {
+      "label": "You are gathering"
+    },
+    "each": "{coins} each"
+  }
+}

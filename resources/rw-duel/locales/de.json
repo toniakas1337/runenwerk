@@ -1,0 +1,77 @@
+{
+  "error": {
+    "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal."
+  },
+  "challenge": {
+    "noCharacter": "Wähle zuerst eine Figur.",
+    "inDuel": "Du stehst schon in einem Duell.",
+    "alreadyChallenging": "Du hast schon jemanden gefordert.",
+    "alreadyChallenged": "Dich hat schon jemand gefordert. Antworte erst darauf.",
+    "selfLocked": "Du kannst gerade nicht zaubern, also auch niemanden fordern.",
+    "opponentInDuel": "{name} steht gerade in einem Duell.",
+    "opponentBusy": "{name} hat gerade eine andere Forderung offen.",
+    "opponentLocked": "{name} kann gerade nicht zaubern.",
+    "cooldown": {
+      "one": "Warte noch eine Sekunde, bevor du {name} wieder forderst.",
+      "other": "Warte noch {count} Sekunden, bevor du {name} wieder forderst."
+    },
+    "received": "{name} fordert dich zum Duell.",
+    "unanswered": "{name} hat nicht geantwortet.",
+    "expired": "Die Forderung von {name} ist verfallen.",
+    "none": "Dich hat gerade niemand gefordert.",
+    "noneOpen": "Dafür gibt es gerade keine offene Forderung.",
+    "withdrawn": "{name} zieht die Forderung zurück.",
+    "declined": "{name} schlägt das Duell aus.",
+    "gone": "{name} ist nicht mehr da, die Forderung ist hinfällig."
+  },
+  "start": {
+    "locked": "Einer von euch kann gerade nicht zaubern, das Duell kommt nicht zustande.",
+    "tooFar": "Ihr steht zu weit auseinander, das Duell kommt nicht zustande.",
+    "failed": "Gerade kann kein Duell beginnen. Versucht es gleich noch einmal."
+  },
+  "forfeit": {
+    "none": "Du stehst in keinem Duell."
+  },
+  "target": {
+    "noArea": "Das Spiel kennt dein Gebiet gerade nicht. Versuch es gleich noch einmal.",
+    "nobody": "In deiner Nähe steht niemand, den du fordern könntest.",
+    "several": "Das passt auf mehrere in deiner Nähe. Schreib den Namen genauer oder nimm /duel #Nummer.",
+    "noMatch": "In deiner Nähe steht niemand, auf den „{word}“ passt."
+  },
+  "result": {
+    "won": "Du hast gewonnen.",
+    "lost": "Du hast verloren.",
+    "draw": "Unentschieden.",
+    "aborted": "Das Duell ist abgebrochen."
+  },
+  "announce": {
+    "win": "{winner} hat {loser} im Duell bezwungen.",
+    "forfeit": "{loser} hat das Duell gegen {winner} aufgegeben.",
+    "draw": "Das Duell zwischen {a} und {b} endet unentschieden.",
+    "distance": "Das Duell zwischen {a} und {b} ist abgebrochen, weil die beiden zu weit auseinander sind.",
+    "gone": "Das Duell zwischen {a} und {b} ist abgebrochen, weil {loser} nicht mehr da ist.",
+    "death": "Das Duell zwischen {a} und {b} ist abgebrochen."
+  },
+  "chat": {
+    "author": "Duell"
+  },
+  "page": {
+    "title": "Duell",
+    "heading": {
+      "challenged": "Zum Duell gefordert von",
+      "challenging": "Du forderst zum Duell",
+      "countdown": "Duell gegen",
+      "running": "Im Duell gegen",
+      "end": "Duell gegen"
+    },
+    "remaining": {
+      "seconds": "noch {seconds} s",
+      "clock": "noch {time}"
+    },
+    "accept": "annehmen",
+    "decline": "ablehnen",
+    "withdraw": "zurückziehen",
+    "forfeitHint": "aufgeben im Radialmenü",
+    "starting": "Gleich geht es los"
+  }
+}

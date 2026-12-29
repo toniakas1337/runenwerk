@@ -1,0 +1,183 @@
+{
+  "title": "Reisen",
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "tooFast": "Nicht so hastig. Einen Moment noch.",
+  "notReady": "Hier fährt gerade noch nichts. Versuch es gleich noch einmal.",
+  "noCharacter": "Wähle zuerst eine Figur.",
+  "spot": {
+    "fireplace": "Mit Flohpulver reisen",
+    "stop": "Eine Kutsche nehmen"
+  },
+  "floo": {
+    "discovered": "Diesen Kamin findest du ab jetzt im Flohnetzwerk: {title}.",
+    "unknown": "Diesen Kamin kennst du noch nicht."
+  },
+  "blocks": {
+    "unconscious": "Bewusstlos kommst du nirgendwohin.",
+    "weak": "Du bist noch zu schwach auf den Beinen für eine Reise. Ruh dich erst aus.",
+    "duel": "Mitten in einem Duell reist man nicht ab.",
+    "frozen": "Du wirst gerade festgehalten und kannst nicht abreisen.",
+    "noclip": "Solange du durch die Wände fliegst, kannst du nicht reisen.",
+    "fight": {
+      "one": "Du hast eben noch gekämpft. In {count} Sekunde kannst du abreisen.",
+      "other": "Du hast eben noch gekämpft. In {count} Sekunden kannst du abreisen."
+    }
+  },
+  "journey": {
+    "underway": "Du bist schon unterwegs.",
+    "left": "Du stehst nicht mehr an der richtigen Stelle.",
+    "cancelled": "Die Reise ist abgebrochen. Du bekommst dein Geld zurück.",
+    "noArrival": "Die Reise hat nicht geklappt. Du bekommst dein Geld zurück.",
+    "noMoney": "Dafür reichen deine Galleonen nicht.",
+    "noCash": "So viel hast du nicht dabei.",
+    "tooMany": "Du bist gerade sehr viel gereist. Mehr als {amount} Reisen in {minutes} Minuten gehen nicht.",
+    "refund": "Erstattung für eine abgebrochene Reise",
+    "memo": {
+      "floo": "Flohpulver nach {place}",
+      "carriage": "Kutsche nach {place}"
+    }
+  },
+  "place": {
+    "gone": "Diesen Ort gibt es nicht mehr.",
+    "notAllowed": "Kamine und Haltestellen setzt nur das Team.",
+    "badTitle": "Der Name braucht {min} bis {max} Zeichen.",
+    "tooMany": "Mehr als {max} Orte gehen nicht.",
+    "noArea": "Deine Umgebung lädt noch. Versuch es gleich noch einmal.",
+    "changed": "Gespeichert: {title}.",
+    "moved": "{title} ist jetzt hier.",
+    "removed": "{title} ist abgebaut.",
+    "saved": {
+      "fireplace": "{title} hängt jetzt am Flohnetzwerk.",
+      "stop": "{title} ist jetzt eine Haltestelle. Als Nächstes braucht sie eine Linie."
+    },
+    "none": {
+      "fireplace": "Hier ist kein Kamin des Flohnetzwerks.",
+      "stop": "Hier hält keine Kutsche."
+    }
+  },
+  "line": {
+    "gone": "Diese Linie fährt nicht mehr.",
+    "priceChanged": "Der Preis hat sich gerade geändert. Schau noch einmal hin.",
+    "badStops": "Eine Linie verbindet zwei verschiedene Haltestellen.",
+    "otherArea": "Diese beiden Orte liegen nicht auf derselben Karte, dazwischen fährt keine Kutsche.",
+    "badPrice": "Eine Fahrt kostet {min} bis {max} Galleonen.",
+    "badSeconds": "Eine Fahrt dauert {min} bis {max} Sekunden.",
+    "saved": "Zwischen {from} und {to} fährt jetzt eine Kutsche, in beide Richtungen.",
+    "removed": "Die Linie ist gestrichen."
+  },
+  "chronicle": {
+    "firstFloo": "Zum ersten Mal mit Flohpulver gereist, von {from} nach {to}."
+  },
+  "setup": {
+    "title": "Reisen",
+    "label": "Name des Orts",
+    "turned": "Beim Ankommen umdrehen",
+    "fireplace": {
+      "name": "Kamine",
+      "about": "Von Kamin zu Kamin reist man mit Flohpulver. Stell dich davor und schau hinein.",
+      "missing": "Es gibt noch keinen Kamin. Für das Flohnetzwerk brauchst du mindestens zwei.",
+      "onlyOne": "Es gibt erst einen Kamin. Von dort aus geht es noch nirgendwohin.",
+      "toAll": "Allen von Anfang an bekannt",
+      "known": "allen bekannt",
+      "hidden": "muss man selbst entdecken"
+    },
+    "stop": {
+      "name": "Haltestellen",
+      "about": "Hier fahren die Kutschen ab. Welche Haltestellen verbunden sind, was die Fahrt kostet und wie lange sie dauert, stellst du unter „Alles Weitere“ ein.",
+      "missing": "Es gibt noch keine Haltestelle. Für eine Kutschlinie brauchst du mindestens zwei.",
+      "onlyOne": "Es gibt erst eine Haltestelle. Für eine Kutschlinie brauchst du zwei.",
+      "noLine": "Zwischen den Haltestellen fährt noch keine Kutsche. Leg unter „Alles Weitere“ eine Linie an.",
+      "lines": "fährt nach {titles}",
+      "alone": "noch ohne Linie"
+    },
+    "desk": {
+      "group": "Im Dorf und im Schloss",
+      "name": "Kamine und Kutschen",
+      "about": "Hier verbindest du Haltestellen, legst Preis und Fahrzeit fest und verwaltest die Kamine."
+    }
+  },
+  "page": {
+    "title": "Reisen",
+    "close": "Schließen",
+    "free": "kostenlos",
+    "coins": {
+      "one": "{amount} Galleone",
+      "other": "{amount} Galleonen"
+    },
+    "metres": "{amount} m",
+    "kilometres": "{amount} km",
+    "seconds": {
+      "one": "{count} Sekunde",
+      "other": "{count} Sekunden"
+    },
+    "minutes": {
+      "one": "{amount} Minute",
+      "other": "{amount} Minuten"
+    },
+    "network": {
+      "left": "Links von dir",
+      "right": "Rechts von dir",
+      "fromAccount": "Dein Beutel reicht nicht, wir buchen es vom Konto ab.",
+      "tooLittle": "Das kannst du dir gerade nicht leisten."
+    },
+    "floo": {
+      "choose": "Wohin soll es gehen? Wähle einen Kamin.",
+      "empty": "Du kennst noch keinen anderen Kamin. Geh auf Entdeckung: Sobald du an einem gestanden hast, erreichst du ihn von hier.",
+      "go": "Namen rufen",
+      "unknown": {
+        "one": "Einen Kamin im Netzwerk kennst du noch nicht.",
+        "other": "{count} Kamine im Netzwerk kennst du noch nicht."
+      }
+    },
+    "stop": {
+      "choose": "Die Kutsche wartet. Wohin möchtest du?",
+      "empty": "Von hier fährt im Moment keine Kutsche.",
+      "go": "Einsteigen"
+    },
+    "ride": {
+      "called": "Du rufst laut und deutlich:",
+      "from": "Von {place} nach",
+      "left": "Noch {time}",
+      "nearly": "Gleich da"
+    },
+    "errors": {
+      "name": "Der Ort braucht noch einen Namen.",
+      "price": "Möglich sind {min} bis {max} Galleonen.",
+      "seconds": "Möglich sind {min} bis {max} Sekunden."
+    },
+    "staff": {
+      "places": "Alle Orte",
+      "new": "Neuer Ort",
+      "name": "Name",
+      "kind": {
+        "fireplace": "Kamin",
+        "stop": "Haltestelle"
+      },
+      "knownToAll": "Allen bekannt",
+      "isKnown": "allen bekannt",
+      "turned": "Beim Ankommen umdrehen",
+      "turnedMove": "Beim Versetzen umdrehen",
+      "create": "Hier aufstellen",
+      "save": "Speichern",
+      "move": "Hierher versetzen",
+      "remove": "Abbauen",
+      "sure": "Wirklich abbauen?",
+      "goodToKnow": "Gut zu wissen",
+      "about": {
+        "fireplace": "Der Ort entsteht dort, wo du gerade stehst. Stell dich vor den Kamin und schau ins Feuer. Wer ankommt, dreht sich um und tritt in den Raum. Eine Reise kostet überall {coins}.",
+        "stop": "Der Ort entsteht dort, wo du gerade stehst. Wer aussteigt, schaut dir entgegen, solange du das Umdrehen anlässt. Stell zuerst zwei Haltestellen auf, wähle dann eine davon aus und richte die Linie ein."
+      },
+      "lines": "Linien von hier",
+      "linesHint": "Jede Linie fährt in beide Richtungen.",
+      "linesEmpty": "Es gibt noch keine zweite Haltestelle.",
+      "noLine": "keine Linie",
+      "price": "Galleonen",
+      "seconds": "Sekunden",
+      "link": "Einrichten",
+      "relink": "Ändern",
+      "unlink": "Streichen",
+      "mapOpen": "Schnellreisen über die Weltkarte des Spiels ist erlaubt.",
+      "mapClosed": "Schnellreisen über die Weltkarte des Spiels ist gesperrt."
+    }
+  }
+}

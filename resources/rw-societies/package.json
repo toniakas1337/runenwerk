@@ -1,0 +1,33 @@
+{
+  "name": "rw-societies",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Secret societies: a few characters found one together, invite others, hide the entrance to a room of their own in the castle and recognise each other by a sign.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/societies.css",
+      "page/common.js",
+      "page/society.js",
+      "page/members.js",
+      "page/room.js",
+      "page/found.js",
+      "page/staff.js",
+      "page/societies.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "societies": ["of"] },
+    "requires": ["characters", "db", "notify", "money", "world"],
+    "optional": ["permissions", "groups", "downed", "admin", "pvp", "chronicle"]
+  }
+}

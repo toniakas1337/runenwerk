@@ -1,0 +1,15 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#staff-tally {
+  display: flex;
+  flex: none;
+}
+
+#task-list .entry:disabled {
+  color: var(--rw-paper-muted);
+  cursor: default;
+}
+
+#task-list .entry:disabled::before {
+  opacity: 0;
+}

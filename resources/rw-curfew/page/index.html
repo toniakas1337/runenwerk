@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="curfew.css" />
+  </head>
+  <body>
+    <main class="stage" id="desk" data-t-aria-label="title" hidden>
+      <div id="record">
+        <div class="halo"></div>
+        <div class="flare"></div>
+
+        <section class="dial" id="night" data-t-aria-label="dial">
+          <div class="ink"></div>
+          <svg class="layer" id="hours" viewBox="-110 -110 220 220" aria-hidden="true"></svg>
+          <div class="dial-content">
+            <svg id="moon" viewBox="-20 -20 40 40" aria-hidden="true"><path d="M7 -15A16 16 0 1 0 15 8A13 13 0 0 1 7 -15Z" /></svg>
+            <p class="ornate" id="state"></p>
+            <p class="caption" id="span"></p>
+          </div>
+        </section>
+
+        <section id="ledger">
+          <h1 class="ornate part" data-t="title"></h1>
+          <nav class="part" id="tabs" role="tablist" data-t-aria-label="tabs.label">
+            <button class="button quiet" type="button" role="tab" data-tab="own"><span data-t="tabs.own"></span></button>
+            <button class="button quiet" type="button" role="tab" data-tab="tonight"><span data-t="tabs.tonight"></span></button>
+            <button class="button quiet" type="button" role="tab" data-tab="person"><span data-t="tabs.person"></span></button>
+          </nav>
+          <div id="company">
+            <p class="caption" id="company-hint"></p>
+            <div id="people"></div>
+          </div>
+          <header class="part" id="summary">
+            <p class="engraved" id="subject"></p>
+            <p id="amount"></p>
+            <p class="caption" id="period"></p>
+          </header>
+          <div class="divider"></div>
+          <div class="scroll" id="sheet">
+            <ol class="rows" id="entries"></ol>
+            <p class="ornate" id="empty"></p>
+          </div>
+          <footer class="part" id="foot">
+            <button class="button quiet" id="close" type="button" data-t="close"></button>
+          </footer>
+        </section>
+      </div>
+    </main>
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="dial.js"></script>
+    <script src="curfew.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

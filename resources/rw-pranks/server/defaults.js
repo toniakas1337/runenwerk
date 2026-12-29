@@ -1,0 +1,116 @@
+// Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de
+
+const VFX = "/Game/VFX";
+const HUMAN = "/Game/Animation/Human";
+const ABILITIES = "/Game/Pawn/Student/Abilities";
+
+const GOODS = {
+  "prank-dungbomb": {
+    kind: "thrown",
+    price: 6,
+    fame: 1,
+    throwM: 3,
+    radiusM: 4,
+    effect: { path: `${VFX}/Levels/Hogwarts/VFX_NS_HW_StinkCloud_Burst.VFX_NS_HW_StinkCloud_Burst`, scale: 1.4, seconds: 10 },
+    sound: "cabbage_explosion",
+    fog: { seconds: 12, density: 0.25, color: { r: 0.32, g: 0.42, b: 0.12 }, tint: { r: 0.86, g: 1, b: 0.76 } },
+    victim: {
+      seconds: 8,
+      face: "disgust",
+      clips: [`${HUMAN}/Student/Stu_Emo_Upper_Sick_Cough_v01_anm.Stu_Emo_Upper_Sick_Cough_v01_anm`, `${HUMAN}/Student/Stu_Emo_Upper_Sick_Cough_v03_anm.Stu_Emo_Upper_Sick_Cough_v03_anm`],
+      upperBody: true,
+    },
+  },
+  "prank-bats": {
+    kind: "thrown",
+    price: 8,
+    fame: 1,
+    throwM: 1.5,
+    radiusM: 4,
+    effect: { path: `${VFX}/Niagara/AmbientFX/SwarmingEffects/VFX_NS_SwarmingBats.VFX_NS_SwarmingBats`, scale: 1, seconds: 8 },
+    sound: "Beast_Niffler_Vox_Scream_Play",
+    victim: {
+      seconds: 5,
+      face: "fear",
+      clips: [`${HUMAN}/WorldEvents/from_thin_air/HU_WEA_From_Thin_Air_Stu_Reaction_anm.HU_WEA_From_Thin_Air_Stu_Reaction_anm`],
+      upperBody: false,
+    },
+  },
+  "prank-raincloud": {
+    kind: "aimed",
+    price: 10,
+    fame: 1,
+    radiusM: 6,
+    sound: "Amb3D_Storm_ThunderClaps_Play",
+    victim: { seconds: 12, face: "sad", activity: "raincloud", variant: "rain" },
+  },
+  "prank-slippowder": {
+    kind: "trap",
+    price: 12,
+    fame: 2,
+    radiusM: 1.1,
+    effect: { path: `${VFX}/Niagara/Basic/Dust/VFX_NS_Dust_Poof_Omni_Generic.VFX_NS_Dust_Poof_Omni_Generic`, scale: 1, seconds: 4 },
+    sound: "pumpkin_explosion",
+    sign: { path: `${VFX}/Niagara/AmbientFX/VFX_NS_Fireflies.VFX_NS_Fireflies`, scale: 0.25 },
+    victim: { seconds: 4, face: "surprise", ability: `${ABILITIES}/ButtSliding/ABL_ButtSlideSlipAndFall.ABL_ButtSlideSlipAndFall_C` },
+  },
+  "prank-dancedust": {
+    kind: "trap",
+    price: 14,
+    fame: 2,
+    radiusM: 1.1,
+    effect: { path: `${VFX}/Niagara/AmbientFX/AmbientVolumeEffects/VFX_NS_AMB_Butterflies_Blue.VFX_NS_AMB_Butterflies_Blue`, scale: 0.6, seconds: 8 },
+    sound: "stations_wetstartfireworks_explosion",
+    sign: { path: `${VFX}/Niagara/AmbientFX/VFX_NS_Fireflies.VFX_NS_Fireflies`, scale: 0.25 },
+    victim: {
+      seconds: 8,
+      face: "delight",
+      clips: [1, 2, 3, 4].map((n) => `${HUMAN}/Stations/Silver/Hamlets/HU_STN_STND_FS_DancingShoes_v0${n}_anm.HU_STN_STND_FS_DancingShoes_v0${n}_anm`),
+      upperBody: false,
+    },
+  },
+  "prank-toadbox": {
+    kind: "trap",
+    price: 20,
+    fame: 3,
+    radiusM: 1.1,
+    effect: { path: `${VFX}/UI/Patronus/VFX_NS_Patronus_Spawn.VFX_NS_Patronus_Spawn`, scale: 1, seconds: 4 },
+    sound: "transfigobs_explodingsnap_explosion",
+    bait: { path: "/Game/Environment/Hogwarts/Meshes/Props/SM_HW_DAO_JewelryBox_A.SM_HW_DAO_JewelryBox_A", scale: 1 },
+    victim: { seconds: 9, animal: "Toad", animalSize: 3 },
+  },
+};
+
+module.exports = {
+  goods: GOODS,
+  carried: { weight: 0.2, maxStack: 5 },
+  throwing: { ability: `${ABILITIES}/PartialBody/UseInventoryItem/Potion/ABL_Partial_ThrowInventoryItem.ABL_Partial_ThrowInventoryItem_C` },
+  traps: { armS: 4, lastMin: 10, perCharacter: 2, perArea: 3, areaM: 15, total: 40 },
+  rules: {
+    pauseS: 20,
+    victimPauseMin: 10,
+    samePairPerDay: 2,
+    maxVictims: 8,
+    aimDegrees: 45,
+    fightPauseS: 20,
+    inClass: false,
+    groups: ["duelist"],
+    regions: ["hospital"],
+    quietM: 15,
+  },
+  catching: { redHandedS: 90, radiusM: 4, heightM: 2, viewDegrees: 60, missPauseS: 8, noticeM: 12 },
+  catchers: { groups: ["teacher", "prefect"], jobs: ["caretaker"], onlyOnDuty: true },
+  points: { steps: [3, 5, 10], perDay: 20 },
+  reputation: { ranks: [0, 5, 15, 30, 60, 100], perExtraVictim: 1, extraMax: 2, perDay: 15, loss: 2, days: 90 },
+  fame: { rows: 10, fromRank: 3, showsNames: true },
+  detention: {
+    cups: 3,
+    cupS: 6,
+    lapseHours: 48,
+    withoutPlaceMin: 15,
+    clip: `${HUMAN}/Stations/Standing/AD_STN_STND_Table_Cleaning_Loop_ANM.AD_STN_STND_Table_Cleaning_Loop_ANM`,
+  },
+  spots: { limit: 30, reachM: 3, hasMarkers: true },
+  record: { entries: 30, keepHitsDays: 30 },
+  staff: { permission: "world", clearM: 30 },
+};

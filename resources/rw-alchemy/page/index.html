@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="device.css" />
+    <link rel="stylesheet" href="alchemy.css" />
+  </head>
+  <body>
+    <main class="stage" id="workshop" hidden>
+      <div class="dial" id="device">
+        <div class="halo"></div>
+        <div class="ink"></div>
+        <div class="layer" id="rune-ring"><svg viewBox="-420 -420 840 840" aria-hidden="true"></svg></div>
+        <svg class="layer" id="limbus" viewBox="-420 -420 840 840" aria-hidden="true"></svg>
+        <div class="layer" id="pointer"><svg viewBox="-420 -420 840 840" aria-hidden="true"></svg></div>
+        <div class="flare"></div>
+
+        <section id="cauldron">
+          <div id="liquid"><i></i><i></i><i></i></div>
+          <svg class="layer" id="kettle" viewBox="-300 -300 600 600" aria-hidden="true"></svg>
+          <div id="brew">
+            <h1 id="brew-name"></h1>
+            <p class="ornate" id="brew-note"></p>
+            <ul id="needs"></ul>
+            <p id="clock"></p>
+            <p class="sentence" id="obstacle"></p>
+            <div class="buttons">
+              <button class="button" id="stir" type="button" data-t="cauldron.start"></button>
+              <button class="button" id="collect" type="button" data-t="cauldron.collect"></button>
+            </div>
+          </div>
+        </section>
+        <svg class="layer" id="stirring" viewBox="-420 -420 840 840" aria-hidden="true" hidden></svg>
+
+        <section id="panel">
+          <h1 id="panel-title"></h1>
+          <p class="sentence" id="panel-hint"></p>
+          <p class="sentence" id="panel-empty"></p>
+          <ul class="rows scroll" id="rows"></ul>
+          <form id="order" novalidate>
+            <div id="people" role="radiogroup" data-t-aria-label="potions.to"></div>
+            <div class="fields">
+              <label class="input large" id="field-amount"><span data-t="fields.amount"></span><input id="amount" inputmode="numeric" maxlength="3" autocomplete="off" /></label>
+              <label class="input large" id="field-price"><span id="price-label"></span><input id="price" inputmode="numeric" maxlength="5" autocomplete="off" /></label>
+            </div>
+            <p class="input-error" id="order-error" role="alert"></p>
+            <button class="button" id="submit" type="submit"></button>
+          </form>
+        </section>
+
+        <nav id="tabs" data-t-aria-label="tabs.label"></nav>
+
+        <div class="dial side-dial" id="left-dial">
+          <div class="ink"></div>
+          <svg class="layer" viewBox="-125 -125 250 250" aria-hidden="true"></svg>
+          <div class="dial-content">
+            <p class="caption"></p>
+            <p class="sum"></p>
+            <p class="remark"></p>
+          </div>
+        </div>
+
+        <div class="dial side-dial" id="right-dial">
+          <div class="ink"></div>
+          <svg class="layer" viewBox="-125 -125 250 250" aria-hidden="true"></svg>
+          <div class="dial-content">
+            <p class="caption"></p>
+            <p class="sum"></p>
+            <p class="remark"></p>
+          </div>
+        </div>
+
+        <footer id="footer">
+          <div class="cloud"></div>
+          <p class="remark" id="footer-hint"></p>
+          <kbd>Esc</kbd>
+          <button class="button quiet" id="close" type="button" data-t="close"></button>
+        </footer>
+      </div>
+    </main>
+
+    <aside class="dial" id="gather" hidden>
+      <div class="ink"></div>
+      <svg class="layer" viewBox="-130 -130 260 260" aria-hidden="true"></svg>
+      <div class="dial-content">
+        <p class="caption" data-t="gather.label"></p>
+        <p class="ornate" id="gather-name"></p>
+      </div>
+    </aside>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="preview.js"></script>
+    <script src="device.js"></script>
+    <script src="cauldron.js"></script>
+    <script src="lists.js"></script>
+    <script src="alchemy.js"></script>
+  </body>
+</html>

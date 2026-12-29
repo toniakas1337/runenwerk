@@ -1,0 +1,441 @@
+{
+  "title": "Wohnen",
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "tooFast": "Nicht so hastig. Einen Moment noch.",
+  "notReady": "Die Unterkünfte sind noch nicht bereit. Versuch es gleich noch einmal.",
+  "noCharacter": "Wähle zuerst eine Figur.",
+  "unknown": "Unbekannt",
+  "coins": {
+    "one": "{count} Galleone",
+    "other": "{count} Galleonen"
+  },
+  "kinds": {
+    "room": "Zimmer",
+    "flat": "Wohnung"
+  },
+  "door": {
+    "spot": "An die Tür gehen",
+    "gone": "Diese Unterkunft gibt es nicht mehr.",
+    "left": "Du stehst nicht mehr an der Tür.",
+    "stuck": "Die Tür klemmt gerade. Versuch es gleich noch einmal.",
+    "unconscious": "Du bist bewusstlos und kommst nicht durch die Tür.",
+    "duel": "Mitten im Duell kommst du nicht durch die Tür.",
+    "frozen": "Du kannst dich gerade nicht bewegen.",
+    "fight": {
+      "one": "Du warst eben noch in einem Kampf. Warte noch {count} Sekunde.",
+      "other": "Du warst eben noch in einem Kampf. Warte noch {count} Sekunden."
+    }
+  },
+  "inside": {
+    "exit": "Hinausgehen",
+    "chest": "Truhe öffnen",
+    "already": "Du bist schon drinnen.",
+    "notYours": "Das gehört zu einer anderen Unterkunft.",
+    "ended": "Der Mietvertrag für „{title}“ ist zu Ende. Du stehst wieder vor der Tür.",
+    "closed": "Diese Unterkunft gibt es nicht mehr. Du stehst wieder draußen.",
+    "wokeOutside": "Du hast hier keinen Schlüssel mehr und stehst wieder vor der Tür.",
+    "sentOut": "Du wurdest hinausgebeten.",
+    "guestsOut": "Deine Gäste stehen wieder vor der Tür.",
+    "noGuests": "Du hast gerade keine Gäste."
+  },
+  "knock": {
+    "title": "Es klopft",
+    "question": "{name} steht vor der Tür. Hereinlassen?",
+    "yes": "Hereinlassen",
+    "no": "Nicht jetzt",
+    "pause": "Du hast gerade erst geklopft. Warte einen Moment.",
+    "nobody": "Du klopfst an „{title}“, aber niemand ist da.",
+    "knocked": "Du klopfst an „{title}“.",
+    "declined": "Gerade möchte niemand Besuch.",
+    "silence": "Niemand macht auf."
+  },
+  "lease": {
+    "gone": "Hier läuft kein Mietvertrag von dir.",
+    "taken": "Hier wohnt inzwischen jemand.",
+    "rentChanged": "Die Miete hat sich gerade geändert. Schau noch einmal hin.",
+    "limit": {
+      "one": "Du hast schon eine Unterkunft. Kündige sie zuerst, dann kannst du hier einziehen.",
+      "other": "Mehr als {count} Unterkünfte kannst du nicht mieten. Kündige zuerst eine davon."
+    },
+    "notForYou": "An dich wird hier nicht vermietet.",
+    "noMoney": "Dafür reicht dein Geld gerade nicht.",
+    "rented": "„{title}“ gehört jetzt dir. Mit der Taste an der Tür kommst du hinein.",
+    "leaving": "Du hast gekündigt. Zahlen kannst du erst wieder, wenn du doch bleibst.",
+    "farAhead": "Weiter im Voraus kannst du nicht zahlen.",
+    "paid": "Bezahlt. Die Miete reicht jetzt bis {day}.",
+    "notice": "Gekündigt. In „{title}“ kannst du noch bis {day} wohnen.",
+    "stays": "Du bleibst in „{title}“. Die nächste Miete ist am {day} fällig.",
+    "arrears": "Die Miete für „{title}“ ist offen: {coins}. Zahl sie bis {day}, sonst endet dein Mietvertrag.",
+    "charged": "Die Miete für „{title}“ ist bezahlt: {coins}. Die nächste ist am {day} fällig.",
+    "reminder": "Am {day} ist die Miete für „{title}“ fällig: {coins}. So viel hast du gerade nicht."
+  },
+  "ended": {
+    "left": "Du bist aus „{title}“ ausgezogen.",
+    "arrears": "Die Miete für „{title}“ blieb zu lange offen, dein Mietvertrag ist zu Ende.",
+    "evicted": "Dein Mietvertrag für „{title}“ wurde beendet. Der Grund: {note}",
+    "goods": "Deine Sachen aus der Truhe warten auf dich. Du findest sie unter „Wohnen“ und holst sie an der Tür jeder Unterkunft ab."
+  },
+  "rent": {
+    "memo": "Miete für {title}",
+    "refund": "Miete zurück für {title}"
+  },
+  "keys": {
+    "notNear": "Diese Person steht nicht mehr neben dir.",
+    "has": "{name} hat schon einen Schlüssel.",
+    "tooMany": "Mehr als {max} Schlüssel gibt es hier nicht. Nimm zuerst einen zurück.",
+    "received": "{name} hat dir einen Schlüssel für „{title}“ gegeben.",
+    "given": "{name} hat jetzt einen Schlüssel.",
+    "gone": "Diesen Schlüssel gibt es nicht mehr.",
+    "lost": "{name} hat den Schlüssel für „{title}“ zurückgenommen.",
+    "taken": "{name} hat keinen Schlüssel mehr.",
+    "returned": "{name} hat dir den Schlüssel für „{title}“ zurückgegeben.",
+    "handedBack": "Du hast den Schlüssel für „{title}“ zurückgegeben.",
+    "chestOn": "{name} darf jetzt auch an die Truhe.",
+    "chestOff": "{name} darf nicht mehr an die Truhe."
+  },
+  "chest": {
+    "left": "Du stehst nicht mehr an der Truhe.",
+    "locked": "Die Truhe ist für dich verschlossen.",
+    "tooManyKinds": "Mehr als {max} verschiedene Sachen passen nicht in die Truhe.",
+    "tooMuch": "So viel passt nicht mehr hinein, es ist noch Platz für {free}.",
+    "full": "Die Truhe ist voll.",
+    "notThis": "Das kannst du nicht in die Truhe legen.",
+    "notSoMany": "So viel hast du davon nicht dabei: {name}.",
+    "fewer": "So viel ist davon nicht mehr da: {name}.",
+    "noRoom": "Dafür hast du keinen Platz in der Tasche.",
+    "gone": "Das liegt nicht mehr in der Truhe.",
+    "stowed": "In die Truhe gelegt: {amount} × {name}.",
+    "taken": "Herausgenommen: {amount} × {name}."
+  },
+  "stored": {
+    "notHere": "Geh dafür an die Tür einer Unterkunft.",
+    "gone": "Das liegt hier nicht mehr für dich.",
+    "fetched": "Abgeholt: {amount} × {name}."
+  },
+  "way": {
+    "on": "„{title}“ ist jetzt auf deiner Karte.",
+    "off": "„{title}“ ist nicht mehr auf deiner Karte."
+  },
+  "staff": {
+    "badTitle": "Der Name braucht {min} bis {max} Zeichen.",
+    "badReason": "Der Grund braucht {min} bis {max} Zeichen.",
+    "roomGone": "Diesen Innenraum gibt es nicht mehr.",
+    "noArea": "Hier geht das nicht. Der Server kennt diese Gegend gerade nicht.",
+    "tooManyRooms": "Mehr als {max} Innenräume gehen nicht.",
+    "roomSaved": "„{title}“ ist angelegt. Stell dich jetzt an die Truhe und setz sie.",
+    "tooFar": "Eingang und Truhe liegen zu weit auseinander.",
+    "entryMoved": "Wer „{title}“ betritt, steht jetzt hier.",
+    "chestPlaced": "Die Truhe von „{title}“ steht jetzt hier.",
+    "roomRemoved": "Der Innenraum „{title}“ ist entfernt.",
+    "badRent": "Die Miete muss zwischen 0 und {max} Galleonen liegen.",
+    "noChest": "„{title}“ hat noch keine Truhe.",
+    "otherArea": "Tür und Innenraum müssen in derselben Gegend liegen.",
+    "otherAreaVisit": "Dafür musst du in derselben Gegend sein wie die Unterkunft.",
+    "badKind": "Diese Art von Unterkunft gibt es nicht.",
+    "tooMany": "Mehr als {max} Unterkünfte gehen nicht.",
+    "saved": "„{title}“ kann jetzt gemietet werden.",
+    "changed": "„{title}“ ist geändert.",
+    "doorMoved": "Die Tür von „{title}“ ist jetzt hier.",
+    "removed": "„{title}“ ist entfernt.",
+    "notAllowed": "Das darf nur das Team.",
+    "isFree": "Hier wohnt gerade niemand.",
+    "ended": "Der Mietvertrag für „{title}“ ist beendet.",
+    "roomBusy": "In diesem Innenraum ist gerade jemand.",
+    "roomUsed": "Zu diesem Innenraum führen noch Türen.",
+    "stillRented": "Hier ist gerade jemand eingezogen.",
+    "inspected": "Die Kontrolle steht jetzt im Verlauf."
+  },
+  "log": {
+    "put": "{name} legt in die Truhe: {detail}",
+    "take": "{name} nimmt aus der Truhe: {detail}",
+    "inspect": "{name} kontrolliert fürs Team: {detail}",
+    "visit": "{name} geht fürs Team hinein: {detail}",
+    "rented": "{name} zieht ein, Miete {detail}",
+    "notice": "{name} kündigt",
+    "stays": "{name} nimmt die Kündigung zurück",
+    "keyGiven": "{name} gibt {detail} einen Schlüssel",
+    "keyTaken": "{name} nimmt {detail} den Schlüssel ab",
+    "keyReturned": "{name} gibt den Schlüssel zurück",
+    "chestOpened": "{name} lässt {detail} an die Truhe",
+    "chestClosed": "{name} lässt {detail} nicht mehr an die Truhe",
+    "ended": {
+      "left": "{name} zieht aus",
+      "arrears": "Der Mietvertrag von {name} endet, die Miete blieb offen",
+      "evicted": "{name} beendet den Mietvertrag: {detail}"
+    }
+  },
+  "chronicle": {
+    "first": "Eingezogen in „{title}“"
+  },
+  "items": {
+    "WoundCleaning": "Wiggenweld-Trank",
+    "Edurus": "Edurus-Trank",
+    "Maxima": "Maxima-Trank",
+    "AMFillPotion": "Fokus-Trank",
+    "AutoDamagePotion": "Donnerbräu",
+    "FelixFelicis": "Felix Felicis",
+    "InvisibilityPotion": "Unsichtbarkeitstrank",
+    "ChompingCabbage_Byproduct": "Kaukohl",
+    "Mandrake_Byproduct": "Alraune",
+    "VenomousTentacula_Byproduct": "Venemosa Tentacula",
+    "Dittany_Byproduct": "Diptam",
+    "Wolf_Byproduct": "Wolfsfell",
+    "Spider_Fang": "Spinnenzahn",
+    "AshwinderEggs": "Aschwinderin-Eier",
+    "HorklumpJuice": "Horklump-Saft",
+    "LacewingFlies": "Florfliegen",
+    "LeechJuice": "Blutegelsaft",
+    "Moonstone": "Mondstein",
+    "Fertiliser": "Dünger"
+  },
+  "setup": {
+    "title": "Wohnen",
+    "name": "Unterkünfte",
+    "about": "Die Türen im Dorf, hinter denen man zur Miete wohnt. Angelegt und mit einem Innenraum verbunden werden sie unter „Alles Weitere“.",
+    "rented": "vermietet",
+    "free": "steht leer",
+    "noChest": "Im Innenraum „{title}“ steht noch keine Truhe.",
+    "noRoom": "Es gibt noch keinen Innenraum. Leg den zuerst an, danach die Haustüren im Dorf.",
+    "noLodging": "Es gibt noch keine Unterkunft, niemand kann etwas mieten.",
+    "desk": {
+      "group": "Im Dorf und im Schloss",
+      "name": "Unterkünfte",
+      "about": "Hier legst du Innenräume und Haustüren an, änderst die Miete, siehst, wer wo wohnt, und kündigst, wenn es sein muss."
+    }
+  },
+  "page": {
+    "title": "Wohnen",
+    "close": "Schließen",
+    "hint": "Esc schließt das Buch",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "purse": "{balance} auf dem Konto, {cash} im Beutel",
+    "coins": {
+      "one": "{amount} Galleone",
+      "other": "{amount} Galleonen"
+    },
+    "days": {
+      "one": "{days} Tag",
+      "other": "{days} Tage"
+    },
+    "metres": {
+      "one": "{metres} Meter entfernt",
+      "other": "{metres} Meter entfernt"
+    },
+    "rent": {
+      "week": "{coins} in der Woche",
+      "days": "{coins} für {days} Tage"
+    },
+    "sections": {
+      "label": "Kapitel",
+      "mine": "Zuhause",
+      "free": "Zu vermieten",
+      "stored": "Eingelagert",
+      "offer": "Mietvertrag",
+      "chest": "Truhe",
+      "lodgings": "Unterkünfte",
+      "rooms": "Innenräume",
+      "inspection": "Kontrolle"
+    },
+    "facts": {
+      "rent": "Miete",
+      "nextRent": "Miete danach",
+      "tenant": "Gemietet von",
+      "chest": "Truhe",
+      "pieces": "Platz für {pieces} Teile",
+      "keys": "Schlüssel",
+      "keyCount": {
+        "one": "{count} zum Weitergeben",
+        "other": "{count} zum Weitergeben"
+      },
+      "way": "Weg",
+      "given": "Schlüssel vergeben",
+      "area": "Gegend"
+    },
+    "amount": {
+      "label": "Anzahl",
+      "less": "Eins weniger",
+      "more": "Eins mehr"
+    },
+    "map": {
+      "show": "Auf der Karte zeigen",
+      "hide": "Von der Karte nehmen"
+    },
+    "mine": {
+      "title": "Dein Zuhause",
+      "keyFrom": "Schlüssel von {name}",
+      "isOpen": "Miete offen",
+      "paidUntil": "Bezahlt bis",
+      "openUntil": "Zahlen bis",
+      "endsOn": "Endet am",
+      "chestOpen": "Du darfst an die Truhe",
+      "chestShut": "Für dich verschlossen",
+      "late": "Die Miete ist offen. Zahlst du nicht rechtzeitig, endet der Mietvertrag. Deine Sachen bewahren wir dann für dich auf.",
+      "payNow": "Miete jetzt zahlen",
+      "payAhead": "Im Voraus zahlen"
+    },
+    "notice": {
+      "do": "Kündigen",
+      "stay": "Doch bleiben",
+      "title": "Wirklich kündigen?",
+      "text": "In „{title}“ kannst du noch bis {day} wohnen. Danach kann jemand anderes einziehen. Was dann noch in der Truhe liegt, bewahren wir für dich auf.",
+      "yes": "Kündigen",
+      "no": "Lieber nicht"
+    },
+    "handBack": {
+      "do": "Schlüssel zurückgeben",
+      "title": "Schlüssel zurückgeben?",
+      "text": "Du kommst dann nicht mehr allein in „{title}“ hinein.",
+      "yes": "Zurückgeben",
+      "no": "Behalten"
+    },
+    "keys": {
+      "title": "Schlüssel",
+      "sum": "{used} von {max} vergeben",
+      "withChest": "Tür und Truhe",
+      "doorOnly": "Nur die Tür",
+      "withChestText": "Dieser Schlüssel öffnet die Tür und die Truhe.",
+      "doorOnlyText": "Dieser Schlüssel öffnet die Tür, aber nicht die Truhe.",
+      "change": "Ändern",
+      "openChest": "Truhe erlauben",
+      "shutChest": "Truhe verbieten",
+      "take": "Schlüssel zurücknehmen",
+      "give": "Schlüssel weitergeben",
+      "whom": "Wem gibst du einen Schlüssel?",
+      "nobody": "Hier steht gerade niemand nah genug. Ihr dürft höchstens {metres} Meter auseinander stehen.",
+      "look": "Noch einmal umsehen"
+    },
+    "guests": {
+      "title": "Zu Besuch",
+      "out": "Gäste hinausbitten"
+    },
+    "free": {
+      "title": "Zu vermieten",
+      "hint": "Gemietet wird direkt an der Tür.",
+      "empty": "Gerade ist nichts frei. Schau später noch einmal vorbei.",
+      "otherArea": "in einer anderen Gegend",
+      "how": "Geh zur Tür und lies dort den Mietvertrag. Wenn er dir gefällt, ziehst du sofort ein."
+    },
+    "stored": {
+      "title": "Für dich eingelagert",
+      "hint": "Das lag in deiner Truhe, als der Mietvertrag endete.",
+      "where": "Abholen kannst du deine Sachen an der Tür jeder Unterkunft. Geh hin und öffne „Wohnen“ dort noch einmal.",
+      "fetch": "Abholen",
+      "all": "Alle {amount}"
+    },
+    "offer": {
+      "title": "Mietvertrag",
+      "isFree": "{kind}, gerade frei",
+      "paying": "Die erste Miete zahlst du beim Einzug, sie gilt für {days}. Danach geht die Miete von selbst von deinem Konto ab.",
+      "pouch": "Reicht das Konto nicht, nehmen wir die Galleonen aus deinem Beutel, sobald du im Spiel bist.",
+      "grace": "Fehlt das Geld ganz, sagen wir dir Bescheid. Dann hast du noch {days} Zeit, bevor der Mietvertrag endet.",
+      "goods": "Deine Sachen gehen nie verloren. Endet der Mietvertrag, bewahren wir den Inhalt der Truhe für dich auf.",
+      "notice": "Kündigen kannst du jederzeit. Du wohnst dann noch so lange, wie du bezahlt hast.",
+      "account": "Auf dem Konto",
+      "cash": "Im Beutel",
+      "first": "Erste Miete",
+      "rent": "Einziehen",
+      "noMoney": "Dafür reicht dein Geld gerade nicht."
+    },
+    "chest": {
+      "title": "Truhe",
+      "space": "{title}, {used} von {max} Teilen belegt",
+      "empty": "Die Truhe ist leer. Such rechts etwas aus, das du hineinlegen möchtest.",
+      "bag": "Deine Tasche",
+      "bagHint": "Such etwas aus und leg es in die Truhe.",
+      "bagEmpty": "Du hast nichts dabei, was in die Truhe passt.",
+      "take": "Herausnehmen",
+      "put": "Hineinlegen",
+      "all": "Alle {amount}"
+    },
+    "reason": {
+      "label": "Grund",
+      "short": "Schreib kurz, warum."
+    },
+    "errors": {
+      "title": "Der Name braucht mindestens {min} Zeichen.",
+      "rent": "Gib eine Miete von 0 bis {max} Galleonen an."
+    },
+    "fields": {
+      "title": "Name",
+      "rent": "Miete",
+      "kind": "Art",
+      "room": "Innenraum"
+    },
+    "lodgings": {
+      "title": "Unterkünfte",
+      "sum": "{rented} von {all} vermietet, {late} mit offener Miete",
+      "free": "frei",
+      "nobody": "niemandem",
+      "empty": "Es gibt noch keine Unterkünfte.",
+      "new": "Neue Unterkunft",
+      "newHint": "Stell dich draußen vor die Tür und schau sie an. Dort, wo du stehst, wird geklopft und gemietet.",
+      "noRoom": "Dafür brauchst du zuerst einen Innenraum mit Truhe.",
+      "toRooms": "Zu den Innenräumen",
+      "kindNote": "Platz für {pieces} Teile, {keys} Schlüssel",
+      "create": "Unterkunft anlegen",
+      "change": "Name und Miete ändern",
+      "changeHint": "Eine neue Miete gilt erst für den nächsten Mietvertrag. Wer hier schon wohnt, zahlt weiter wie vereinbart.",
+      "moveDoor": "Tür hierher setzen"
+    },
+    "end": {
+      "do": "Mietvertrag beenden",
+      "title": "Mietvertrag beenden",
+      "text": "{name} verliert die Unterkunft sofort und liest deinen Grund. Die Sachen aus der Truhe werden eingelagert.",
+      "yes": "Beenden"
+    },
+    "remove": {
+      "do": "Entfernen",
+      "title": "Unterkunft entfernen",
+      "rented": "{name} wohnt noch in „{title}“, verliert die Unterkunft sofort und liest deinen Grund. Die Sachen aus der Truhe werden eingelagert.",
+      "free": "„{title}“ verschwindet aus der Welt. Der Innenraum bleibt.",
+      "yes": "Entfernen",
+      "no": "Behalten"
+    },
+    "inspect": {
+      "do": "Nachsehen",
+      "title": "Unterkunft kontrollieren",
+      "text": "Du siehst, was in der Truhe liegt und was hier passiert ist. Dein Grund kommt in den Verlauf.",
+      "yes": "Nachsehen"
+    },
+    "visit": {
+      "do": "Hineingehen",
+      "title": "Unterkunft betreten",
+      "text": "Du kommst ohne Schlüssel hinein. Dein Grund kommt in den Verlauf.",
+      "yes": "Hineingehen"
+    },
+    "inspection": {
+      "hint": "Diese Kontrolle steht im Verlauf.",
+      "holders": "Schlüssel haben",
+      "inside": "Gerade drinnen",
+      "nobody": "niemand",
+      "log": "Verlauf",
+      "noLog": "Hier ist noch nichts passiert.",
+      "close": "Kontrolle beenden"
+    },
+    "rooms": {
+      "title": "Innenräume",
+      "hint": "Hinter mehreren Türen darf derselbe Innenraum liegen. Jede Unterkunft hat ihn für sich allein.",
+      "new": "Neuer Innenraum",
+      "newHint": "Stell dich in den Raum, genau dorthin, wo man nach der Tür stehen soll.",
+      "create": "Innenraum anlegen",
+      "hasChest": "Gesetzt",
+      "noChest": "Truhe fehlt noch",
+      "missing": "Fehlt noch",
+      "unused": "noch keiner Tür",
+      "usedBy": "Liegt hinter",
+      "uses": {
+        "one": "{count} Tür",
+        "other": "{count} Türen"
+      },
+      "advice": "Zum Versetzen stellst du dich zuerst an die neue Stelle.",
+      "chestAdvice": "Stell dich im Raum an die Stelle, an der die Truhe stehen soll. Vorher kann niemand hier einziehen.",
+      "placeChest": "Truhe hierher setzen",
+      "moveChest": "Truhe hierher setzen",
+      "moveEntry": "Eingang hierher setzen",
+      "remove": "Entfernen",
+      "removeTitle": "Innenraum entfernen",
+      "removeText": "„{title}“ wird vergessen. Der Ort in der Welt bleibt, wie er ist."
+    }
+  }
+}

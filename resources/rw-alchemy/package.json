@@ -1,0 +1,32 @@
+{
+  "name": "rw-alchemy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Alchemy: gather ingredients in the world, brew learned recipes at a cauldron and sell the potions, by hand or from a shop shelf.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "client/display.js",
+      "page/index.html",
+      "page/device.css",
+      "page/alchemy.css",
+      "page/preview.js",
+      "page/device.js",
+      "page/cauldron.js",
+      "page/lists.js",
+      "page/alchemy.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "alchemy": ["recipes", "ingredients", "canBrew", "stock"] },
+    "requires": ["characters", "db", "notify", "inventory", "money", "world"],
+    "optional": ["school", "jobs", "permissions", "display"]
+  }
+}

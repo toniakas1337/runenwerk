@@ -1,0 +1,61 @@
+{
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw",
+    "slytherin": "Slytherin"
+  },
+  "places": {
+    "hogwarts": "Hogwarts",
+    "hogsmeade": "Hogsmeade",
+    "grounds": "Ländereien"
+  },
+  "restart": {
+    "defaultReason": "Wir spielen eine neue Fassung ein.",
+    "maintenance": "Es läuft schon ein Neustart der Wartung. Der lässt sich im Spiel nicht ändern.",
+    "range": "Die Frist liegt zwischen 1 und {max} Minuten.",
+    "announced": {
+      "one": "Der Server startet in einer Minute neu. {reason}",
+      "other": "Der Server startet in {count} Minuten neu. {reason}"
+    },
+    "cancelled": "Der Neustart ist abgesagt. Ihr könnt weiterspielen.",
+    "now": "Der Server startet jetzt neu. Bis gleich.",
+    "mark": {
+      "one": "Noch eine Minute bis zum Neustart.",
+      "other": "Noch {count} Minuten bis zum Neustart."
+    },
+    "stuck": "Der Neustart klappt gerade nicht von allein. Das Team kümmert sich darum.",
+    "none": "Es ist kein Neustart angesetzt.",
+    "staffOnly": "Dieser Befehl ist dem Team vorbehalten.",
+    "usage": "So geht es: /restart <Minuten von 1 bis {max}> [Grund] oder /restart cancel"
+  },
+  "client": {
+    "tier": {
+      "whisper": "Sprachreichweite: Flüstern",
+      "normal": "Sprachreichweite: Normal",
+      "shout": "Sprachreichweite: Rufen"
+    }
+  },
+  "page": {
+    "title": "Anzeige",
+    "restart": "Neustart in",
+    "cash": "{amount} Galleonen im Beutel",
+    "balance": "{amount} auf dem Konto",
+    "tier": {
+      "whisper": "Flüstern",
+      "normal": "Normal",
+      "shout": "Rufen"
+    },
+    "needs": {
+      "hungry": "hungrig",
+      "thirsty": "durstig",
+      "both": "hungrig und durstig"
+    },
+    "noMicrophone": "Kein Mikrofon",
+    "reach": {
+      "both": "{meters} m weit · Taste {key}",
+      "range": "{meters} m weit",
+      "key": "Taste {key}"
+    }
+  }
+}

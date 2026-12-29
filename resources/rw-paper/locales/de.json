@@ -1,0 +1,448 @@
+{
+  "title": "Schülerzeitung",
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "tooFast": "Nicht so hastig. Einen Moment noch.",
+  "notReady": "Die Redaktion macht gerade erst auf. Versuch es gleich noch einmal.",
+  "noCharacter": "Wähle zuerst eine Figur.",
+  "notAllowed": "Das darf nur das Team.",
+  "unknownName": "Unbekannt",
+  "remarkMissing": "Schreib kurz dazu, warum.",
+  "remarkLong": "Das ist zu lang. Mehr als {max} Zeichen gehen nicht.",
+  "paper": {
+    "name": "Der Wasserspeier",
+    "motto": "Sitzt oben, hört alles, hält nie dicht.",
+    "dateline": "{day} {year}",
+    "isOut": "Ausgabe Nr. {number} ist da. Sie liegt an den Zeitungsständen und in deinem Menü."
+  },
+  "sections": {
+    "news": "Neues aus dem Schloss",
+    "sport": "Sport und Duelle",
+    "gossip": "Getuschel",
+    "opinion": "Meinung",
+    "stories": "Geschichten",
+    "notices": "Anschläge"
+  },
+  "issues": {
+    "none": "Es gibt noch keine Ausgabe.",
+    "gone": "Diese Ausgabe gibt es nicht mehr.",
+    "retracted": "Ausgabe Nr. {number} ist zurückgezogen.",
+    "toldRetracted": "Das Team hat Ausgabe Nr. {number} zurückgezogen.",
+    "takenAway": "Diese Ausgabe wurde gerade geändert. Schlag sie noch einmal auf."
+  },
+  "write": {
+    "gone": "Diesen Artikel gibt es nicht mehr.",
+    "notOpen": "An diesem Artikel kannst du gerade nichts ändern.",
+    "suspended": "Du darfst im Moment nichts schreiben. Bis wann das gilt, steht in deiner Gerüchteküche.",
+    "tooManyOpen": "Du hast mit deinen Figuren schon {max} angefangene oder eingereichte Artikel. Mach erst einen davon fertig oder lösch ihn.",
+    "enoughToday": "Mehr als {max} Artikel am Tag nimmt die Redaktion nicht an. Dein Text bleibt gespeichert.",
+    "headlineLength": "Die Überschrift braucht {min} bis {max} Zeichen.",
+    "tooShort": "Der Text ist noch zu kurz. Mindestens {min} Zeichen sollten es sein.",
+    "tooLong": "Der Text ist zu lang. Mehr als {max} Zeichen gehen nicht.",
+    "blocked": "Im Text steht etwas, das wir hier nicht lesen wollen. Schreib die Stelle bitte um.",
+    "penLength": "Der Deckname braucht {min} bis {max} Zeichen.",
+    "penLetters": "Im Decknamen gehen Buchstaben und Zahlen, dazwischen auch Leerzeichen, Punkt, Bindestrich und Apostroph.",
+    "penTaken": "So heißt schon jemand hier. Such dir einen anderen Decknamen aus.",
+    "submitted": "Dein Artikel liegt jetzt bei der Redaktion.",
+    "submittedNoOffice": "Dein Artikel ist eingereicht. Zurzeit gibt es keine Redaktion, er bleibt liegen, bis sich jemand darum kümmert.",
+    "tooLate": "Dafür ist es zu spät. Die Redaktion hat schon entschieden.",
+    "withdrawn": "Du hast den Artikel zurückgeholt. Er ist wieder ein Entwurf.",
+    "discarded": "Der Artikel ist gelöscht.",
+    "toldAccepted": "Die Redaktion hat deinen Artikel „{headline}“ angenommen.",
+    "toldReturned": "Die Redaktion hat dir „{headline}“ zurückgegeben. Die Anmerkung steht bei deinen Artikeln.",
+    "toldPrinted": "Dein Artikel „{headline}“ steht in Ausgabe Nr. {number}.",
+    "toldRetracted": "Das Team hat deinen Artikel „{headline}“ zurückgezogen. Den Grund findest du bei deinen Artikeln.",
+    "toldNews": {
+      "one": "Bei einem deiner Artikel hat sich etwas getan. Sieh in der Schülerzeitung nach.",
+      "other": "Bei {count} deiner Artikel hat sich etwas getan. Sieh in der Schülerzeitung nach."
+    }
+  },
+  "fee": {
+    "memo": "Honorar für Ausgabe Nr. {number}",
+    "paid": {
+      "one": "Eine Galleone Honorar liegt auf deinem Konto.",
+      "other": "{count} Galleonen Honorar liegen auf deinem Konto."
+    }
+  },
+  "chronicle": {
+    "firstArticle": "Zum ersten Mal stand ein eigener Artikel in der Schülerzeitung „{name}“."
+  },
+  "desk": {
+    "toldWaiting": "Ein neuer Artikel liegt im Eingang der Redaktion: „{headline}“.",
+    "toldWithdrawn": "Der Artikel „{headline}“ wurde zurückgeholt.",
+    "toldPile": {
+      "one": "Im Eingang der Redaktion liegt ein Artikel.",
+      "other": "Im Eingang der Redaktion liegen {count} Artikel."
+    },
+    "gone": "Der Artikel liegt nicht mehr im Eingang.",
+    "changed": "Der Text wurde inzwischen geändert. Lies ihn noch einmal, bevor du entscheidest.",
+    "own": "Über deinen eigenen Artikel muss jemand anderes entscheiden.",
+    "corrected": "Deine Korrektur ist gespeichert.",
+    "correctedAgain": "Deine Korrektur ist gespeichert. Der Artikel liegt wieder im Eingang und muss noch einmal angenommen werden.",
+    "accepted": "Der Artikel ist angenommen und kann in die nächste Ausgabe.",
+    "returned": "Der Artikel geht mit deiner Anmerkung zurück."
+  },
+  "plan": {
+    "empty": "In dieser Ausgabe steht noch nichts.",
+    "full": "Mehr als {max} Artikel passen nicht in eine Ausgabe.",
+    "changed": "An der Ausgabe hat sich gerade etwas geändert. Sieh sie dir noch einmal an.",
+    "tooFew": {
+      "one": "Für eine Ausgabe braucht ihr mindestens einen Artikel.",
+      "other": "Für eine Ausgabe braucht ihr mindestens {count} Artikel."
+    },
+    "tooSoon": {
+      "one": "Die letzte Ausgabe ist noch zu frisch. In einer Stunde kann die nächste erscheinen.",
+      "other": "Die letzte Ausgabe ist noch zu frisch. In {count} Stunden kann die nächste erscheinen."
+    },
+    "published": "Ausgabe Nr. {number} ist erschienen."
+  },
+  "office": {
+    "notEditor": "Du gehörst nicht zur Redaktion.",
+    "notChief": "Das darf nur die Chefredaktion.",
+    "noName": "Schreib einen Namen hinein.",
+    "unknown": "Hier heißt niemand {name}. Achte auf den vollen Namen.",
+    "ambiguous": "{name} gibt es mehr als einmal. Wende dich an die Technik.",
+    "already": "{name} hat diesen Platz schon oder gehört bereits zur Redaktion.",
+    "full": "In der Redaktion ist kein Platz mehr. Mehr als {max} gehen nicht.",
+    "gone": "Diese Person gehört nicht mehr zur Redaktion.",
+    "appointed": "{name} leitet jetzt die Schülerzeitung.",
+    "hired": "{name} gehört jetzt zur Redaktion.",
+    "deputyOn": "Die Vertretung ist eingetragen.",
+    "deputyOff": "Die Vertretung ist aufgehoben.",
+    "dismissed": "Der Platz in der Redaktion ist wieder frei.",
+    "resigned": "Du gehörst nicht mehr zur Redaktion.",
+    "toldChief": "Du leitest jetzt die Schülerzeitung. Alles dazu findest du im Menü.",
+    "toldReplaced": "Die Schülerzeitung leitet jetzt jemand anderes. Danke für deine Arbeit.",
+    "toldHired": "Du gehörst jetzt zur Redaktion der Schülerzeitung.",
+    "toldDeputy": "Du vertrittst jetzt die Chefredaktion, wenn sie länger weg ist.",
+    "toldDismissed": "Du gehörst nicht mehr zur Redaktion der Schülerzeitung.",
+    "vacant": "Die Schülerzeitung hat keine Chefredaktion. Neue Ausgaben erscheinen erst wieder, wenn ihr jemanden ernennt.",
+    "chiefAbsent": {
+      "one": "Die Chefredaktion der Schülerzeitung war seit einem Tag nicht hier.",
+      "other": "Die Chefredaktion der Schülerzeitung war seit {count} Tagen nicht hier. Vielleicht braucht ihr jemand Neues."
+    }
+  },
+  "texts": {
+    "gone": "Diesen Text könnt ihr nicht mehr zurückziehen.",
+    "retracted": "Der Text ist zurückgezogen."
+  },
+  "reports": {
+    "sent": "Danke. Das Team sieht sich den Artikel an.",
+    "own": "Den Artikel hast du selbst geschrieben.",
+    "already": "Diesen Artikel hast du schon gemeldet.",
+    "tooMany": "Du hast gerade schon viel gemeldet. Warte ein wenig oder wende dich ans Team.",
+    "gone": "Diesen Artikel kann niemand mehr lesen.",
+    "staff": "Jemand hat einen Artikel in der Schülerzeitung gemeldet.",
+    "waiting": {
+      "one": "In der Schülerzeitung ist ein Artikel gemeldet. Sieh ihn dir bitte an.",
+      "other": "In der Schülerzeitung sind {count} Artikel gemeldet. Sieh sie dir bitte an."
+    },
+    "ownArticle": "Das ist dein eigener Artikel. Darum muss sich jemand anderes aus dem Team kümmern.",
+    "nothingOpen": "Zu diesem Artikel ist keine Meldung mehr offen.",
+    "dismissed": "Der Artikel bleibt. Die Meldungen sind erledigt."
+  },
+  "stands": {
+    "spot": "{name} lesen",
+    "badTitle": "Der Name des Standes braucht {min} bis {max} Zeichen.",
+    "tooMany": "Mehr als {max} Zeitungsstände gehen nicht.",
+    "noArea": "Hier lässt sich kein Zeitungsstand aufstellen.",
+    "gone": "Diesen Zeitungsstand gibt es nicht mehr.",
+    "saved": "{title} steht jetzt hier.",
+    "removed": "{title} ist abgebaut."
+  },
+  "setup": {
+    "title": "Schülerzeitung",
+    "stand": {
+      "name": "Zeitungsstände",
+      "about": "Hier liest und kauft man die Schülerzeitung.",
+      "missing": "Es gibt noch keinen Zeitungsstand, niemand kommt an die Zeitung.",
+      "label": "Name am Stand"
+    },
+    "desks": {
+      "stands": {
+        "group": "Im Dorf und im Schloss",
+        "name": "Zeitungsstände",
+        "about": "Hier stellst du Zeitungsstände auf und baust sie wieder ab."
+      },
+      "office": {
+        "group": "Was Spieler schreiben und gründen",
+        "name": "Redaktion der Schülerzeitung",
+        "about": "Der Schreibtisch der Redaktion: Artikel lesen, Ausgaben zusammenstellen und das Team der Zeitung verwalten."
+      },
+      "texts": {
+        "group": "Was Spieler schreiben und gründen",
+        "name": "Beiträge der Schülerzeitung",
+        "about": "Hier ziehst du gedruckte Artikel und Anzeigen zurück, die so nicht stehen bleiben können."
+      }
+    }
+  },
+  "page": {
+    "title": "Schülerzeitung",
+    "close": "Schließen",
+    "back": "Zurück",
+    "hint": "Esc bringt dich zurück.",
+    "reason": "Grund",
+    "noHeadline": "Noch ohne Überschrift",
+    "byPenName": "{byline}, dahinter steckt {author}",
+    "bySection": "{section}, {byline}",
+    "sections": {
+      "label": "Abschnitte",
+      "issues": "Ausgaben",
+      "mine": "Meine Artikel",
+      "desk": "Eingang",
+      "plan": "Neue Ausgabe",
+      "office": "Redaktion",
+      "texts": "Alle Texte",
+      "stands": "Stände"
+    },
+    "status": {
+      "draft": "Entwurf",
+      "submitted": "eingereicht",
+      "returned": "zurückgegeben",
+      "accepted": "angenommen",
+      "printed": "gedruckt",
+      "retracted": "zurückgezogen",
+      "discarded": "gelöscht"
+    },
+    "issues": {
+      "title": "Alle Ausgaben",
+      "number": "Ausgabe Nr. {number}",
+      "none": "Noch ist keine Ausgabe erschienen.",
+      "noneHint": "Die erste Ausgabe braucht Artikel. Fang bei deinen Artikeln einfach an zu schreiben.",
+      "isRetracted": "vom Team zurückgezogen",
+      "gap": "Zurückgezogener Beitrag",
+      "report": "Melden",
+      "reportTitle": "Artikel melden",
+      "reportText": "Was stimmt an „{headline}“ nicht? Deine Meldung liest nur unser Team.",
+      "reportDo": "Melden",
+      "isReported": "Von dir gemeldet.",
+      "read": "Lesen",
+      "retract": "Zurückziehen",
+      "retractTitle": "Ausgabe Nr. {number} zurückziehen?",
+      "retractText": "Danach kann sie niemand mehr lesen, und das lässt sich nicht rückgängig machen. Der Grund geht an alle, die darin geschrieben haben.",
+      "retractDo": "Zurückziehen"
+    },
+    "mine": {
+      "title": "Meine Artikel",
+      "create": "Neuer Artikel",
+      "none": "Du hast noch nichts geschrieben.",
+      "choose": "Such dir links einen Artikel aus.",
+      "how": "Schreib über das, was im Schloss passiert. Die Redaktion liest deinen Artikel und nimmt ihn an oder gibt ihn dir mit einer Anmerkung zurück. Was angenommen ist, kommt in eine der nächsten Ausgaben.",
+      "changed": "{section}, zuletzt am {day}",
+      "blank": "Hier steht noch kein Text.",
+      "edit": "Weiterschreiben",
+      "withdraw": "Zurückholen",
+      "discard": "Löschen",
+      "discardTitle": "Artikel löschen?",
+      "discardText": "„{headline}“ ist danach weg und lässt sich nicht zurückholen.",
+      "discardDo": "Löschen",
+      "corrected": "Die Redaktion hat den Text überarbeitet.",
+      "printedIn": "Erschienen in Ausgabe Nr. {number}.",
+      "remarkTitle": "Anmerkung der Redaktion",
+      "reasonTitle": "Grund des Teams",
+      "notes": {
+        "draft": "Den Entwurf siehst nur du.",
+        "submitted": "Liegt bei der Redaktion. Solange kannst du nichts ändern.",
+        "returned": "Überarbeite ihn und reich ihn noch einmal ein.",
+        "accepted": "Angenommen, wartet auf eine Ausgabe.",
+        "printed": "Erschienen.",
+        "retracted": "Das Team hat ihn zurückgezogen."
+      }
+    },
+    "write": {
+      "title": "Artikel schreiben",
+      "correctTitle": "Artikel überarbeiten",
+      "headline": "Überschrift",
+      "section": "Rubrik",
+      "byline": "Wer unterschreibt?",
+      "penName": "Deckname, wenn du nicht mit deinem Namen unterschreiben willst",
+      "honest": "Ein Deckname verbirgt dich vor den Lesern. Die Redaktion und unser Team sehen trotzdem, wer du bist.",
+      "honestHidden": "Ein Deckname verbirgt dich vor den Lesern und der Redaktion. Unser Team sieht trotzdem, wer du bist.",
+      "outside": "Gedruckte Artikel stehen auch auf unserer Webseite und im Discord.",
+      "remark": "Anmerkung der Redaktion: {remark}",
+      "body": "Text des Artikels",
+      "placeholder": "Was ist passiert, wer war dabei, und warum sollte es jemand lesen?",
+      "submit": "Einreichen",
+      "keepCorrection": "Speichern",
+      "count": "{amount} von {max} Zeichen",
+      "missing": {
+        "one": "Noch ein Zeichen, dann ist er lang genug",
+        "other": "Noch {count} Zeichen, dann ist er lang genug"
+      },
+      "saving": "Wird gespeichert …",
+      "saved": "Entwurf gespeichert",
+      "notSaved": "Noch nicht gespeichert, wir versuchen es weiter",
+      "dropTitle": "Korrektur verwerfen?",
+      "dropText": "Deine Änderungen an diesem Artikel sind noch nicht gespeichert.",
+      "dropDo": "Verwerfen",
+      "dropNot": "Weiterschreiben"
+    },
+    "desk": {
+      "title": "Eingang der Redaktion",
+      "submitted": "Zu lesen",
+      "accepted": "Angenommen",
+      "isPlaced": "in der Ausgabe",
+      "none": "Der Eingang ist leer.",
+      "noneHint": "Sobald jemand einen Artikel einreicht, liegt er hier.",
+      "choose": "Such dir links einen Artikel aus.",
+      "isCorrected": "Von der Redaktion überarbeitet.",
+      "ownHint": "Das ist dein eigener Artikel. Überarbeiten und annehmen muss ihn jemand anderes.",
+      "accept": "Annehmen",
+      "correct": "Überarbeiten",
+      "return": "Zurückgeben",
+      "returnTitle": "Artikel zurückgeben",
+      "returnText": "Was soll an „{headline}“ anders werden? Deine Anmerkung bekommt nur, wer den Artikel geschrieben hat.",
+      "returnDo": "Zurückgeben",
+      "remark": "Anmerkung"
+    },
+    "plan": {
+      "hint": "{min} bis {max} Artikel. Der erste steht groß auf der Titelseite.",
+      "fee": {
+        "one": "Fürs Schreiben gibt es eine Galleone.",
+        "other": "Fürs Schreiben gibt es {count} Galleonen."
+      },
+      "none": "Nimm rechts Artikel in die Ausgabe auf.",
+      "free": "Angenommene Artikel",
+      "noFree": "Hier wartet gerade kein angenommener Artikel.",
+      "lead": "Titelseite, {signed}",
+      "length": {
+        "one": "{amount} Zeichen",
+        "other": "{amount} Zeichen"
+      },
+      "place": "Aufnehmen",
+      "unplace": "Heraus",
+      "up": "Weiter nach vorn",
+      "down": "Weiter nach hinten",
+      "preview": "Vorschau",
+      "publish": "Veröffentlichen",
+      "publishTitle": "Ausgabe Nr. {number} veröffentlichen?",
+      "publishDo": "Veröffentlichen",
+      "sure": "Danach kann sie jeder lesen. Ändern könnt ihr sie dann nicht mehr.",
+      "sureOutside": "Danach kann sie jeder lesen, hier im Spiel, auf der Webseite und im Discord. Ändern könnt ihr sie dann nicht mehr.",
+      "noChief": "Ohne Chefredaktion erscheint nichts. Das Team muss erst jemanden ernennen.",
+      "onlyChief": "Veröffentlichen kann nur die Chefredaktion.",
+      "standingIn": "Du vertrittst gerade die Chefredaktion.",
+      "missing": {
+        "one": "Ein Artikel fehlt noch.",
+        "other": "{count} Artikel fehlen noch."
+      },
+      "wait": {
+        "one": "Die nächste Ausgabe kann in einer Stunde erscheinen.",
+        "other": "Die nächste Ausgabe kann in {count} Stunden erscheinen."
+      }
+    },
+    "office": {
+      "title": "Redaktion",
+      "none": "Die Redaktion ist noch leer.",
+      "noChief": "Zurzeit leitet niemand die Schülerzeitung.",
+      "away": {
+        "one": "Die Chefredaktion war seit einem Tag nicht hier. Die Vertretung darf veröffentlichen.",
+        "other": "Die Chefredaktion war seit {count} Tagen nicht hier. Die Vertretung darf veröffentlichen."
+      },
+      "roles": {
+        "chief": "Chefredaktion",
+        "deputy": "Vertretung",
+        "editor": "Redaktion"
+      },
+      "since": "dabei seit {day}",
+      "here": "Gerade da.",
+      "seen": "Zuletzt da am {day}.",
+      "name": "Voller Name der Figur",
+      "near": "Gerade in deiner Nähe",
+      "appointTitle": "Chefredaktion ernennen",
+      "appointText": "Wer sie bisher leitet, gibt den Platz damit ab.",
+      "appointDo": "Ernennen",
+      "hireTitle": "In die Redaktion aufnehmen",
+      "hireText": "Bis zu {max} Leute können dir helfen.",
+      "hireDo": "Aufnehmen",
+      "deputyOn": "Zur Vertretung",
+      "deputyOff": "Keine Vertretung",
+      "dismiss": "Entlassen",
+      "dismissTitle": "Aus der Redaktion entlassen?",
+      "dismissText": "{name} kann danach keine Artikel mehr lesen, bevor sie erscheinen.",
+      "dismissDo": "Entlassen",
+      "resign": "Aufhören",
+      "resignTitle": "In der Redaktion aufhören?",
+      "resignText": "Zurück kommst du nur, wenn dich wieder jemand aufnimmt.",
+      "resignDo": "Aufhören",
+      "rulesTitle": "Wer macht was?",
+      "rules": {
+        "chief": "Die Chefredaktion stellt Leute ein und veröffentlicht die Ausgaben. Unser Team ernennt sie.",
+        "deputy": "Die Vertretung darf veröffentlichen, wenn die Chefredaktion {days} Tage nicht hier war.",
+        "editor": "Die Redaktion liest Artikel, überarbeitet sie, nimmt sie an oder gibt sie zurück und stellt die nächste Ausgabe zusammen."
+      }
+    },
+    "texts": {
+      "title": "Alle Texte",
+      "search": "Suche nach Überschrift, Text, Deckname oder vollem Namen",
+      "none": "Es wurde noch nichts eingereicht.",
+      "noHits": "Dazu finden wir nichts.",
+      "hint": "Hier steht jeder eingereichte Text mit dem echten Namen dahinter. Entwürfe, die noch niemand eingereicht hat, siehst du nicht.",
+      "choose": "Such dir links einen Text aus.",
+      "author": "Geschrieben von",
+      "account": "{name} (Konto {id})",
+      "penName": "Deckname",
+      "state": "Stand",
+      "reported": "Gemeldet",
+      "others": "Weitere Texte",
+      "reports": {
+        "one": "eine Meldung",
+        "other": "{count} Meldungen"
+      },
+      "reportsTitle": "Meldungen",
+      "ban": "Schreibsperre",
+      "banNote": "Bis {moment}, verhängt in der Gerüchteküche. Dort lässt sie sich auch aufheben. Grund: {reason}",
+      "versions": {
+        "submitted": "So wurde er eingereicht",
+        "corrected": "So hat ihn die Redaktion überarbeitet"
+      },
+      "keep": "Stehen lassen",
+      "keepTitle": "Artikel stehen lassen?",
+      "keepText": "„{headline}“ bleibt, wie er ist, und die Meldungen sind erledigt. Den Grund liest nur unser Team.",
+      "keepDo": "Stehen lassen",
+      "logTitle": "Verlauf",
+      "log": {
+        "submit": "Eingereicht",
+        "withdraw": "Zurückgeholt",
+        "accept": "Angenommen",
+        "return": "Zurückgegeben",
+        "correct": "Überarbeitet",
+        "keep-article": "Meldungen vom Team erledigt",
+        "retract-article": "Vom Team zurückgezogen"
+      },
+      "retract": "Zurückziehen",
+      "retractTitle": "Text zurückziehen?",
+      "retractText": "„{headline}“ erscheint dann nicht. Der Grund geht an die Person, die ihn geschrieben hat.",
+      "retractPrinted": "„{headline}“ verschwindet aus der gedruckten Ausgabe, und das lässt sich nicht rückgängig machen. Der Grund geht an die Person, die ihn geschrieben hat.",
+      "retractDo": "Zurückziehen"
+    },
+    "stands": {
+      "title": "Zeitungsstände",
+      "create": "Neuer Stand",
+      "createHint": "Er kommt dorthin, wo du gerade stehst. Bis zu {max} sind möglich.",
+      "createDo": "Aufstellen",
+      "name": "Name des Standes",
+      "hint": "Hier liest jeder die neueste Ausgabe. Zum Versetzen baust du ihn ab und stellst ihn am neuen Platz wieder auf.",
+      "remove": "Abbauen",
+      "removeDo": "Abbauen",
+      "sure": "Der Stand verschwindet auch von der Karte. Die Ausgaben bleiben erhalten."
+    },
+    "reader": {
+      "label": "Zeitung",
+      "issues": "Alle Ausgaben",
+      "write": "Selbst schreiben",
+      "report": "Melden",
+      "leave": "Weglegen",
+      "back": "Zurückblättern",
+      "forward": "Weiterblättern",
+      "page": "Seite {page} von {pages}",
+      "pageNumber": "Seite {number}",
+      "index": "In dieser Ausgabe",
+      "preview": "Vorschau, noch nicht erschienen",
+      "retracted": {
+        "one": "Ein Beitrag wurde zurückgezogen.",
+        "other": "{count} Beiträge wurden zurückgezogen."
+      },
+      "colophon": "Geschrieben von euch. Die Redaktion freut sich über jeden neuen Artikel."
+    }
+  }
+}

@@ -1,0 +1,220 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.plan-head {
+  height: 10.6rem;
+}
+
+#plan-week {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+}
+
+#week-range {
+  flex: 1;
+  font-size: 2.3rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.days {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0 1.6rem;
+  min-height: 0;
+}
+
+.day {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+
+.day header {
+  flex: none;
+  padding-bottom: .8rem;
+  background: linear-gradient(var(--rw-gold-deep), var(--rw-gold-deep)) no-repeat 0 100% / 100% var(--rw-hairline);
+}
+
+.day h3 {
+  font: 400 2.3rem/1.2 var(--rw-ornate);
+}
+
+.day header p {
+  color: var(--rw-paper-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.day.today header {
+  background-image: linear-gradient(var(--rw-gold-light), var(--rw-gold-light));
+  background-size: 100% .2rem;
+}
+
+.day.today h3 {
+  color: var(--rw-gold-light);
+}
+
+.day .page-scroll {
+  margin: 0 -.8rem 0 -.8rem;
+  padding: .6rem .4rem .6rem .8rem;
+  scrollbar-width: none;
+}
+
+.day .page-scroll::-webkit-scrollbar {
+  width: 0;
+}
+
+.day .page-empty {
+  padding-top: .8rem;
+}
+
+.slot {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: .8rem .2rem 1rem;
+  line-height: 1.22;
+  text-align: left;
+  transition: color 160ms;
+}
+
+.slot + .slot {
+  background: linear-gradient(rgb(var(--rw-gold-rgb) / .2), rgb(var(--rw-gold-rgb) / .2)) no-repeat 0 0 / 100% var(--rw-hairline);
+}
+
+.slot::before {
+  content: "";
+  position: absolute;
+  top: .3rem;
+  right: -.2rem;
+  bottom: .3rem;
+  left: -.8rem;
+  background: rgb(var(--rw-gold-rgb) / .13);
+  opacity: 0;
+  transition: opacity 180ms;
+  pointer-events: none;
+}
+
+.slot:hover::before {
+  opacity: .6;
+}
+
+.slot.own::before,
+.slot.enrolled::before {
+  opacity: 1;
+  box-shadow: inset .3rem 0 0 var(--rw-gold);
+}
+
+.slot[aria-current="true"]::before {
+  background: rgb(var(--rw-gold-rgb) / .3);
+  opacity: 1;
+}
+
+.slot > span {
+  position: relative;
+  display: block;
+}
+
+.slot .slot-time {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  color: var(--rw-gold-light);
+  font-variant-numeric: tabular-nums;
+}
+
+.slot-time b {
+  font-weight: 700;
+}
+
+.slot-remark em {
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.slot-time em {
+  color: var(--rw-green);
+  font-style: normal;
+}
+
+.slot .slot-subject {
+  font-size: 2.1rem;
+  overflow-wrap: anywhere;
+}
+
+.slot .slot-remark {
+  color: var(--rw-paper-muted);
+}
+
+.slot.own .slot-remark em,
+.slot.enrolled .slot-remark em {
+  color: var(--rw-gold-light);
+}
+
+.slot.full .slot-subject,
+.slot.other .slot-subject,
+.slot.closed .slot-subject,
+.slot.full .slot-time,
+.slot.other .slot-time,
+.slot.closed .slot-time {
+  color: var(--rw-paper-muted);
+}
+
+.slip-state:not(:empty) {
+  margin-top: 1.8rem;
+}
+
+.plan-mark {
+  flex: none;
+  width: 1.7rem;
+  height: 1.7rem;
+  margin-left: auto;
+  overflow: visible;
+}
+
+.plan-mark path {
+  fill: none;
+  stroke: var(--rw-gold);
+  stroke-width: 1.5;
+}
+
+.plan-mark.own path,
+.plan-mark.enrolled path {
+  fill: var(--rw-gold-light);
+  stroke: var(--rw-gold-light);
+}
+
+.plan-mark.full path,
+.plan-mark.other path,
+.plan-mark.closed path {
+  stroke: var(--rw-paper-muted);
+}
+
+.plan-mark.other path {
+  stroke-dasharray: 2 2;
+}
+
+#plan-key {
+  align-self: start;
+  padding-left: 1.6rem;
+  background: linear-gradient(var(--rw-gold-deep), var(--rw-gold-deep)) no-repeat 0 0 / var(--rw-hairline) 100%;
+  color: var(--rw-paper-muted);
+}
+
+#plan-key li {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  min-height: 3.4rem;
+  line-height: 1.2;
+}
+
+#plan-key .plan-mark {
+  margin: 0;
+}
+
+#plan-key .page-sub {
+  margin: 0 0 .8rem;
+}

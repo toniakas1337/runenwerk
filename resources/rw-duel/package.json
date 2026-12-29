@@ -1,0 +1,20 @@
+{
+  "name": "rw-duel",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Duels between two characters: challenge, accept, duel spells only for the length of the duel, outcome in the chat.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": ["client/main.js", "page/index.html", "page/duel.css", "page/duel.js", "page/preview.js", "page/kit/**"],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters", "groups", "meta", "spells", "pvp"],
+    "optional": []
+  }
+}

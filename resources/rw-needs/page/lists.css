@@ -1,0 +1,101 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.wing {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: .9rem;
+  min-height: 22rem;
+  text-shadow: 0 0 .8rem #000, 0 .1rem .3rem #000;
+}
+
+.wing > .cloud {
+  top: -7rem;
+  right: -5rem;
+  bottom: -7rem;
+  left: -5rem;
+}
+
+.wing > :not(.cloud) {
+  position: relative;
+}
+
+.wing h2 {
+  padding-bottom: .7rem;
+  background: linear-gradient(90deg, var(--rw-gold), transparent) no-repeat 0 100% / 100% var(--rw-hairline);
+  font-size: 2.3rem;
+  user-select: none;
+}
+
+.wing .remark {
+  color: var(--rw-paper);
+}
+
+.wing .rows {
+  max-height: 52rem;
+}
+
+.wing .rows:empty,
+#board-buttons:empty {
+  display: none;
+}
+
+.wing .rows > li {
+  min-height: 4.6rem;
+  padding-top: .4rem;
+  padding-bottom: .4rem;
+}
+
+.fare {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.fare strong {
+  font-weight: 400;
+}
+
+.fare .remark {
+  color: var(--rw-paper-muted);
+  font-size: 1.7rem;
+}
+
+.rows em {
+  color: var(--rw-gold-light);
+  font: italic 400 2.2rem/1 var(--rw-ornate);
+}
+
+.wing .rows .button {
+  flex: none;
+  font-size: 1.55rem;
+  letter-spacing: .06em;
+}
+
+#board-buttons {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: .2rem 2.6rem;
+  margin: .4rem 0;
+}
+
+#cash {
+  margin-top: .6rem;
+  color: var(--rw-gold-light);
+  font: italic 400 2.2rem/1.2 var(--rw-ornate);
+}
+
+.arrived .wing {
+  animation: unfold 420ms var(--rw-soft) backwards;
+  animation-delay: calc(300ms * var(--rw-t, 1));
+}
+
+.arrived #pantry {
+  --rw-from: 3rem;
+}
+
+.arrived #board {
+  --rw-from: -3rem;
+}

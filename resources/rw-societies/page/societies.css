@@ -1,0 +1,216 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.preview {
+  background: linear-gradient(#6f7c92, #a99a80 46%, #4d4a45 47%, #2a2826);
+}
+
+.book.bare {
+  margin-right: 0;
+}
+
+.book-foot .button {
+  height: 3.8rem;
+}
+
+.toasts {
+  top: auto;
+  bottom: .6rem;
+}
+
+.button.quiet.risky {
+  color: var(--rw-ember);
+}
+
+.page .input {
+  margin-top: 0;
+}
+
+.page .input input,
+.page #hint-text,
+.slip .input input {
+  font: 400 2.3rem/1 var(--rw-ornate);
+}
+
+.page > form:not(.page-band) {
+  margin-top: 1.4rem;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 2.2rem;
+  margin-top: 1.6rem;
+}
+
+.form-row .input-error {
+  margin-top: 0;
+}
+
+.page-band .page-actions {
+  margin-top: .8rem;
+}
+
+.crest {
+  display: block;
+  overflow: visible;
+}
+
+.crest .drawn {
+  fill: none;
+  stroke: var(--rw-gold-light);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#society-sign .crest {
+  width: 27rem;
+  height: 27rem;
+  margin: 0 auto;
+}
+
+#society-sign .drawn {
+  filter: drop-shadow(0 0 .7rem rgb(var(--rw-gold-rgb) / .55));
+}
+
+#society-sign ~ .page-actions {
+  margin-top: 1.6rem;
+}
+
+#society-sign ~ .remark {
+  margin-top: .8rem;
+}
+
+#other-list {
+  max-height: 13.8rem;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rw-gold-deep) transparent;
+}
+
+.notice {
+  padding: 1rem .2rem 1.2rem;
+  background: linear-gradient(90deg, rgb(var(--rw-gold-rgb) / .22), rgb(var(--rw-gold-rgb) / .1)) no-repeat 0 100% / 100% var(--rw-hairline);
+}
+
+.notice-head {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  min-height: 3.8rem;
+  color: var(--rw-paper-muted);
+}
+
+.notice-head strong {
+  flex: 1;
+  min-width: 0;
+  color: var(--rw-gold-light);
+  font: 400 2.1rem/1.2 var(--rw-ornate);
+  overflow-wrap: anywhere;
+}
+
+.notice-head .button {
+  height: 3.8rem;
+}
+
+.notice-text {
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+#notice-form textarea {
+  height: 7.6rem;
+}
+
+.level em,
+.level .leader {
+  display: none;
+}
+
+#stranger-list {
+  max-height: 14.6rem;
+}
+
+#entrance-hint,
+#password-shown {
+  font: 400 2.3rem/1.35 var(--rw-ornate);
+  overflow-wrap: anywhere;
+}
+
+#entrance-explain {
+  margin-bottom: 1.4rem;
+}
+
+.page #hint-text {
+  height: 7.4rem;
+  line-height: 1.25;
+}
+
+#sign-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem .6rem;
+}
+
+.sign-pick {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: .5rem;
+  padding: .8rem 0 .5rem;
+  color: var(--rw-paper-muted);
+  line-height: 1.1;
+  transition: color 160ms;
+}
+
+.sign-pick .crest {
+  width: 6.4rem;
+  height: 6.4rem;
+  opacity: .62;
+  transition: opacity 160ms, transform 240ms var(--rw-spring);
+}
+
+.sign-pick .drawn {
+  stroke-width: 3.6;
+}
+
+.sign-pick:hover:enabled .crest {
+  opacity: 1;
+}
+
+.sign-pick[aria-checked="true"] {
+  color: var(--rw-gleam);
+}
+
+.sign-pick[aria-checked="true"] .crest {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.sign-pick[aria-checked="true"] .drawn {
+  stroke: var(--rw-gleam);
+  filter: drop-shadow(0 0 .5rem rgb(var(--rw-gold-rgb) / .9));
+}
+
+.sign-pick:disabled {
+  cursor: default;
+}
+
+#found-fee {
+  margin-top: .8rem;
+}
+
+.sigil-spot {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  justify-content: center;
+}
+
+#staff-sheet .notice:first-of-type {
+  padding-top: 0;
+}
+
+.slip .input {
+  margin-top: 1.4rem;
+}

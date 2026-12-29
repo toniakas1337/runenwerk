@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="combat.css" />
+  </head>
+  <body>
+    <div id="veil" hidden></div>
+
+    <main class="stage" id="downed" hidden>
+      <div class="dial" id="disc">
+        <div class="ink"></div>
+        <svg class="layer" id="circles" viewBox="-110 -110 220 220" aria-hidden="true"></svg>
+        <div class="flare"></div>
+        <div class="dial-content">
+          <p class="ornate" id="heading" data-t="downed.title"></p>
+          <p id="clock"></p>
+          <p class="caption" id="destination"></p>
+          <div class="divider"></div>
+          <p class="sentence" id="advice"></p>
+        </div>
+      </div>
+    </main>
+
+    <aside id="weak" hidden>
+      <svg viewBox="-22 -22 44 44" aria-hidden="true">
+        <circle class="ground" r="17" />
+        <circle class="supply" id="supply" r="17" pathLength="1" transform="rotate(-90)" />
+        <path class="diamond" d="M0 -6L4 0L0 6L-4 0Z" />
+      </svg>
+      <p><b data-t="weak.title"></b><span id="grace"></span></p>
+    </aside>
+
+    <footer id="edge">
+      <section class="card" id="help" hidden>
+        <p class="ornate" id="occasion"></p>
+        <p id="name"></p>
+        <div id="fuse"><i class="strand"></i><i class="twinkle"></i></div>
+        <p id="line"></p>
+      </section>
+    </footer>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="combat.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

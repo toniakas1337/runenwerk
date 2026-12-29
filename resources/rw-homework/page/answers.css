@@ -1,0 +1,62 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.ask {
+  flex: none;
+  padding: .6rem 0 2.4rem;
+  color: var(--rw-gleam);
+  font: italic 400 3rem/1.25 var(--rw-ornate);
+  text-wrap: balance;
+}
+
+.answer {
+  display: flex;
+  align-items: baseline;
+  gap: 1.4rem;
+  width: 100%;
+  padding: 1.4rem 0;
+  background: linear-gradient(90deg, rgb(var(--rw-gold-rgb) / .3), transparent) no-repeat 0 100% / 100% var(--rw-hairline);
+  color: var(--rw-paper-muted);
+  font-size: 2.2rem;
+  line-height: 1.35;
+  text-align: left;
+  transition: color 200ms;
+}
+
+.answer:last-child {
+  background: none;
+}
+
+.answer:hover,
+.answer:focus-visible {
+  color: #fff;
+}
+
+.answer[aria-checked="true"] {
+  color: var(--rw-paper);
+}
+
+.answer[aria-checked="true"] .ringlet {
+  border-color: var(--rw-house-light);
+  background: var(--rw-house-light);
+  box-shadow: 0 0 1.2rem .1rem rgb(var(--rw-house-rgb) / .9);
+}
+
+.entry.right .entry-value {
+  color: var(--rw-gold-light);
+}
+
+.entry.wrong .entry-value {
+  color: var(--rw-ember);
+}
+
+.outcome {
+  margin-top: 14rem;
+  color: var(--rw-gleam);
+  font: italic 400 5.4rem/1.15 var(--rw-ornate);
+}
+
+.outcome-text {
+  max-width: 48rem;
+  padding: 1.4rem 0 1rem;
+  font: 400 2.4rem/1.4 var(--rw-ornate);
+}

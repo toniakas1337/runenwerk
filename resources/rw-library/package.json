@@ -1,0 +1,42 @@
+{
+  "name": "rw-library",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The library: bookshelves in the world, ordinary books by day, and a Forbidden Section whose books are read at night, over several sittings, against their will.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/library.css",
+      "page/tome.css",
+      "page/trial.css",
+      "page/staff.css",
+      "page/frame.js",
+      "page/shelf.js",
+      "page/tome.js",
+      "page/trial.js",
+      "page/staff.js",
+      "page/library.js",
+      "page/preview.js",
+      "page/books.html",
+      "page/books.css",
+      "page/sheet.css",
+      "page/list.js",
+      "page/sheet.js",
+      "page/books.js",
+      "page/booksamples.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "library": ["books", "book", "isRead", "questions", "check", "open"] },
+    "requires": ["characters", "db", "notify", "spells", "world"],
+    "optional": ["permissions", "groups", "jobs", "school", "curfew", "chronicle", "downed"]
+  }
+}

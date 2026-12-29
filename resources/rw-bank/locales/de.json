@@ -1,0 +1,157 @@
+{
+  "spot": {
+    "name": "Bankschalter",
+    "text": "Einzahlen, abheben, überweisen"
+  },
+  "marker": {
+    "name": "Bank"
+  },
+  "counter": {
+    "noCharacter": "Wähle zuerst eine Figur.",
+    "onlyAtCounter": "Die Bank erreichst du nur an einem Bankschalter.",
+    "left": "Du stehst nicht mehr am Bankschalter.",
+    "failedLog": "Das hat nicht geklappt. Einzelheiten stehen im Server-Log.",
+    "reopen": "{message} Öffne den Schalter bitte neu.",
+    "tooFast": "Nicht so schnell. Versuch es gleich noch einmal.",
+    "busy": "Einen Moment, deine letzte Buchung läuft noch.",
+    "noAccess": "Auf dieses Konto hast du gerade keinen Zugriff.",
+    "noAccount": "Dieses Konto gibt es nicht.",
+    "ownAccount": "Das ist dein eigenes Konto.",
+    "closedAccount": "Auf dieses Konto lässt sich gerade nichts überweisen.",
+    "accountOf": "Konto von {name}",
+    "deposited": {
+      "one": "Du hast {count} Galleone eingezahlt.",
+      "other": "Du hast {count} Galleonen eingezahlt."
+    },
+    "withdrawn": {
+      "one": "Du hast {count} Galleone abgehoben.",
+      "other": "Du hast {count} Galleonen abgehoben."
+    },
+    "transferred": {
+      "one": "Du hast {count} Galleone an {recipient} überwiesen.",
+      "other": "Du hast {count} Galleonen an {recipient} überwiesen."
+    },
+    "received": {
+      "one": "{name} hat dir {count} Galleone überwiesen.",
+      "other": "{name} hat dir {count} Galleonen überwiesen."
+    }
+  },
+  "history": {
+    "deposit": "Eingezahlt",
+    "withdraw": "Abgehoben",
+    "transferIn": "Überweisung erhalten",
+    "transferInMemo": "Überweisung erhalten: {memo}",
+    "transferOut": "Überwiesen",
+    "transferOutMemo": "Überwiesen: {memo}",
+    "credit": "Gutschrift",
+    "debit": "Abbuchung"
+  },
+  "memos": {
+    "shopPurchase": "Einkauf",
+    "shopSale": "Verkauf"
+  },
+  "staff": {
+    "notAllowed": "Die Bank erreichst du nur am Schalter. Dort reicht /bank ohne Zusatz.",
+    "usage": "So geht es: /bank set <Name>, /bank remove <Name>, /bank list. Der Name darf auch Leerzeichen und Umlaute haben.",
+    "noArea": "Das Spiel kennt dein Gebiet gerade nicht. Versuch es gleich noch einmal.",
+    "limit": "Mehr als {limit} Bankschalter gehen nicht. Lösch erst einen mit /bank remove <Name>.",
+    "saved": "Bankschalter {name} gespeichert. Er gilt ab sofort.",
+    "unknown": "Einen Bankschalter {name} gibt es nicht. Die Namen zeigt /bank list.",
+    "removed": "Bankschalter {name} gelöscht.",
+    "none": "Es gibt noch keinen Bankschalter. Stell dich an die Stelle und schreib /bank set <Name>."
+  },
+  "allowance": {
+    "memo": "Taschengeld",
+    "paid": {
+      "one": "Eine Eule bringt dein Taschengeld: {count} Galleone liegt auf deinem Konto.",
+      "other": "Eine Eule bringt dein Taschengeld: {count} Galleonen liegen auf deinem Konto."
+    }
+  },
+  "preview": {
+    "memos": {
+      "ingredients": "Zaubertrankzutaten",
+      "shop": "Anzahlung für den Laden in der Winkelgasse, erste von drei Raten",
+      "cauldrons": "Erlös aus dem Verkauf der Kessel an die Apotheke im Dorf",
+      "bet": "Wette um den Hauspokal"
+    }
+  },
+  "setup": {
+    "title": "Bank",
+    "counter": {
+      "name": "Bankschalter",
+      "about": "Hier kommen Spieler an ihr Konto. Der Kobold schaut in deine Blickrichtung.",
+      "missing": "Es gibt noch keinen Bankschalter, niemand kommt an sein Konto.",
+      "label": "Name für die Liste",
+      "hint": "Den Namen sieht nur das Team. Steht er schon in der Liste, zieht der Schalter hierher um.",
+      "badName": "Der Name darf Buchstaben, Ziffern, Leerzeichen und Bindestriche enthalten und höchstens 24 Zeichen lang sein."
+    }
+  },
+  "page": {
+    "title": "Bankschalter",
+    "amount": "Betrag",
+    "close": "Schließen",
+    "coins": {
+      "one": "{amount} Galleone",
+      "other": "{amount} Galleonen"
+    },
+    "balance": {
+      "caption": {
+        "one": "Galleone auf deinem Konto",
+        "other": "Galleonen auf deinem Konto"
+      }
+    },
+    "cash": {
+      "label": "Im Beutel",
+      "caption": {
+        "one": "Galleone",
+        "other": "Galleonen"
+      }
+    },
+    "number": {
+      "label": "Kontonummer"
+    },
+    "tabs": {
+      "label": "Am Schalter",
+      "deposit": "Einzahlen",
+      "withdraw": "Abheben",
+      "transfer": "Überweisen",
+      "history": "Bewegungen"
+    },
+    "deposit": {
+      "hint": "Gib an, wie viele Galleonen aus deinem Beutel auf dein Konto sollen.",
+      "all": "Alles aus dem Beutel",
+      "submit": "Einzahlen"
+    },
+    "withdraw": {
+      "hint": "Gib an, wie viele Galleonen du von deinem Konto in den Beutel nimmst.",
+      "all": "Alles vom Konto",
+      "submit": "Abheben"
+    },
+    "transfer": {
+      "hint": "Überwiesen wird von Konto zu Konto. Du brauchst dafür die Kontonummer des Empfängers.",
+      "number": "Kontonummer",
+      "memo": "Wofür",
+      "next": "Weiter"
+    },
+    "confirm": {
+      "text": "{coins} an {recipient} {number} überweisen?",
+      "number": "({number})",
+      "memo": "Wofür: {memo}",
+      "back": "Zurück",
+      "submit": "Überweisen"
+    },
+    "entries": {
+      "empty": "Auf diesem Konto hat sich noch nichts bewegt."
+    },
+    "footer": {
+      "hint": "Deine Kontonummer gibst du weiter, wenn dir jemand etwas überweisen soll."
+    },
+    "errors": {
+      "amountMissing": "Gib einen ganzen Betrag ab 1 Galleone an.",
+      "insufficient": "So viel liegt nicht auf deinem Konto.",
+      "insufficientCash": "So viele Galleonen hast du nicht im Beutel.",
+      "notANumber": "Das ist keine Kontonummer. Sie beginnt mit HMP-, zum Beispiel HMP-0000002K.",
+      "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal."
+    }
+  }
+}

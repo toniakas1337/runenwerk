@@ -1,0 +1,322 @@
+{
+  "title": "Streiche",
+  "noCharacter": "Wähl erst eine Figur aus.",
+  "notReady": "Die Streichkiste ist noch zu. Versuch es gleich noch einmal.",
+  "tooFast": "Langsam, eins nach dem anderen.",
+  "failed": "Das hat nicht geklappt. Versuch es bitte gleich noch einmal.",
+  "hit": "Da hat dir jemand einen Streich gespielt. Wer war das?",
+  "roles": {
+    "teacher": "Lehrkraft",
+    "prefect": "Vertrauensschüler",
+    "caretaker": "Hausmeister"
+  },
+  "items": {
+    "category": "Scherzartikel",
+    "prank-dungbomb": {
+      "name": "Stinkbombe",
+      "text": "Fliegt ein paar Schritte weit und stinkt erbärmlich. Wer danebensteht, hustet.",
+      "hit": "Eine Stinkbombe! Wer war das?"
+    },
+    "prank-bats": {
+      "name": "Fledermausschachtel",
+      "text": "Deckel auf, und ein ganzer Schwarm flattert allen um die Ohren.",
+      "hit": "Fledermäuse! Wo kommen die denn her?"
+    },
+    "prank-raincloud": {
+      "name": "Regenwolke in der Flasche",
+      "text": "Hängt sich über die Figur, die du gerade ansiehst. Wer weitergeht, wird sie wieder los.",
+      "hit": "Über dir regnet es, und zwar nur über dir. Geh ein Stück, dann hört es auf."
+    },
+    "prank-slippowder": {
+      "name": "Rutschpulver",
+      "text": "Du streust es auf den Boden. Der Nächste, der drüberläuft, setzt sich auf den Hosenboden.",
+      "hit": "Hier hat jemand Rutschpulver gestreut. Hoffentlich hat das niemand gesehen."
+    },
+    "prank-dancedust": {
+      "name": "Tanzstaub",
+      "text": "Du streust ihn auf den Boden. Wer hineintritt, tanzt los, bis er wieder ans Laufen denkt.",
+      "hit": "Deine Füße tanzen von allein. Lauf los, dann hören sie auf."
+    },
+    "prank-toadbox": {
+      "name": "Verhextes Schmuckkästchen",
+      "text": "Du stellst es hin und gehst weg. Wer es anfassen will, ist für ein paar Sekunden eine Kröte.",
+      "hit": "Quak. Das Kästchen war verhext, gleich bist du wieder du selbst."
+    }
+  },
+  "set": {
+    "busy": "Du hast gerade schon einen Streich in der Hand.",
+    "detention": "Erst nachsitzen, dann wieder Streiche.",
+    "wait": {
+      "one": "Warte noch eine Sekunde, sonst fällt es auf.",
+      "other": "Warte noch {count} Sekunden, sonst fällt es auf."
+    },
+    "nowhere": "Hier geht das gerade nicht.",
+    "none": "{prank} hast du nicht mehr in der Tasche.",
+    "nobody": "Vor dir steht niemand, bei dem das gerade geht.",
+    "helpless": "In deinem Zustand spielst du niemandem einen Streich.",
+    "fight": "Mitten im Kampf ist keine Zeit für Streiche.",
+    "form": "Dafür brauchst du festen Boden unter den Füßen und zwei Hände.",
+    "quiet": "Hier ist kein Platz für Streiche. Such dir eine andere Ecke.",
+    "class": "Im Unterricht bleibt die Streichkiste zu.",
+    "duel": "Erst das Duell, dann die Streiche.",
+    "tooManyOwn": "Du hast schon genug Fallen liegen. Warte, bis jemand hineintappt.",
+    "tooManyHere": "Hier liegt schon genug herum. Such dir eine andere Ecke.",
+    "laid": {
+      "one": "{prank} liegt bereit. Geh lieber weg, in einer Minute ist die Wirkung verflogen.",
+      "other": "{prank} liegt bereit. Geh lieber weg, in {count} Minuten ist die Wirkung verflogen."
+    }
+  },
+  "wentOff": {
+    "hit": {
+      "one": "{prank}: eine Figur erwischt! Jetzt lass dich {seconds} Sekunden lang nicht schnappen.",
+      "other": "{prank}: {count} Figuren erwischt! Jetzt lass dich {seconds} Sekunden lang nicht schnappen."
+    },
+    "nobody": "{prank}: Es hat niemanden getroffen. Schnappen kann man dich trotzdem noch {seconds} Sekunden lang."
+  },
+  "escaped": {
+    "gain": {
+      "one": "Davongekommen! Dein Ruf als Tunichtgut wächst um einen Punkt.",
+      "other": "Davongekommen! Dein Ruf als Tunichtgut wächst um {count} Punkte."
+    },
+    "newRank": "Davongekommen! Im Schloss nennt man dich jetzt: {rank}.",
+    "enough": "Davongekommen! Mehr Ruf gibt es heute aber nicht."
+  },
+  "catch": {
+    "forbidden": "Schnappen dürfen nur Lehrkräfte, Vertrauensschüler und der Hausmeister im Dienst.",
+    "nobody": "Vor dir steht niemand, der gerade etwas ausgefressen hat.",
+    "gone": "Zu spät, die Gelegenheit ist vorbei.",
+    "wait": {
+      "one": "Schau dich erst noch eine Sekunde um.",
+      "other": "Schau dich erst noch {count} Sekunden um."
+    },
+    "reason": "{name} wurde bei einem Streich geschnappt",
+    "done": "Geschnappt! {student} war es und muss dafür geradestehen.",
+    "donePoints": {
+      "one": "Geschnappt! {student} war es. Das kostet einen Hauspunkt.",
+      "other": "Geschnappt! {student} war es. Das kostet {count} Hauspunkte."
+    },
+    "caught": "{catcher} hat dich auf frischer Tat geschnappt.",
+    "caughtPoints": {
+      "one": "{catcher} hat dich auf frischer Tat geschnappt. Das kostet dein Haus einen Punkt.",
+      "other": "{catcher} hat dich auf frischer Tat geschnappt. Das kostet dein Haus {count} Punkte."
+    }
+  },
+  "detention": {
+    "given": "Du musst nachsitzen und Pokale putzen. Der Ort steht auf der Karte. Bis dahin gibt es keine Streiche mehr.",
+    "givenWithoutPlace": {
+      "one": "Zur Strafe spielst du eine Minute lang keine Streiche.",
+      "other": "Zur Strafe spielst du {count} Minuten lang keine Streiche."
+    },
+    "remind": "Du musst noch nachsitzen. Auf dich warten ein paar angelaufene Pokale.",
+    "none": "Du musst gerade nicht nachsitzen. Die Pokale glänzen auch so.",
+    "left": "Zum Putzen musst du bei den Pokalen bleiben.",
+    "sloppy": "So schnell wird kein Pokal sauber. Noch einmal.",
+    "done": "Die Pokale glänzen, du darfst gehen. Und benimm dich, zumindest bis zur nächsten Ecke."
+  },
+  "shop": {
+    "left": "Dafür musst du am Tresen stehen.",
+    "noCash": "Dafür reicht dein Geld nicht.",
+    "noRoom": "In deine Tasche passt nichts mehr.",
+    "bought": "{prank} ist jetzt in deiner Tasche.",
+    "memo": "Scherzartikel, Geld zurück"
+  },
+  "spots": {
+    "shop": {
+      "name": "Scherzartikel",
+      "text": "Stöbern"
+    },
+    "detention": {
+      "name": "Nachsitzen",
+      "text": "Pokale putzen"
+    }
+  },
+  "staff": {
+    "forbidden": "Das darf nur das Team.",
+    "noArea": "Das Spiel hat deinen Ort noch nicht gemeldet.",
+    "tooMany": "Mehr als {max} Orte gehen nicht.",
+    "unknown": "Diesen Ort gibt es nicht mehr.",
+    "placed": "Der Ort ist gesetzt.",
+    "removed": "Der Ort ist entfernt.",
+    "clean": "Hier lag keine Falle.",
+    "cleared": {
+      "one": "Eine Falle ist weggeräumt.",
+      "other": "{count} Fallen sind weggeräumt."
+    }
+  },
+  "chronicle": {
+    "firstPrank": "Mein erster Streich: {prank}. Und niemand weiß, dass ich es war.",
+    "firstDetention": "{catcher} hat mich geschnappt. Zum ersten Mal nachsitzen."
+  },
+  "setup": {
+    "title": "Streiche",
+    "shop": {
+      "name": "Tresen für Scherzartikel",
+      "about": "Hier kaufen Schüler Stinkbomben und alles andere für ihre Streiche.",
+      "missing": "Es gibt noch keinen Tresen für Scherzartikel, niemand kommt an welche.",
+      "entry": "Tresen {number}"
+    },
+    "detention": {
+      "name": "Orte zum Nachsitzen",
+      "about": "Hier putzt Pokale, wer beim Streichespielen erwischt wurde.",
+      "missing": "Es gibt noch keinen Ort zum Nachsitzen. Bis dahin ist die Strafe nur eine Wartezeit.",
+      "entry": "Nachsitzen {number}"
+    },
+    "quiet": {
+      "name": "Ruhige Orte",
+      "about": "Rund um diese Stelle funktionieren keine Streiche. Gut für Krankenflügel und Klassenräume, aber keine Pflicht.",
+      "entry": "Ruhiger Ort {number}"
+    },
+    "desk": {
+      "group": "Im Dorf und im Schloss",
+      "name": "Streiche und Fallen",
+      "about": "Hier stehen alle Orte für Streiche und die Fallen, die gerade irgendwo ausliegen."
+    }
+  },
+  "page": {
+    "title": "Streichkiste",
+    "close": "Schließen",
+    "headings": {
+      "book": "Die Streichkiste",
+      "shop": "Scherzartikel",
+      "detention": "Nachsitzen",
+      "staff": "Orte und Fallen"
+    },
+    "ranks": {
+      "r1": "Unschuldslamm",
+      "r2": "Kichererbse",
+      "r3": "Flurschreck",
+      "r4": "Unruhestifter",
+      "r5": "Streichmeister",
+      "r6": "Tunichtgut"
+    },
+    "rankHint": "Im Schloss giltst du als",
+    "fameCount": {
+      "one": "{count} Punkt Ruf",
+      "other": "{count} Punkte Ruf"
+    },
+    "fameNext": {
+      "one": "noch einer bis zum nächsten Rang",
+      "other": "noch {count} bis zum nächsten Rang"
+    },
+    "fameTop": "höher geht es nicht",
+    "tabs": {
+      "label": "Seiten der Streichkiste",
+      "bag": "In der Tasche",
+      "record": "Meine Streiche",
+      "fame": "Berüchtigt"
+    },
+    "use": {
+      "thrown": "Werfen",
+      "aimed": "Loslassen",
+      "trap": "Auslegen"
+    },
+    "amount": "{count} × {name}",
+    "armed": {
+      "one": "Eine Falle von dir liegt noch im Schloss.",
+      "other": "{count} Fallen von dir liegen noch im Schloss."
+    },
+    "hits": {
+      "none": "niemanden getroffen",
+      "one": "eine Figur getroffen",
+      "other": "{count} Figuren getroffen"
+    },
+    "outcome": {
+      "open": "noch nicht ausgestanden",
+      "escaped": "davongekommen",
+      "quiet": "keiner hat es gemerkt",
+      "left": "vorher gegangen",
+      "caughtBy": "geschnappt von {name}",
+      "caughtByRole": "geschnappt von {name}, {role}"
+    },
+    "unknownPrank": "Ein alter Streich",
+    "caughtCount": {
+      "never": "Noch nie geschnappt",
+      "one": "Einmal geschnappt",
+      "other": "{count} Mal geschnappt"
+    },
+    "escapedCount": {
+      "one": "Einmal davongekommen",
+      "other": "{count} Mal davongekommen"
+    },
+    "recordNote": "{escaped} {span}",
+    "spanYear": "in diesem Schuljahr",
+    "spanDays": {
+      "one": "seit gestern",
+      "other": "in den letzten {count} Tagen"
+    },
+    "fame": {
+      "lead": "Vor denen nimmt man sich besser in Acht",
+      "note": "Hier steht, wer {span} mindestens den Rang {rank} hat.",
+      "self": "Das bist du",
+      "unknown": "Jemand aus dem Schloss"
+    },
+    "duty": {
+      "owed": "{name} hat dich geschnappt. Bevor es neue Streiche gibt, musst du nachsitzen.",
+      "wait": {
+        "one": "{name} hat dich geschnappt. In einer Minute darfst du wieder.",
+        "other": "{name} hat dich geschnappt. In {count} Minuten darfst du wieder."
+      },
+      "left": {
+        "one": "Noch ein Pokal",
+        "other": "Noch {count} Pokale"
+      },
+      "how": "Halt die Maustaste gedrückt und reib, bis der Pokal glänzt.",
+      "motto": "Schöne Grüße von {name}."
+    },
+    "coins": {
+      "free": "umsonst",
+      "one": "{count} Galleone",
+      "other": "{count} Galleonen"
+    },
+    "shop": {
+      "have": {
+        "one": "Davon hast du schon eins dabei.",
+        "other": "Davon hast du schon {count} dabei."
+      },
+      "buy": "Kaufen",
+      "cash": {
+        "one": "Du hast eine Galleone dabei",
+        "other": "Du hast {count} Galleonen dabei"
+      },
+      "carried": {
+        "one": "In deiner Tasche steckt schon ein Scherzartikel.",
+        "other": "In deiner Tasche stecken schon {count} Scherzartikel."
+      }
+    },
+    "staff": {
+      "lead": "Neue Orte entstehen dort, wo du gerade stehst",
+      "around": {
+        "one": "Fallen räumst du im Umkreis von einem Meter weg.",
+        "other": "Fallen räumst du im Umkreis von {count} Metern weg."
+      },
+      "place": {
+        "shop": "Tresen setzen",
+        "detention": "Nachsitzen setzen",
+        "quiet": "Ruhigen Ort setzen"
+      },
+      "clear": {
+        "one": "Eine Falle wegräumen",
+        "other": "{count} Fallen wegräumen"
+      },
+      "kinds": {
+        "shop": "Tresen für Scherzartikel",
+        "detention": "Pokale zum Nachsitzen",
+        "quiet": "Ruhiger Ort, keine Streiche"
+      },
+      "away": {
+        "one": "{count} Meter von dir",
+        "other": "{count} Meter von dir"
+      },
+      "elsewhere": "in einem anderen Gebiet: {area}",
+      "remove": "Entfernen",
+      "sure": "Wirklich?"
+    },
+    "empty": {
+      "bag": "Deine Tasche ist leer. Scherzartikel bekommst du am Tresen oder von anderen Figuren.",
+      "record": "Du hast noch nichts angestellt. Das lässt sich ändern.",
+      "fame": "Noch hat sich niemand einen Namen gemacht.",
+      "shop": "Der Tresen ist leer.",
+      "staff": "Es ist noch kein Ort gesetzt."
+    }
+  }
+}

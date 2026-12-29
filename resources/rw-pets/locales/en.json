@@ -1,0 +1,227 @@
+{
+  "title": "Pets",
+  "failed": "That did not work. Try again in a moment.",
+  "tooFast": "Not so fast. One moment.",
+  "notReady": "The pets are not ready yet. Try again in a moment.",
+  "noCharacter": "Choose a character first.",
+  "noPet": "You have no pet yet. You will find one in the pet shops.",
+  "notHere": "{name} is not with you right now.",
+  "away": "{name} is still out with a letter. Wait until it is delivered.",
+  "called": "{name} is coming to you.",
+  "sentAway": "{name} goes back to the dormitory.",
+  "care": {
+    "hungry": "{name} is hungry.",
+    "starving": "{name} is too hungry and stays in the dormitory until there is something to eat.",
+    "full": "{name} is full.",
+    "fed": "{name} has eaten.",
+    "missing": "You no longer have that with you."
+  },
+  "treat": {
+    "name": "Pet treat",
+    "text": "A handful of titbits that every pet likes.",
+    "category": "Pets"
+  },
+  "name": {
+    "length": "The name needs {min} to {max} characters.",
+    "letters": "A name can only have letters, with spaces, hyphens and apostrophes in between.",
+    "blocked": "We do not allow this name. Please choose another one.",
+    "same": "That is already the name of this pet.",
+    "wait": {
+      "one": "You can choose a new name again tomorrow.",
+      "other": "You can choose a new name again in {count} days."
+    },
+    "changed": "The pet is now called {name}.",
+    "byStaff": "The name {old} does not fit our server. We renamed your pet to {name}."
+  },
+  "introduce": {
+    "text": "{owner} introduces {name} to you, {animal}.",
+    "done": "You introduced {name}.",
+    "nobody": "There is nobody here you could introduce your pet to.",
+    "pause": "You introduced your pet only just now."
+  },
+  "gift": {
+    "askTitle": "A pet for you",
+    "ask": "{owner} would like to give you {name}, {animal}.",
+    "yes": "Gladly",
+    "no": "Rather not",
+    "asked": "You asked {taker}. Wait for the answer.",
+    "pending": "There is already a request open. Wait for the answer first.",
+    "paused": "{taker} declined only just now. Wait a moment before you ask again.",
+    "declined": "{taker} does not want to take {name}.",
+    "noAnswer": "{taker} did not answer.",
+    "gone": "This person is no longer next to you.",
+    "hasOne": "{taker} already has a pet.",
+    "lapsed": "Nothing came of it. You have to stay close to each other until the pet has been handed over.",
+    "given": "{name} now belongs to {taker}.",
+    "received": "{name} now belongs to you."
+  },
+  "shop": {
+    "memo": "Returned by the pet shop",
+    "gone": "This is no longer available here.",
+    "priceChanged": "The price has changed. Have another look.",
+    "already": "You already have a pet. You cannot have more than one.",
+    "noMoney": "You do not have that many galleons in your pouch.",
+    "noRoom": "You have no room in your bag for that. You got your galleons back.",
+    "bought": "{name} now belongs to you.",
+    "handedBack": "{name} is back in the shop and well looked after.",
+    "treats": {
+      "one": "You bought one pet treat.",
+      "other": "You bought {count} pet treats."
+    }
+  },
+  "shops": {
+    "spot": "Look at the pets",
+    "badTitle": "The name of the shop needs {min} to {max} characters.",
+    "tooMany": "There cannot be more than {max} pet shops.",
+    "noArea": "A shop cannot be set up here.",
+    "gone": "This shop no longer exists.",
+    "saved": "{title} now stands here.",
+    "removed": "{title} has been taken down.",
+    "left": "You are too far away from the shop.",
+    "closed": "The shop has just been taken down."
+  },
+  "staff": {
+    "notAllowed": "Only the staff can do that.",
+    "petGone": "This pet no longer exists."
+  },
+  "chronicle": {
+    "first": "Has a pet for the first time: {name}, {animal}."
+  },
+  "kinds": {
+    "owl": { "name": "Owl", "phrase": "an owl", "text": "Sits on your shoulder and gets your letters there faster." },
+    "cat": { "name": "Cat", "phrase": "a cat", "text": "Walks next to you or rides on your shoulder." },
+    "toad": { "name": "Toad", "phrase": "a toad", "text": "Sits quietly on your shoulder and does not need much." },
+    "rat": { "name": "Rat", "phrase": "a rat", "text": "Climbs onto your shoulder and watches everything from there." },
+    "puffskein": { "name": "Puffskein", "phrase": "a puffskein", "text": "Round, soft and trusting. Likes to be carried or to walk next to you." }
+  },
+  "setup": {
+    "title": "Pets",
+    "name": "Pet shops",
+    "about": "Players buy their pet and its treats here.",
+    "missing": "There is no pet shop yet, nobody can get a pet.",
+    "label": "Name of the shop",
+    "desk": {
+      "group": "In the village and the castle",
+      "name": "Pet shops and pet names",
+      "about": "Manage the pet shops and rename pets whose name is not acceptable."
+    }
+  },
+  "page": {
+    "title": "Pets",
+    "close": "Close",
+    "back": "Never mind",
+    "hint": "Esc closes the book",
+    "sections": {
+      "label": "Chapters",
+      "pet": "Your pet",
+      "near": "Nearby"
+    },
+    "coins": {
+      "one": "{amount} galleon",
+      "other": "{amount} galleons"
+    },
+    "fields": {
+      "name": "What is its name?",
+      "newName": "New name",
+      "title": "Name of the shop"
+    },
+    "errors": {
+      "nameLength": "The name needs {min} to {max} characters.",
+      "nameLetters": "A name can only have letters.",
+      "title": "The name needs {min} to {max} characters."
+    },
+    "states": {
+      "home": "{name} is resting in the dormitory.",
+      "post": "{name} is out with your letter.",
+      "starving": "{name} is too hungry and will only come back when there is something to eat.",
+      "downed": "{name} waits until you feel better.",
+      "duel": "{name} keeps away from your duel.",
+      "class": "{name} waits until your lesson is over.",
+      "hidden": "{name} waits until you can be seen again.",
+      "flying": "{name} waits until you are back on the ground.",
+      "coming": "{name} will be with you in a moment.",
+      "shoulder": "{name} sits on your shoulder.",
+      "follow": "{name} walks next to you.",
+      "waiting": "{name} waits here for you."
+    },
+    "moods": {
+      "content": "Well fed and content.",
+      "hungry": "Is hungry.",
+      "starving": "Is very hungry."
+    },
+    "places": {
+      "shoulder": "On your shoulder",
+      "follow": "Next to you"
+    },
+    "home": {
+      "none": "No pet yet",
+      "noneHint": "You can choose one in the pet shops. The map shows you where they are.",
+      "call": "Call over",
+      "dismiss": "Send away",
+      "wait": "Wait here",
+      "goOn": "Come along",
+      "food": "Feed",
+      "foodHint": "Choose what {name} gets.",
+      "noFood": "You have nothing with you that your pet eats. The pet shop sells treats.",
+      "near": "Pets nearby",
+      "nobodyNear": "There is no other pet near you right now.",
+      "belongs": "{kind} of {owner}",
+      "place": "When it is with you",
+      "introduce": "Introduce",
+      "rename": "Rename",
+      "renameDo": "Rename",
+      "renameHint": {
+        "one": "After renaming, the name stays for at least one day.",
+        "other": "After renaming, the name stays for at least {count} days."
+      },
+      "renameWait": {
+        "one": "You can rename again tomorrow.",
+        "other": "You can rename again in {count} days."
+      },
+      "give": "Give away",
+      "giveHint": "Who should get your pet?",
+      "giveNobody": "Somebody has to stand within {metres} metres of you.",
+      "giveLater": "This is possible once your letter is delivered.",
+      "giveSure": "{name} will then belong to {taker}. Are you sure?",
+      "giveDo": "Give away"
+    },
+    "shop": {
+      "suggestions": "Moonfeather, Crumb, Pepper, Misty, Flake, Raisin, Button, Hazel, Minty, Spark, Bramble, Socks, Patter, Whirl, Fidget, Cinnamon",
+      "purse": "You have {coins} in your pouch.",
+      "empty": "There are no pets here right now.",
+      "look": "Look {number} of {count}",
+      "lookBack": "Previous look",
+      "lookForward": "Next look",
+      "buy": "Buy",
+      "tooDear": "You do not have enough galleons for this.",
+      "already": "You already have {name}. You cannot have more than one pet.",
+      "treatHint": "To feed your pet on the way.",
+      "total": "{coins} in total",
+      "food": "Food",
+      "less": "Fewer",
+      "more": "More",
+      "own": "Your pet",
+      "handBack": "Hand back {name}",
+      "handBackHint": "If you leave {name} here, you get {coins}.",
+      "handBackSure": "{name} will then stay here in the shop and you get {coins}. Are you sure?",
+      "handBackDo": "Hand back"
+    },
+    "staff": {
+      "shops": "Pet shops",
+      "new": "New pet shop",
+      "newHint": "The shop will be where you are standing now.",
+      "create": "Set up here",
+      "shopHint": "If you take the shop down, everybody keeps their pet.",
+      "remove": "Take down",
+      "removeSure": "Should this shop really go?",
+      "removeDo": "Yes, take down",
+      "animals": "Pet names",
+      "animalsHint": "If a name does not fit, you can change it.",
+      "search": "Search pet or character",
+      "noHits": "We found nothing for that.",
+      "noAnimals": "Nobody has a pet yet.",
+      "chooseAnimal": "Choose the pet on the left that should have another name.",
+      "renameHint": "We tell the character that the name was changed."
+    }
+  }
+}

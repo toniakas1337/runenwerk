@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="post.css" />
+    <link rel="stylesheet" href="sheet.css" />
+    <link rel="stylesheet" href="lists.css" />
+  </head>
+  <body>
+    <main class="stage" id="hall" data-t-aria-label="title" hidden>
+      <div id="desk">
+        <div class="halo"></div>
+        <div class="cloud" id="haze"></div>
+        <div class="cloud" id="mist"></div>
+        <svg class="layer" id="wires" viewBox="0 0 1340 1000" aria-hidden="true"></svg>
+
+        <nav id="tabs" data-t-aria-label="tabs.label">
+          <button type="button" data-tab="mailbox"><span data-t="tabs.mailbox"></span></button>
+          <button type="button" data-tab="writing"><span data-t="tabs.writing"></span></button>
+          <button type="button" data-tab="review" hidden><span data-t="tabs.review"></span></button>
+        </nav>
+
+        <div class="dial" id="medallion">
+          <div class="ink"></div>
+          <svg class="layer" id="medallion-rim" viewBox="-125 -125 250 250" aria-hidden="true"></svg>
+          <svg class="layer" id="owl" viewBox="-125 -125 250 250" aria-hidden="true"></svg>
+          <div class="flare"></div>
+        </div>
+
+        <section class="scroll panel" data-panel="mailbox">
+          <p class="remark" id="mailbox-count"></p>
+          <p class="sentence" id="mailbox-empty" data-t="mailbox.empty"></p>
+          <ul id="letters"></ul>
+          <div id="blocks">
+            <h3 class="engraved" data-t="mailbox.blocks"></h3>
+            <ul class="names" id="block-list"></ul>
+          </div>
+        </section>
+
+        <form class="scroll panel" data-panel="writing" id="order" novalidate hidden>
+          <label class="input wide" id="field-to"><span data-t="writing.to"></span><input id="to" maxlength="80" data-t-placeholder="writing.toHint" autocomplete="off" spellcheck="false" /></label>
+          <h3 class="caption" id="kind-label" data-t="writing.kind"></h3>
+          <div id="kinds" role="radiogroup" aria-labelledby="kind-label"></div>
+          <p class="remark" id="kind-hint"></p>
+          <p class="remark" data-t="writing.rules"></p>
+          <div id="flying">
+            <h3 class="engraved" data-t="writing.flying"></h3>
+            <ul class="names" id="flying-list"></ul>
+          </div>
+        </form>
+
+        <section class="scroll panel" data-panel="review" hidden>
+          <p class="sentence" id="reports-empty" data-t="review.empty"></p>
+          <ul id="reports"></ul>
+          <div id="suspensions">
+            <h3 class="engraved" data-t="review.suspensions"></h3>
+            <ul class="names" id="suspension-list"></ul>
+          </div>
+        </section>
+
+        <div id="blank">
+          <svg id="envelope" viewBox="-160 -110 320 220" aria-hidden="true"></svg>
+          <p class="ornate" id="blank-title"></p>
+          <p class="sentence" id="blank-text"></p>
+        </div>
+
+        <article id="sheet" hidden>
+          <div id="parchment">
+            <header>
+              <p id="sheet-to"></p>
+              <time id="sheet-date"></time>
+            </header>
+            <div class="scroll" id="sheet-body"></div>
+            <textarea id="draft" data-t-aria-label="tabs.writing" spellcheck="false"></textarea>
+            <p id="sheet-from"></p>
+          </div>
+          <i class="roll" id="roll-top"></i>
+          <i class="roll" id="roll-bottom"></i>
+          <svg id="wax" viewBox="-40 -40 80 80" aria-hidden="true"></svg>
+        </article>
+
+        <div class="buttons" id="actions"></div>
+
+        <footer id="foot">
+          <p class="remark" id="purse"></p>
+          <kbd>Esc</kbd>
+          <button class="button quiet" id="close" type="button" data-t="close"></button>
+        </footer>
+      </div>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="owl.js"></script>
+    <script src="sheet.js"></script>
+    <script src="mailbox.js"></script>
+    <script src="writing.js"></script>
+    <script src="review.js"></script>
+    <script src="post.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

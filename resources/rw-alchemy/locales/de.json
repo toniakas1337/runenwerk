@@ -1,0 +1,268 @@
+{
+  "title": "Alchemie",
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "tooFast": "Nicht so hastig. Einen Moment noch.",
+  "busy": "Du bist gerade noch beschäftigt.",
+  "noCharacter": "Wähle zuerst eine Figur.",
+  "left": "Du stehst zu weit weg.",
+  "coins": {
+    "one": "{count} Galleone",
+    "other": "{count} Galleonen"
+  },
+  "views": {
+    "cauldron": "Am Kessel",
+    "shelf": "Trankregal",
+    "satchel": "Zutatentasche"
+  },
+  "ingredients": {
+    "dittany": "Diptam",
+    "horklump": "Horklump-Saft",
+    "ashwinder": "Aschwinderin-Eier",
+    "leech": "Blutegelsaft",
+    "wolfhair": "Wolfsfell",
+    "spiderfang": "Spinnenzahn"
+  },
+  "recipes": {
+    "wiggenweld": "Wiggenweld-Trank",
+    "edurus": "Edurus-Trank",
+    "maxima": "Maxima-Trank"
+  },
+  "spots": {
+    "cauldron": {
+      "name": "Kessel",
+      "text": "Tränke brauen und abfüllen"
+    },
+    "shelf": {
+      "name": "Trankregal",
+      "text": "Tränke kaufen und verkaufen"
+    },
+    "patch": {
+      "text": "Vorsichtig einsammeln"
+    }
+  },
+  "gather": {
+    "done": {
+      "one": "Du steckst {count} × {name} in die Tasche.",
+      "other": "Du steckst {count} × {name} in die Tasche."
+    },
+    "taken": "Hier sammelt schon jemand. Such dir eine andere Stelle.",
+    "enough": "Deine Tasche ist für heute voll genug. Morgen wächst wieder etwas nach.",
+    "left": "Du bist weggegangen, bevor du fertig warst.",
+    "failed": "Das ist dir aus den Fingern gerutscht. Versuch es noch einmal."
+  },
+  "brew": {
+    "unknown": "Dieses Rezept kennen wir nicht.",
+    "notLearned": "Das Rezept lernst du im Unterricht",
+    "onlyAlchemists": "Dafür musst du als Alchemist im Dienst sein",
+    "missing": "Dir fehlen noch Zutaten",
+    "refused": "{reason}.",
+    "running": "Von dir köchelt schon ein Trank. Füll den zuerst ab.",
+    "noStir": "In diesem Kessel rührst du gerade nicht.",
+    "nothing": "Von dir steht hier kein Trank.",
+    "elsewhere": "Dein Trank köchelt in einem anderen Kessel.",
+    "notReady": "Der Trank braucht noch ein wenig.",
+    "noRoom": "So viele Fläschchen {name} passen nicht mehr in deine Tasche.",
+    "good": "Gut gerührt. Jetzt muss der Trank nur noch ziehen.",
+    "perfect": "Tadellos gerührt! Das gibt ein Fläschchen mehr.",
+    "spoiled": "Es zischt, es qualmt, und die Zutaten sind hin.",
+    "ready": "{name}: Dein Trank ist fertig und wartet im Kessel.",
+    "collected": {
+      "one": "Du füllst {count} Fläschchen {name} ab.",
+      "other": "Du füllst {count} Fläschchen {name} ab."
+    }
+  },
+  "trade": {
+    "onlyAlchemists": "Tränke verkaufen dürfen nur Alchemisten im Dienst.",
+    "badAmount": "So viele Fläschchen sind es nicht. Schau noch einmal auf die Anzahl.",
+    "badPrice": "Der Preis muss eine ganze Zahl ab 1 sein.",
+    "tooDear": "Mehr als {max} Galleonen je Fläschchen verlangt hier niemand.",
+    "notNear": "Dafür müsst ihr näher beieinander stehen.",
+    "pending": "Dein letztes Angebot ist noch offen.",
+    "buyerBusy": "Dort liegt gerade schon ein anderes Angebot auf dem Tisch.",
+    "offered": "Angebot gemacht. Jetzt heißt es abwarten.",
+    "askTitle": "Ein Angebot",
+    "ask": "{seller} bietet dir {amount} × {name} für zusammen {coins} an.",
+    "yes": "Kaufen",
+    "no": "Lieber nicht",
+    "declined": "Dein Angebot wurde abgelehnt.",
+    "noAnswer": "Auf dein Angebot kam keine Antwort.",
+    "noRoom": "In die andere Tasche passen nicht mehr so viele Fläschchen.",
+    "noMoney": "So viele Galleonen hast du nicht im Beutel.",
+    "buyerNoMoney": "Dafür reicht der andere Beutel leider nicht.",
+    "stockGone": "So viele Fläschchen hast du nicht mehr.",
+    "failed": "Der Handel ist geplatzt. Ware und Geld sind wieder da, wo sie waren.",
+    "bought": "Du hast {amount} × {name} für {coins} gekauft.",
+    "sold": "Du hast {amount} × {name} für {coins} verkauft."
+  },
+  "shelf": {
+    "shop": "Vom Laden",
+    "someone": "Unbekannt",
+    "gone": "Das steht so nicht mehr im Regal.",
+    "own": "Das ist deine eigene Ware. Du kannst sie einfach zurücknehmen.",
+    "priceChanged": "Der Preis hat sich gerade geändert. Schau noch einmal hin.",
+    "full": "Mehr als {max} Fläschchen von dir passen nicht ins Regal.",
+    "notWanted": "Diesen Trank nimmt der Laden nicht an.",
+    "enough": "Der Laden kauft dir am Tag höchstens {max} Fläschchen ab.",
+    "memo": "Tränke verkauft: {amount} × {name}",
+    "stocked": "{amount} × {name} stehen jetzt im Regal.",
+    "takenBack": "Du hast {amount} × {name} zurückgenommen.",
+    "income": "Aus deinem Regal wurden {amount} × {name} verkauft. {coins} liegen auf deinem Konto.",
+    "bought": "Du hast {amount} × {name} für {coins} gekauft.",
+    "sold": "Der Laden nimmt dir {amount} × {name} für {coins} ab."
+  },
+  "places": {
+    "kinds": {
+      "cauldron": "Kessel",
+      "shelf": "Trankregal"
+    },
+    "notAllowed": "Das darf nur das Team.",
+    "usage": "So geht es: /alchemy set <Art>, /alchemy remove <Name>, /alchemy list.",
+    "unknownKind": "Diese Art gibt es nicht. Möglich sind: {kinds}.",
+    "tooMany": "Mehr als {max} Stellen gehen nicht. Lösch erst eine.",
+    "noArea": "Das Spiel kennt dein Gebiet gerade nicht. Versuch es gleich noch einmal.",
+    "unknown": "Eine Stelle {name} gibt es nicht.",
+    "shelfFilled": "In diesem Regal steht noch Ware von Alchemisten. Sie müssen sie erst zurücknehmen.",
+    "saved": "{kind} gesetzt ({name}). Die Stelle gilt ab sofort.",
+    "removed": "{kind} gelöscht ({name}).",
+    "none": "Es gibt noch keine Stellen."
+  },
+  "setup": {
+    "title": "Zaubertränke",
+    "cauldron": {
+      "name": "Kessel",
+      "about": "Hier brauen Spieler ihre Tränke.",
+      "missing": "Es gibt noch keinen Kessel, niemand kann brauen."
+    },
+    "shelf": {
+      "name": "Trankregale",
+      "about": "Hier kauft man Tränke, und Alchemisten räumen ihre Ware ein.",
+      "missing": "Es gibt noch kein Trankregal. Tränke wechseln nur von Hand zu Hand den Besitzer."
+    },
+    "patch": {
+      "name": "Zutaten",
+      "about": "Hier sammeln Spieler eine Zutat. Jede Zutat braucht mindestens eine eigene Stelle.",
+      "label": "Zutat",
+      "missing": "Diese Zutaten findet noch niemand: {names}."
+    }
+  },
+  "page": {
+    "title": "Alchemie",
+    "close": "Schließen",
+    "hint": "Zum Weggehen einfach schließen",
+    "stirHint": "Leertaste oder Mausklick, sobald der Löffel ein Leuchten erreicht",
+    "coins": {
+      "one": "{amount} Galleone",
+      "other": "{amount} Galleonen"
+    },
+    "tabs": {
+      "label": "Auswahl",
+      "ingredients": "Zutaten",
+      "recipes": "Rezepte",
+      "potions": "Anbieten",
+      "places": "Stellen",
+      "buy": "Kaufen",
+      "sell": "An den Laden",
+      "stock": "Einräumen",
+      "mine": "Meine Ware"
+    },
+    "side": {
+      "yield": "Ergibt",
+      "yieldNote": {
+        "one": "Fläschchen",
+        "other": "Fläschchen"
+      },
+      "time": "Zieht",
+      "timeNote": {
+        "one": "Minute",
+        "other": "Minuten"
+      },
+      "cash": "Im Beutel",
+      "cashNote": {
+        "one": "Galleone",
+        "other": "Galleonen"
+      },
+      "gathered": "Heute gesammelt",
+      "sold": "Heute an den Laden",
+      "ofDay": "von {max}"
+    },
+    "cauldron": {
+      "start": "Umrühren",
+      "strong": "Starker Trank",
+      "needs": "{amount} nötig, {held} dabei",
+      "none": "Hier gibt es gerade kein Rezept.",
+      "simmers": "zieht noch",
+      "ready": "Der Trank ist fertig",
+      "collect": "Abfüllen",
+      "elsewhere": "Er köchelt in einem anderen Kessel",
+      "stirring": "Schön gleichmäßig rühren"
+    },
+    "ingredients": {
+      "title": "Deine Zutaten",
+      "hint": "Sammeln kannst du draußen, und jeden Tag wächst etwas nach.",
+      "empty": "Noch keine Zutaten in der Tasche."
+    },
+    "recipes": {
+      "title": "Rezepte",
+      "hint": "Neue Rezepte lernst du im Unterricht.",
+      "empty": "Hier gibt es gerade keine Rezepte.",
+      "known": "gelernt",
+      "unknown": "unbekannt",
+      "strong": "nur Alchemisten"
+    },
+    "potions": {
+      "title": "Tränke anbieten",
+      "hint": "Such dir einen Trank und jemanden in deiner Nähe aus.",
+      "empty": "Du hast gerade keine Tränke dabei.",
+      "nobody": "Hier steht niemand, dem du etwas anbieten kannst.",
+      "closed": "Verkaufen dürfen nur Alchemisten im Dienst.",
+      "to": "An wen",
+      "submit": "Anbieten"
+    },
+    "places": {
+      "title": "Stellen setzen",
+      "hint": "Die Stelle entsteht genau dort, wo du stehst.",
+      "here": "Hier setzen",
+      "remove": "Löschen",
+      "empty": "Es gibt noch keine Stellen."
+    },
+    "buy": {
+      "title": "Im Regal",
+      "hint": "Bezahlt wird aus dem Beutel.",
+      "empty": "Das Regal ist leer. Vielleicht braut ja gerade jemand.",
+      "submit": "Kaufen für {coins}",
+      "own": "Das ist deine eigene Ware.",
+      "sellOwn": "Eigene Tränke verkaufen"
+    },
+    "sell": {
+      "title": "An den Laden verkaufen",
+      "hint": "Der Laden zahlt wenig, dafür nimmt er immer etwas ab.",
+      "empty": "Du hast keine Tränke dabei, die der Laden nimmt.",
+      "submit": "Verkaufen für {coins}"
+    },
+    "stock": {
+      "title": "Regal einräumen",
+      "hint": "Was sich verkauft, landet als Geld auf deinem Konto.",
+      "empty": "Du hast gerade keine Tränke dabei.",
+      "submit": "Ins Regal stellen"
+    },
+    "mine": {
+      "title": "Meine Ware",
+      "hint": "Was nicht weggeht, nimmst du einfach wieder mit.",
+      "empty": "Von dir steht gerade nichts im Regal.",
+      "submit": "Zurücknehmen"
+    },
+    "fields": {
+      "amount": "Anzahl",
+      "price": "Preis je Stück",
+      "total": "Preis zusammen"
+    },
+    "errors": {
+      "amount": "Gib eine Anzahl zwischen 1 und {max} an.",
+      "price": "Gib einen Preis zwischen 1 und {max} an."
+    },
+    "gather": {
+      "label": "Du sammelst"
+    },
+    "each": "je {coins}"
+  }
+}

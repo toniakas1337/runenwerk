@@ -1,0 +1,40 @@
+{
+  "name": "rw-paper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The school newspaper: characters write the articles, an editorial team picks and corrects them, and every issue is read at the newspaper stands and stays in the archive.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/book.css",
+      "page/writing.css",
+      "page/gazette.css",
+      "page/common.js",
+      "page/typeset.js",
+      "page/gazette.js",
+      "page/issues.js",
+      "page/drafts.js",
+      "page/writing.js",
+      "page/desk.js",
+      "page/plan.js",
+      "page/office.js",
+      "page/texts.js",
+      "page/stands.js",
+      "page/paper.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "paper": ["roleOf", "appoint", "dismiss"] },
+    "requires": ["characters", "db", "notify", "world"],
+    "optional": ["permissions", "money", "chronicle", "rumors"]
+  }
+}

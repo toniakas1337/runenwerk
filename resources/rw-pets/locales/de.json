@@ -1,0 +1,227 @@
+{
+  "title": "Tiere",
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "tooFast": "Nicht so hastig. Einen Moment noch.",
+  "notReady": "Die Tiere sind noch nicht so weit. Versuch es gleich noch einmal.",
+  "noCharacter": "Wähle zuerst eine Figur.",
+  "noPet": "Du hast noch kein Tier. In den Tierläden findest du eins.",
+  "notHere": "{name} ist gerade nicht bei dir.",
+  "away": "{name} ist noch mit einem Brief unterwegs. Warte, bis er zugestellt ist.",
+  "called": "{name} kommt zu dir.",
+  "sentAway": "{name} geht zurück in den Schlafsaal.",
+  "care": {
+    "hungry": "{name} hat Hunger.",
+    "starving": "{name} hat zu großen Hunger und bleibt im Schlafsaal, bis es etwas zu fressen gibt.",
+    "full": "{name} ist satt.",
+    "fed": "{name} hat gefressen.",
+    "missing": "Das hast du nicht mehr dabei."
+  },
+  "treat": {
+    "name": "Tierleckerli",
+    "text": "Eine Handvoll Leckerbissen, die jedes Tier gern frisst.",
+    "category": "Tiere"
+  },
+  "name": {
+    "length": "Der Name braucht {min} bis {max} Zeichen.",
+    "letters": "Im Namen gehen nur Buchstaben, dazwischen auch Leerzeichen, Bindestrich und Apostroph.",
+    "blocked": "Diesen Namen lassen wir nicht zu. Such dir bitte einen anderen aus.",
+    "same": "So heißt das Tier schon.",
+    "wait": {
+      "one": "Einen neuen Namen kannst du erst morgen wieder vergeben.",
+      "other": "Einen neuen Namen kannst du erst in {count} Tagen wieder vergeben."
+    },
+    "changed": "Das Tier heißt jetzt {name}.",
+    "byStaff": "Der Name {old} passt nicht auf unseren Server. Wir haben dein Tier in {name} umbenannt."
+  },
+  "introduce": {
+    "text": "{owner} stellt euch {name} vor, {animal}.",
+    "done": "Du hast {name} vorgestellt.",
+    "nobody": "Hier ist niemand, dem du dein Tier vorstellen könntest.",
+    "pause": "Du hast dein Tier gerade erst vorgestellt."
+  },
+  "gift": {
+    "askTitle": "Ein Tier für dich",
+    "ask": "{owner} möchte dir {name} schenken, {animal}.",
+    "yes": "Gern annehmen",
+    "no": "Lieber nicht",
+    "asked": "Du hast {taker} gefragt. Warte auf die Antwort.",
+    "pending": "Es läuft schon eine Anfrage. Warte erst die Antwort ab.",
+    "paused": "{taker} hat eben erst abgelehnt. Warte einen Moment, bevor du noch einmal fragst.",
+    "declined": "{taker} möchte {name} nicht annehmen.",
+    "noAnswer": "{taker} hat nicht geantwortet.",
+    "gone": "Diese Person steht nicht mehr neben dir.",
+    "hasOne": "{taker} hat schon ein Tier.",
+    "lapsed": "Daraus ist nichts geworden. Ihr müsst nah beieinander bleiben, bis das Tier übergeben ist.",
+    "given": "{name} gehört jetzt {taker}.",
+    "received": "{name} gehört jetzt dir."
+  },
+  "shop": {
+    "memo": "Zurück aus dem Tierladen",
+    "gone": "Das gibt es hier nicht mehr.",
+    "priceChanged": "Der Preis hat sich geändert. Schau noch einmal hin.",
+    "already": "Du hast schon ein Tier. Mehr als eins geht nicht.",
+    "noMoney": "So viele Galleonen hast du nicht im Beutel.",
+    "noRoom": "Dafür hast du keinen Platz in der Tasche. Deine Galleonen hast du zurück.",
+    "bought": "{name} gehört jetzt dir.",
+    "handedBack": "{name} ist wieder im Laden und wird dort gut versorgt.",
+    "treats": {
+      "one": "Du hast ein Tierleckerli gekauft.",
+      "other": "Du hast {count} Tierleckerli gekauft."
+    }
+  },
+  "shops": {
+    "spot": "Tiere ansehen",
+    "badTitle": "Der Name des Ladens braucht {min} bis {max} Zeichen.",
+    "tooMany": "Mehr als {max} Tierläden gehen nicht.",
+    "noArea": "Hier lässt sich kein Laden aufstellen.",
+    "gone": "Diesen Laden gibt es nicht mehr.",
+    "saved": "{title} steht jetzt hier.",
+    "removed": "{title} ist abgebaut.",
+    "left": "Du bist zu weit vom Laden weg.",
+    "closed": "Der Laden wurde gerade abgebaut."
+  },
+  "staff": {
+    "notAllowed": "Das darf nur das Team.",
+    "petGone": "Dieses Tier gibt es nicht mehr."
+  },
+  "chronicle": {
+    "first": "Hat zum ersten Mal ein eigenes Tier: {name}, {animal}."
+  },
+  "kinds": {
+    "owl": { "name": "Eule", "phrase": "eine Eule", "text": "Sitzt auf deiner Schulter und bringt deine Briefe schneller ans Ziel." },
+    "cat": { "name": "Katze", "phrase": "eine Katze", "text": "Läuft neben dir her oder lässt sich auf der Schulter tragen." },
+    "toad": { "name": "Kröte", "phrase": "eine Kröte", "text": "Sitzt ruhig auf deiner Schulter und braucht nicht viel." },
+    "rat": { "name": "Ratte", "phrase": "eine Ratte", "text": "Klettert auf deine Schulter und schaut sich von dort alles an." },
+    "puffskein": { "name": "Knuddelmuff", "phrase": "ein Knuddelmuff", "text": "Rund, weich und zutraulich. Will getragen werden oder neben dir herlaufen." }
+  },
+  "setup": {
+    "title": "Tiere",
+    "name": "Tierläden",
+    "about": "Hier kaufen Spieler ihr Tier und Futter dazu.",
+    "missing": "Es gibt noch keinen Tierladen, niemand kommt an ein Tier.",
+    "label": "Name des Ladens",
+    "desk": {
+      "group": "Im Dorf und im Schloss",
+      "name": "Tierläden und Tiernamen",
+      "about": "Hier verwaltest du die Tierläden und benennst Tiere um, deren Name nicht geht."
+    }
+  },
+  "page": {
+    "title": "Tiere",
+    "close": "Schließen",
+    "back": "Doch nicht",
+    "hint": "Esc schließt das Buch",
+    "sections": {
+      "label": "Kapitel",
+      "pet": "Dein Tier",
+      "near": "In der Nähe"
+    },
+    "coins": {
+      "one": "{amount} Galleone",
+      "other": "{amount} Galleonen"
+    },
+    "fields": {
+      "name": "Wie soll es heißen?",
+      "newName": "Neuer Name",
+      "title": "Name des Ladens"
+    },
+    "errors": {
+      "nameLength": "Der Name braucht {min} bis {max} Zeichen.",
+      "nameLetters": "Im Namen gehen nur Buchstaben.",
+      "title": "Der Name braucht {min} bis {max} Zeichen."
+    },
+    "states": {
+      "home": "{name} ruht sich im Schlafsaal aus.",
+      "post": "{name} ist mit deinem Brief unterwegs.",
+      "starving": "{name} hat zu großen Hunger und kommt erst wieder, wenn es etwas zu fressen gibt.",
+      "downed": "{name} wartet, bis es dir besser geht.",
+      "duel": "{name} hält sich von deinem Duell fern.",
+      "class": "{name} wartet, bis dein Unterricht vorbei ist.",
+      "hidden": "{name} wartet, bis man dich wieder sieht.",
+      "flying": "{name} wartet, bis du wieder am Boden bist.",
+      "coming": "{name} ist gleich bei dir.",
+      "shoulder": "{name} sitzt auf deiner Schulter.",
+      "follow": "{name} läuft neben dir her.",
+      "waiting": "{name} wartet hier auf dich."
+    },
+    "moods": {
+      "content": "Satt und zufrieden.",
+      "hungry": "Hat Hunger.",
+      "starving": "Hat großen Hunger."
+    },
+    "places": {
+      "shoulder": "Auf der Schulter",
+      "follow": "Neben dir"
+    },
+    "home": {
+      "none": "Noch kein Tier",
+      "noneHint": "In den Tierläden kannst du dir eins aussuchen. Wo sie sind, zeigt dir die Karte.",
+      "call": "Zu mir rufen",
+      "dismiss": "Wegschicken",
+      "wait": "Hier warten",
+      "goOn": "Komm weiter",
+      "food": "Füttern",
+      "foodHint": "Such aus, was {name} bekommt.",
+      "noFood": "Du hast nichts dabei, was dein Tier frisst. Leckerli gibt es im Tierladen.",
+      "near": "Tiere in der Nähe",
+      "nobodyNear": "Gerade ist kein anderes Tier in deiner Nähe.",
+      "belongs": "{kind} von {owner}",
+      "place": "Wenn es bei dir ist",
+      "introduce": "Vorstellen",
+      "rename": "Umbenennen",
+      "renameDo": "Umbenennen",
+      "renameHint": {
+        "one": "Nach dem Umbenennen bleibt der Name mindestens einen Tag.",
+        "other": "Nach dem Umbenennen bleibt der Name mindestens {count} Tage."
+      },
+      "renameWait": {
+        "one": "Umbenennen geht morgen wieder.",
+        "other": "Umbenennen geht in {count} Tagen wieder."
+      },
+      "give": "Verschenken",
+      "giveHint": "Wer soll dein Tier bekommen?",
+      "giveNobody": "Dafür muss jemand höchstens {metres} Meter neben dir stehen.",
+      "giveLater": "Das geht erst, wenn dein Brief zugestellt ist.",
+      "giveSure": "{name} gehört dann {taker}. Willst du das wirklich?",
+      "giveDo": "Verschenken"
+    },
+    "shop": {
+      "suggestions": "Mondfeder, Krümel, Pepper, Nebel, Flocke, Rosine, Knopf, Hasel, Minze, Funke, Brombeere, Socke, Taps, Wirbel, Muckel, Zimt",
+      "purse": "Du hast {coins} im Beutel.",
+      "empty": "Hier gibt es gerade keine Tiere.",
+      "look": "Aussehen {number} von {count}",
+      "lookBack": "Voriges Aussehen",
+      "lookForward": "Nächstes Aussehen",
+      "buy": "Kaufen",
+      "tooDear": "Dafür reichen deine Galleonen nicht.",
+      "already": "Du hast schon {name}. Mehr als ein Tier geht nicht.",
+      "treatHint": "Zum Füttern für unterwegs.",
+      "total": "Zusammen {coins}",
+      "food": "Futter",
+      "less": "Weniger",
+      "more": "Mehr",
+      "own": "Dein Tier",
+      "handBack": "{name} zurückgeben",
+      "handBackHint": "Wenn du {name} hierlässt, bekommst du {coins}.",
+      "handBackSure": "{name} bleibt dann hier im Laden und du bekommst {coins}. Willst du das wirklich?",
+      "handBackDo": "Zurückgeben"
+    },
+    "staff": {
+      "shops": "Tierläden",
+      "new": "Neuer Tierladen",
+      "newHint": "Der Laden entsteht dort, wo du gerade stehst.",
+      "create": "Hier aufstellen",
+      "shopHint": "Wenn du den Laden abbaust, behalten alle ihre Tiere.",
+      "remove": "Abbauen",
+      "removeSure": "Soll dieser Laden wirklich weg?",
+      "removeDo": "Ja, abbauen",
+      "animals": "Tiernamen",
+      "animalsHint": "Passt ein Name nicht, kannst du ihn ändern.",
+      "search": "Tier oder Figur suchen",
+      "noHits": "Dazu haben wir nichts gefunden.",
+      "noAnimals": "Noch hat niemand ein Tier.",
+      "chooseAnimal": "Such links das Tier aus, das anders heißen soll.",
+      "renameHint": "Wir sagen der Figur Bescheid, dass der Name geändert wurde."
+    }
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "title": "Homework",
+  "failed": "That did not work just now. Try again in a moment.",
+  "tooFast": "One moment, one thing at a time.",
+  "notReady": "The exercise books are still being handed out. Try again in a moment.",
+  "noCharacter": "You need to be in the game with a character for that.",
+  "gone": "That is no longer in the exercise book.",
+  "notOpen": "This homework is already closed.",
+  "tooLate": "The deadline has passed.",
+  "noBook": "The book cannot be opened right now.",
+  "unknown": "Unknown",
+  "words": {
+    "blocked": "This cannot stay as it is. Your text contains a word that is not allowed here.",
+    "essayShort": "Write a little more, at least {min} characters.",
+    "essayLong": "That is too long. The page holds {max} characters at most.",
+    "tooLong": "Keep it shorter, {max} characters at most.",
+    "reason": "Give a reason, at least {min} characters."
+  },
+  "questions": {
+    "noTries": "You have used all your tries. Your best result counts.",
+    "paused": "Read it again first. You may try again in {time}.",
+    "minutes": { "one": "one minute", "other": "{count} minutes" },
+    "none": "There are no questions for this chapter.",
+    "again": "The questions are no longer open. Open them once more.",
+    "incomplete": "One answer is still missing.",
+    "readFirst": "Read the chapter first.",
+    "first": "Answer the questions first."
+  },
+  "handed": {
+    "waits": "Handed in. Now it is the teacher's turn.",
+    "done": "Handed in. Your grade is in the exercise book."
+  },
+  "points": {
+    "reason": "Good homework in {subject}",
+    "reasonBy": "Good homework in {subject}, set by {teacher}",
+    "given": {
+      "one": "Your homework earns your house one point.",
+      "other": "Your homework earns your house {count} points."
+    }
+  },
+  "chronicle": {
+    "first": "Handed in the first homework, on the chapter “{chapter}” from “{title}”."
+  },
+  "notice": {
+    "several": {
+      "one": "You have one new piece of homework, due by {date}.",
+      "other": "You have {count} new pieces of homework. The first is due by {date}."
+    },
+    "fresh": "New homework in {subject}, due by {date}.",
+    "open": {
+      "one": "One piece of homework is still waiting for you.",
+      "other": "{count} pieces of homework are still waiting for you."
+    },
+    "graded": {
+      "one": "One piece of homework has been graded.",
+      "other": "{count} pieces of homework have been graded."
+    },
+    "missed": {
+      "one": "You have missed one piece of homework.",
+      "other": "You have missed {count} pieces of homework."
+    },
+    "detention": "You still have a detention to serve.",
+    "missedOne": "Your homework in {subject} counts as missed.",
+    "handed": "{name} has handed in the homework in {subject}.",
+    "gradedOne": "Your homework in {subject} has been graded: {grade}.",
+    "detained": "{name} has given you detention. Reason: {reason}",
+    "lifted": "Your detention is over."
+  },
+  "teacher": {
+    "notYours": "You do not teach this subject.",
+    "badChapter": "There are no questions for this chapter. Pick another one.",
+    "badClass": "Pick a year from 1 to 7.",
+    "badWeek": "That leaves too little time. Pick another deadline.",
+    "tooMany": "You already have {max} pieces of homework running. Wait until one of them was due.",
+    "set": "Year {year} has the homework, due by {date}.",
+    "alreadyHanded": "Somebody has already handed it in. It can no longer be withdrawn.",
+    "withdrawn": "The homework has been withdrawn.",
+    "badGrade": "There is no such grade.",
+    "notHanded": "Nothing has been handed in here.",
+    "graded": "The grade for {name} is entered.",
+    "missed": "The homework of {name} counts as missed.",
+    "notMissed": "This homework has not been missed.",
+    "excused": "{name} is excused.",
+    "notSelf": "You cannot do that for your own characters.",
+    "detainedAlready": "There is already a detention for this.",
+    "detained": "{name} has to serve detention.",
+    "lifted": "The detention of {name} is over.",
+    "notAllowed": "Only the team may do that.",
+    "noEssay": "There is no essay here.",
+    "removed": "The essay has been removed and the reason recorded."
+  },
+  "setup": {
+    "desk": {
+      "group": "In the village and the castle",
+      "name": "Homework",
+      "about": "Set tasks in any subject, grade essays and remove whatever does not belong in the book."
+    }
+  },
+  "page": {
+    "title": "Exercise Book",
+    "close": "Close",
+    "back": "Back",
+    "sections": {
+      "open": "Open",
+      "done": "Done",
+      "works": "Papers",
+      "set": "Assign"
+    },
+    "place": "{title}, chapter {number}",
+    "subjectAndClass": "{subject}, year {year}",
+    "until": "by {date}",
+    "open": {
+      "title": "Still to do",
+      "remark": {
+        "one": "One piece of homework is waiting for you.",
+        "other": "{count} pieces of homework are waiting for you."
+      },
+      "none": "All done. The rest of the day is yours.",
+      "adult": "You have left school, so there is nothing for you here.",
+      "from": "Set by",
+      "calendar": "the timetable",
+      "due": "Hand in by",
+      "steps": "What to do",
+      "read": "Read the chapter",
+      "readRemark": "Stay with it long enough and it counts as read.",
+      "readDone": "read",
+      "openBook": "Open book",
+      "questions": "Answer the questions",
+      "best": "{right} of {count} right",
+      "tries": {
+        "one": "You have one try left.",
+        "other": "You have {count} tries, the best one counts."
+      },
+      "noTries": "Your best result counts.",
+      "paused": "Next try at {time}",
+      "begin": "Begin",
+      "again": "Once more",
+      "essay": "Write the essay",
+      "essayRemark": "At least {min} characters",
+      "letters": "{count} characters",
+      "write": "Write",
+      "hand": "Hand in",
+      "handTitle": "Hand in your homework?",
+      "handText": "You cannot change anything afterwards.",
+      "handWithTries": "You still have a try left for the questions. Once handed in, you cannot change anything.",
+      "keep": "Not yet",
+      "detention": "Detention",
+      "detentionBy": "with {name}",
+      "detentionRemark": "While you still have detention, homework earns no points for your house."
+    },
+    "quiz": {
+      "title": "Questions on the chapter",
+      "number": "Question {number} of {count}",
+      "missing": "still open",
+      "submit": "Check answers",
+      "right": "right",
+      "wrong": "wrong",
+      "result": "{right} of {count} right",
+      "full": "All right. You were paying attention.",
+      "retry": "Read the chapter once more. You may try again at {time}.",
+      "over": "That was your last try. Your best result counts.",
+      "toTask": "To the homework"
+    },
+    "essay": {
+      "title": "Your essay",
+      "label": "Your essay",
+      "placeholder": "Write here in your own words.",
+      "hint": "What you write stays in the book, even when you close it. Nobody can read it until you hand it in.",
+      "missing": {
+        "one": "One more character",
+        "other": "{count} more characters"
+      },
+      "count": "{count} of {max} characters"
+    },
+    "done": {
+      "title": "What is done",
+      "remark": "The latest come first.",
+      "none": "You have not handed in any homework yet.",
+      "waits": "handed in",
+      "missed": "missed",
+      "excused": "excused",
+      "grade": "Grade",
+      "questions": "Questions",
+      "handedAt": "Handed in",
+      "gradedBy": "Graded by",
+      "points": "House points",
+      "teacherSays": "Remark",
+      "essay": "Your essay",
+      "waitsText": "Your essay is with the teacher.",
+      "missedText": "This homework is missing. In the report it counts like the worst grade.",
+      "excusedText": "You are excused. This homework does not count."
+    },
+    "works": {
+      "title": "Homework you have set",
+      "remark": "New essays are waiting for your grade.",
+      "none": "Nothing has been set here yet.",
+      "over": "Deadline passed",
+      "handed": "{handed} of {all}",
+      "toGrade": {
+        "one": "one essay to grade",
+        "other": "{count} essays to grade"
+      },
+      "question": "Your question: {question}",
+      "nobody": "Nobody in this year has opened the exercise book yet.",
+      "open": "not handed in yet",
+      "waits": "waiting for a grade",
+      "graded": "graded",
+      "missed": "missed",
+      "excused": "excused",
+      "detention": "has detention",
+      "withdraw": "Withdraw",
+      "withdrawTitle": "Withdraw this homework?",
+      "withdrawText": "It disappears from every exercise book of the year.",
+      "keep": "Leave it"
+    },
+    "sheet": {
+      "noEssay": "There is no essay here. The grade comes from the questions.",
+      "missed": "Nothing handed in.",
+      "answers": "Questions: {right} of {count} right",
+      "suggested": "The questions alone would give {grade}.",
+      "gradeTitle": "Your grade",
+      "grade": "Grade",
+      "remark": "Remark",
+      "remarkPlaceholder": "A sentence or two, if you like",
+      "save": "Enter grade",
+      "pickGrade": "Pick a grade first.",
+      "miss": "Do not accept",
+      "missTitle": "Do not accept this homework?",
+      "missText": "It then counts as missed.",
+      "missedTitle": "Missed",
+      "excusedTitle": "Excused",
+      "missedText": "You can excuse it or give detention.",
+      "excuse": "Excuse",
+      "detain": "Give detention",
+      "detainText": "Until you lift it, homework by {name} earns no house points.",
+      "reason": "Reason",
+      "detention": "Has detention: {reason}",
+      "lift": "Detention is over",
+      "remove": "Remove essay",
+      "removeText": "The text disappears from the exercise book. The text, the reason and your name stay on record for the team.",
+      "removeYes": "Remove",
+      "cancel": "Never mind"
+    },
+    "set": {
+      "title": "Set homework",
+      "subject": "Subject",
+      "class": "Year",
+      "due": "Due by",
+      "question": "A question for an essay, if you want one",
+      "questionPlaceholder": "For example: What would you do in their place?",
+      "questionHint": "Without a question of your own, the grade comes from the questions on the chapter.",
+      "noSchool": "There is no school year running right now. You can set homework again once lessons begin.",
+      "books": "Choose a book",
+      "booksRemark": "These are all the books that come with questions.",
+      "noBooks": "The library has no suitable book yet.",
+      "chapters": "Which chapter?",
+      "otherBook": "Another book",
+      "submit": "Set homework",
+      "kinds": {
+        "textbook": "Textbooks",
+        "history": "History and legends",
+        "reference": "Reference works",
+        "story": "Entertainment"
+      }
+    },
+    "preview": {
+      "teacher": "Professor Aldwin Thorne",
+      "remark": "Well observed. Next time, please include the counter-test as well.",
+      "question": "Describe a situation in which something from this chapter would have helped you.",
+      "essay": "Last week I stood in front of the greenhouse with a bucket of water and got no further because the door was stuck. Instead of staying calm I pulled and cursed.\n\nToday I would first look at what is holding the door. The chapter says to look first and act second, and that is exactly what I had forgotten.",
+      "reason": "Nothing handed in three times in a row",
+      "names": {
+        "n0": "Edda Marlow",
+        "n1": "Jasper Quill",
+        "n2": "Wilhelmina Ashdown",
+        "n3": "Tobias Fenwick",
+        "n4": "Rosalind Hargreave",
+        "n5": "Barnaby Locke"
+      }
+    }
+  }
+}

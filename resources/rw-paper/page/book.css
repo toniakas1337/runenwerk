@@ -1,0 +1,149 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.preview {
+  background: linear-gradient(#9fb6cf, #d9c7a6 46%, #5d6f4c 47%, #33402f);
+}
+
+.book-foot .button {
+  height: 3.8rem;
+}
+
+.toasts {
+  top: auto;
+  bottom: .6rem;
+}
+
+.page .input input,
+.slip .input input {
+  font: 400 2.3rem/1 var(--rw-ornate);
+}
+
+.page-head .input,
+.page-scroll > .input:first-child {
+  margin-top: 1.4rem;
+}
+
+.slip .input textarea {
+  height: 13rem;
+}
+
+.button.quiet.risky {
+  color: var(--rw-ember);
+}
+
+.page-band .page-actions {
+  margin-top: 0;
+}
+
+.page-head.still .page-title {
+  animation: none;
+}
+
+.bookmark.has-news span::after {
+  content: "";
+  position: absolute;
+  top: 1.9rem;
+  left: .5rem;
+  width: .9rem;
+  height: .9rem;
+  background: var(--rw-news);
+  transform: rotate(45deg);
+}
+
+.copy {
+  font: 400 2.15rem/1.42 var(--rw-ornate);
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+.copy p + p {
+  margin-top: .9rem;
+}
+
+.facts + .copy {
+  margin-top: 2.2rem;
+}
+
+.version-headline {
+  margin: .8rem 0 .6rem;
+  color: var(--rw-gold-light);
+  font: 400 2.4rem/1.2 var(--rw-ornate);
+  overflow-wrap: anywhere;
+}
+
+.remark-text {
+  margin-bottom: 2rem;
+  color: var(--rw-gold-light);
+  overflow-wrap: anywhere;
+}
+
+.short-form .button {
+  margin-top: 2rem;
+}
+
+.office-form + .office-form {
+  margin-top: 2.6rem;
+}
+
+.near-title {
+  margin-top: 2rem;
+}
+
+#office-forms:empty + #office-rules .page-sub {
+  margin-top: 0;
+}
+
+#office-rules p + p {
+  margin-top: 1rem;
+}
+
+#plan-list .line,
+#free-list .line {
+  gap: 1.6rem;
+}
+
+#team-list .line {
+  flex-wrap: wrap;
+  gap: .2rem 2.6rem;
+}
+
+#team-list .entry-words {
+  flex: 1 0 100%;
+}
+
+#plan-list {
+  counter-reset: place;
+}
+
+#plan-list .line::before {
+  counter-increment: place;
+  content: counter(place);
+  flex: none;
+  width: 2.6rem;
+  color: var(--rw-gold-light);
+  font: 400 2.8rem/1 var(--rw-ornate);
+}
+
+#plan-list .leaf-arrow {
+  flex: none;
+  width: 2.8rem;
+}
+
+#plan-list .leaf-arrow + .leaf-arrow {
+  margin-left: -1.4rem;
+}
+
+.leaf-arrow.up::before,
+.leaf-arrow.up:hover:enabled::before {
+  transform: translateY(.25rem) rotate(-45deg);
+}
+
+.leaf-arrow.down::before,
+.leaf-arrow.down:hover:enabled::before {
+  transform: translateY(-.25rem) rotate(135deg);
+}
+
+#plan-wait {
+  margin-bottom: 1rem;
+  color: var(--rw-gold-light);
+}

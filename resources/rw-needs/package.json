@@ -1,0 +1,20 @@
+{
+  "name": "rw-needs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Eating and drinking: hunger and thirst sink slowly, being well fed helps a little, shared meals in the Great Hall fill everything up, and nobody starves.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": ["client/main.js", "client/display.js", "page/index.html", "page/needs.css", "page/lists.css", "page/vessels.js", "page/needs.js", "page/preview.js", "page/kit/**"],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "needs": ["get", "feed"] },
+    "requires": ["characters", "meta", "db", "notify", "world"],
+    "optional": ["permissions", "inventory", "money", "downed", "display"]
+  }
+}

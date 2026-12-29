@@ -1,0 +1,24 @@
+{
+  "forbidden": "Dieser Befehl ist dem Team vorbehalten.",
+  "travel": {
+    "destinations": "Ziele: {destinations}",
+    "hint": "Oder direkt eine Kennung des Spiels, zum Beispiel /travel FT_HW_TrophyRoom",
+    "unknown": "Dieses Ziel kennt das Spiel nicht. /travel zeigt die Liste."
+  },
+  "role": {
+    "list": "Deine Teamrollen: {roles}",
+    "none": "Du hast keine Teamrolle."
+  },
+  "account": {
+    "id": "Deine Konto-Id: {id}",
+    "none": "Für dich liegt keine geprüfte Konto-Id vor."
+  },
+  "roles": {
+    "lead": "Projektleitung",
+    "administration": "Administration",
+    "moderation": "Moderation",
+    "support": "Support",
+    "gamemaster": "Spielleitung",
+    "development": "Entwicklung"
+  }
+}

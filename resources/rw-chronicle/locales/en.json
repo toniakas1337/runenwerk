@@ -1,0 +1,220 @@
+{
+  "title": "Chronicle",
+  "window": {
+    "name": "Chronicle",
+    "about": "What your character has been through so far."
+  },
+  "noCharacter": "Choose a character first, then we will open their chronicle.",
+  "notReady": "The ink is still wet. Try again in a moment.",
+  "tooFast": "Slowly, or the paper will tear.",
+  "failed": "That did not work. Please try again in a moment.",
+  "notes": {
+    "empty": "There is nothing on the line yet.",
+    "tooLong": "That will not fit on the line. {max} characters is the most it holds.",
+    "enough": "That is enough writing for today. There will be room again tomorrow.",
+    "written": "It is in your chronicle."
+  },
+  "reading": {
+    "tooFar": "You have to stand next to {name} for that.",
+    "gone": "There is nobody here any more whose chronicle you could read.",
+    "told": "{name} is leafing through your chronicle.",
+    "shown": "Others may read this entry now.",
+    "hidden": "Only you can see this entry now.",
+    "noEntry": "This entry no longer exists."
+  },
+  "staff": {
+    "forbidden": "Only the staff may remove entries.",
+    "removed": "The entry has been removed.",
+    "told": "The staff removed an entry from your chronicle."
+  },
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw",
+    "slytherin": "Slytherin"
+  },
+  "entries": {
+    "faded": "The ink has faded here.",
+    "note": "{text}",
+    "arrival": {
+      "first": "My first day here. The trunk is still packed, and I have already managed to get lost.",
+      "wand": "A wand chose me at Ollivanders today. At least he insists that is the way round it works."
+    },
+    "house": {
+      "sorted": "The Sorting Hat has decided: {house}.",
+      "sortedWish": "The Sorting Hat listened to me and called out {house}.",
+      "sortedOther": "The Sorting Hat had other ideas than I did: {house}. We shall see which of us was right.",
+      "moved": "I have moved from {previous} to {house}. The new dormitory smells different."
+    },
+    "prefect": {
+      "named": "I wear the prefect's badge now. Corridors go quiet when I turn up.",
+      "ended": "I have handed the prefect's badge back."
+    },
+    "job": {
+      "hired": "I have found work: {grade}.",
+      "promoted": "Promoted! As of today: {grade}.",
+      "lowered": "One step back. For now it is {grade} again.",
+      "left": "That is the end of this work: {job}.",
+      "firstPay": {
+        "one": "My first wages, one single Galleon. It is spent already.",
+        "other": "My first wages, {count} Galleons. In my head, half of it is spent."
+      }
+    },
+    "learned": {
+      "firstSpell": "The first spell I ever learned: {topic}. I must have cast it ten more times, just because I could.",
+      "spell": "{topic} is one of the spells I know now.",
+      "spellLesson": "{topic} finally worked in class today.",
+      "spellSelfStudy": "I taught myself {topic} at the study desk, without any help at all.",
+      "recipe": "A new recipe, now known by heart: {topic}.",
+      "knowledge": "Learned in {subject}, and hopefully not forgotten by supper: {topic}.",
+      "flight": "I can fly! Landing still needs some work."
+    },
+    "school": {
+      "promoted": "I passed! From now on I am in year {year}.",
+      "repeated": "It was not enough. Year {year} and I get another go at each other.",
+      "graduated": "I have graduated. It has not quite sunk in yet."
+    },
+    "duel": {
+      "first": {
+        "won": "My first duel, against {opponent}, and I won it.",
+        "lost": "My first duel. {opponent} was quicker, and my knee still hurts.",
+        "draw": "My first duel. {opponent} and I ended it in a draw."
+      },
+      "firstWin": "I won a duel for the first time, against {opponent} of all people.",
+      "won": "Won a duel against {opponent}."
+    },
+    "combat": {
+      "downed": "So there I lay. It was the first time everything went black.",
+      "downedBy": "{attacker} beat me. After that I remember nothing for a while.",
+      "won": "I beat {victim} in a fight, and nobody was minding the duelling rules."
+    },
+    "help": {
+      "ward": "Woke up in the hospital wing. The beds are softer than I expected.",
+      "received": "Somebody helped me back on my feet. I will not forget it.",
+      "receivedFrom": "{helper} helped me back on my feet. I will not forget it.",
+      "given": "I helped {patient} back up today. My hands were shaking the whole time."
+    },
+    "post": {
+      "letter": "My first letter by owl. The owl wanted a biscuit first, and then it would not leave.",
+      "howler": "My first Howler. Now everybody knows, and my ears are still ringing."
+    },
+    "potion": {
+      "first": "I bottled the first potion I ever brewed. The cauldron is still standing, and I still have my eyebrows."
+    },
+    "points": {
+      "first": {
+        "one": "My first house point for {house}. The note said: “{reason}”",
+        "other": "My first house points, {count} of them for {house}. The note said: “{reason}”"
+      },
+      "earned": {
+        "one": "One point for {house}: “{reason}”",
+        "other": "{count} points for {house}: “{reason}”"
+      },
+      "lost": {
+        "one": "That cost {house} a point: “{reason}”",
+        "other": "That cost {house} {count} points: “{reason}”"
+      }
+    }
+  },
+  "page": {
+    "title": "Chronicle",
+    "sections": { "label": "Sections", "own": "My own", "others": "Others" },
+    "contents": "Chapters",
+    "contentsAmount": { "one": "{count} entry", "other": "{count} entries" },
+    "close": "Close the book",
+    "hint": "Esc closes the chronicle",
+    "putAway": "Put away",
+    "belongs": "of {house} house",
+    "noHouse": "not sorted yet",
+    "chapterRemark": "Chapter {number}, {amount}",
+    "firstPage": "The first page",
+    "houses": {
+      "gryffindor": "Gryffindor",
+      "hufflepuff": "Hufflepuff",
+      "ravenclaw": "Ravenclaw",
+      "slytherin": "Slytherin"
+    },
+    "milestones": {
+      "title": "Up to today",
+      "year": "Year",
+      "school": "School",
+      "graduated": "graduated",
+      "spells": { "one": "Spell learned", "other": "Spells learned" },
+      "duels": { "one": "Duel", "other": "Duels" },
+      "won": "{duels}, {count} of them won",
+      "days": { "one": "Day in the castle", "other": "Days in the castle" }
+    },
+    "chapters": {
+      "none": "No chapter yet. The first one begins with the first entry.",
+      "all": "My time at Hogwarts",
+      "before": "Before school began",
+      "unnamed": "The castle's school year {number}",
+      "year1": "First year",
+      "year2": "Second year",
+      "year3": "Third year",
+      "year4": "Fourth year",
+      "year5": "Fifth year",
+      "year6": "Sixth year",
+      "year7": "Seventh year",
+      "graduated": "After graduation"
+    },
+    "nearby": {
+      "title": "Other chronicles",
+      "choose": "These people stand next to you. Whose chronicle would you like to read?",
+      "nobody": "Nobody is close enough right now. When somebody stands within {metres} metres of you, you can open their chronicle here.",
+      "shown": "Pick somebody on the left and we open their chronicle. You only get to read the entries that others may see.",
+      "waiting": "When somebody joins you, look around again. Their name then appears on the left.",
+      "again": "Look around again",
+      "back": "Pick somebody else"
+    },
+    "empty": {
+      "own": "Nothing here yet. Go out and get up to something, the rest will write itself.",
+      "other": "There is nothing here that others may read."
+    },
+    "entry": {
+      "private": "only for you",
+      "public": "Others may read this entry too.",
+      "secret": "Only you can see this entry.",
+      "hide": "Hide from others",
+      "show": "Let others read it",
+      "remove": "Remove entry",
+      "sure": "Remove this entry?",
+      "warning": "“{text}” disappears from the chronicle and cannot be brought back.",
+      "removeNow": "Remove",
+      "keep": "Keep"
+    },
+    "writing": {
+      "title": "What happened today?",
+      "new": "Write a line",
+      "write": "Write it down",
+      "share": "Others may read it",
+      "left": { "one": "One more line today", "other": "{count} more lines today" },
+      "free": { "one": "One character left", "other": "{count} characters left" },
+      "none": "That is enough writing for today."
+    },
+    "preview": {
+      "owner": "Wilhelmina Ashburner",
+      "other": "Barnaby Finch",
+      "third": "Ottilie Crowfield",
+      "long": "Constantine Theodosius of Evenglow-Silversmith",
+      "tooFar": "You have to stand next to Barnaby Finch for that.",
+      "entries": {
+        "e0": "My first day here. The trunk is still packed, and I have already managed to get lost.",
+        "e1": "A wand chose me at Ollivanders today. At least he insists that is the way round it works.",
+        "e2": "The Sorting Hat had other ideas than I did: Ravenclaw. We shall see which of us was right.",
+        "e3": "The first spell I ever learned: Revelio. I must have cast it ten more times, just because I could.",
+        "e4": "My first house points, 10 of them for Ravenclaw. The note said: “Put out the cauldron before it burned through”",
+        "e5": "My first duel. Barnaby Finch was quicker, and my knee still hurts.",
+        "e6": "Woke up in the hospital wing. The beds are softer than I expected.",
+        "e7": "I know where the house-elves hide the good cake. I am not writing down any more than that, in case somebody reads along.",
+        "e8": "I have found work: Helping hand.",
+        "e9": "My first wages, 12 Galleons. In my head, half of it is spent.",
+        "e10": "Wingardium Leviosa finally worked in class today.",
+        "e11": "I beat Barnaby Finch in a fight, and nobody was minding the duelling rules.",
+        "e12": "Butterbeer with Ottilie, then rain right down to the socks. It was a good day.",
+        "e13": "I wear the prefect's badge now. Corridors go quiet when I turn up.",
+        "e14": "I passed! From now on I am in year 2."
+      }
+    }
+  }
+}

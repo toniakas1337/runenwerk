@@ -1,0 +1,425 @@
+{
+  "title": "Gerüchteküche",
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "tooFast": "Nicht so hastig. Einen Moment noch.",
+  "notReady": "Hier tuschelt noch niemand. Versuch es gleich noch einmal.",
+  "noCharacter": "Wähle zuerst eine Figur.",
+  "noPlace": "Hier geht das gerade nicht.",
+  "suspended": "Du darfst im Moment nichts schreiben und nichts weitergeben. Bis wann das gilt, steht in deiner Gerüchteküche.",
+  "words": {
+    "link": "Internetadressen gehören nicht auf Papier. Nimm sie bitte raus.",
+    "blocked": "Da steht ein Wort drin, das wir hier nicht lesen wollen. Schreib es bitte anders.",
+    "empty": "Da steht noch nichts.",
+    "tooLong": "Das ist zu lang. Mehr als {max} Zeichen passen nicht."
+  },
+  "notes": {
+    "spot": "Gefalteter Zettel",
+    "spotDoor": "Zettel unter der Tür",
+    "spotText": "Lesen",
+    "full": {
+      "one": "Du kannst nur einen Zettel bei dir tragen.",
+      "other": "Du trägst schon {count} Zettel bei dir. Leg erst einen weg."
+    },
+    "tooManyToday": {
+      "one": "Mehr als einen Zettel am Tag schreibst du nicht. Morgen geht es weiter.",
+      "other": "Du hast heute schon {count} Zettel geschrieben. Morgen geht es weiter."
+    },
+    "written": "Der Zettel ist geschrieben und steckt in deiner Tasche.",
+    "notYours": "Den Zettel hast du nicht mehr.",
+    "crowded": "Hier liegen schon genug Zettel. Such dir einen anderen Platz.",
+    "atBoard": "Hier hängt ein Schwarzes Brett. Pinn deinen Zettel lieber dort an.",
+    "tooManyLying": {
+      "one": "Von dir liegt schon ein Zettel aus. Warte, bis ihn jemand findet.",
+      "other": "Von dir liegen schon {count} Zettel aus. Warte, bis jemand einen findet."
+    },
+    "underDoor": "Der Zettel ist unter der Tür durch.",
+    "laid": "Der Zettel liegt da. Jetzt schnell weg.",
+    "gone": "Der Zettel ist nicht mehr da.",
+    "left": "Du bist zu weit weg.",
+    "taken": "Du hast den Zettel eingesteckt.",
+    "torn": "Der Zettel ist nur noch Schnipsel.",
+    "reported": "Diesen Zettel hast du gemeldet. Das Team sieht ihn sich an.",
+    "waiting": {
+      "one": "In deiner Tasche steckt ein Zettel, den du noch nicht gelesen hast.",
+      "other": "In deiner Tasche stecken {count} Zettel, die du noch nicht gelesen hast."
+    }
+  },
+  "slip": {
+    "found": "In deiner Tasche steckt ein Zettel, der vorhin noch nicht da war.",
+    "gone": "Die Person steht nicht mehr neben dir.",
+    "tooManyToday": {
+      "one": "Du hast heute schon einen Zettel zugesteckt. Morgen geht es weiter.",
+      "other": "Du hast heute schon {count} Zettel zugesteckt. Morgen geht es weiter."
+    },
+    "tooManyToOne": "{name} hat heute schon genug Zettel von dir bekommen.",
+    "full": "{name} hat keinen Platz mehr für einen Zettel.",
+    "noticed": "{name} hat dir gerade einen Zettel in die Tasche geschoben. Du hast es gemerkt.",
+    "caught": "{name} hat den Zettel jetzt, dich dabei aber bemerkt.",
+    "done": "{name} hat den Zettel und nichts gemerkt."
+  },
+  "boards": {
+    "spot": "Schwarzes Brett ansehen",
+    "gone": "Dieses Brett gibt es nicht mehr.",
+    "badTitle": "Der Name braucht {min} bis {max} Zeichen.",
+    "tooMany": "Mehr als {max} Bretter sind nicht vorgesehen.",
+    "created": "Das Brett „{title}“ steht.",
+    "noModel": "Dieses Brett gehört zum Gebäude und lässt sich nicht drehen.",
+    "turned": "Das Brett ist gedreht.",
+    "removed": "Das Brett „{title}“ ist weg.",
+    "left": "Du stehst nicht mehr am Brett.",
+    "none": "Hier ist kein Schwarzes Brett."
+  },
+  "notices": {
+    "full": "Am Brett ist kein Platz mehr.",
+    "tooManyHere": {
+      "one": "An diesem Brett hängt schon ein Aushang von dir.",
+      "other": "An diesem Brett hängen schon {count} Aushänge von dir."
+    },
+    "tooManyToday": {
+      "one": "Du hast heute schon einen Aushang angepinnt. Morgen geht es weiter.",
+      "other": "Du hast heute schon {count} Aushänge angepinnt. Morgen geht es weiter."
+    },
+    "pinned": "Dein Aushang hängt.",
+    "gone": "Der Aushang hängt nicht mehr hier.",
+    "notYours": "Das ist nicht dein Aushang.",
+    "unpinned": "Du hast deinen Aushang abgenommen.",
+    "notWarden": "Abreißen dürfen das nur Lehrkräfte, Vertrauensschüler und der Hausmeister.",
+    "confiscated": "Du hast den Aushang abgerissen und eingesteckt.",
+    "tornOff": "Du hast den Aushang abgerissen und weggeworfen. Deine Tasche war voll."
+  },
+  "talk": {
+    "down": "Du bist gerade nicht in der Lage zu tratschen.",
+    "tooManyAlive": {
+      "one": "Von dir geht schon ein Gerücht um. Warte, bis es verstummt ist.",
+      "other": "Von dir gehen schon {count} Gerüchte um. Warte, bis eins verstummt ist."
+    },
+    "tooManyToday": {
+      "one": "Du hast heute schon ein Gerücht in die Welt gesetzt. Morgen geht es weiter.",
+      "other": "Du hast heute schon {count} Gerüchte in die Welt gesetzt. Morgen geht es weiter."
+    },
+    "started": "Du hast es fallen lassen. Wer hier stehen bleibt, schnappt es auf.",
+    "gone": "Darüber redet niemand mehr.",
+    "alreadyHere": "Hier wird schon darüber getuschelt. Erzähl es woanders.",
+    "toldEnough": "Du hast es oft genug erzählt. Jetzt sind andere dran.",
+    "tooManyTold": {
+      "one": "Du hast heute schon einmal getratscht. Morgen geht es weiter.",
+      "other": "Du hast heute schon {count}-mal getratscht. Morgen geht es weiter."
+    },
+    "told": "Du hast es weitererzählt. Wer hier stehen bleibt, schnappt es auf.",
+    "forgotten": "Schon vergessen.",
+    "heard": "„{text}“",
+    "heardTitle": "Getuschel"
+  },
+  "reports": {
+    "staff": "Jemand hat einen Zettel, einen Aushang oder ein Gerücht gemeldet.",
+    "staffOpen": {
+      "one": "In der Gerüchteküche ist ein Text gemeldet. Sieh ihn dir bitte an.",
+      "other": "In der Gerüchteküche sind {count} Texte gemeldet. Sieh sie dir bitte an."
+    },
+    "own": "Das hast du selbst geschrieben.",
+    "tooMany": "Du hast gerade schon viel gemeldet. Warte ein wenig oder wende dich ans Team.",
+    "already": "Das hast du schon gemeldet.",
+    "hidden": "Danke. Das haben jetzt mehrere gemeldet, bis zur Entscheidung sieht es niemand mehr.",
+    "sent": "Danke. Das Team sieht es sich an, du siehst es nicht mehr.",
+    "gone": "Das gibt es nicht mehr."
+  },
+  "staff": {
+    "badReason": "Schreib einen Grund dazu, 3 bis {max} Zeichen.",
+    "gone": "Hier gibt es nichts mehr zu entscheiden.",
+    "notAllowed": "Das darf nur das Team.",
+    "ownText": "Das betrifft dich selbst. Darum muss sich jemand anders aus dem Team kümmern.",
+    "alreadyGone": "Der Text ist schon aus dem Spiel.",
+    "removed": {
+      "one": "Der Text ist entfernt.",
+      "other": "{count} Texte sind entfernt."
+    },
+    "removedAndSuspended": {
+      "one": "Ein Text ist entfernt, die Schreibsperre gilt ab jetzt.",
+      "other": "{count} Texte sind entfernt, die Schreibsperre gilt ab jetzt."
+    },
+    "bannedFor": {
+      "one": "{count} Tag",
+      "other": "{count} Tage"
+    },
+    "released": "Der Text bleibt. Die Meldungen sind erledigt.",
+    "lifted": "Die Schreibsperre ist aufgehoben.",
+    "liftedNotice": "Du darfst wieder schreiben."
+  },
+  "removed": {
+    "note": "Wir haben einen Zettel von dir entfernt ({reason}).",
+    "notice": "Wir haben einen Aushang von dir entfernt ({reason}).",
+    "rumor": "Wir haben ein Gerücht von dir gestoppt ({reason}).",
+    "suspended": {
+      "one": "Du darfst einen Tag lang nichts schreiben und nichts weitergeben.",
+      "other": "Du darfst {count} Tage lang nichts schreiben und nichts weitergeben."
+    }
+  },
+  "chronicle": {
+    "firstRumor": "Das erste Gerücht in die Welt gesetzt. Zum Glück weiß niemand, woher es kommt.",
+    "famousRumor": "Ein eigenes Gerücht hat die ganze Schule erreicht."
+  },
+  "setup": {
+    "title": "Gerüchte",
+    "board": {
+      "name": "Schwarze Bretter",
+      "about": "Hier hängen Spieler ihre Zettel auf und lesen, was die anderen geschrieben haben.",
+      "missing": "Es gibt noch kein Schwarzes Brett, niemand kann etwas aushängen.",
+      "label": "Name am Brett",
+      "model": "Ein Brett aufstellen",
+      "bare": "ohne eigenes Brett"
+    },
+    "desk": {
+      "group": "Was Spieler schreiben und gründen",
+      "name": "Gerüchte und Schwarze Bretter",
+      "about": "Hier prüfst du Meldungen, entfernst Gerüchte und Aushänge und verwaltest die Schwarzen Bretter."
+    }
+  },
+  "page": {
+    "title": "Gerüchteküche",
+    "close": "Schließen",
+    "back": "Zurück",
+    "hint": "Esc schließt das Buch",
+    "hours": {
+      "one": "{count} Stunde",
+      "other": "{count} Stunden"
+    },
+    "days": {
+      "one": "{count} Tag",
+      "other": "{count} Tage"
+    },
+    "sections": {
+      "label": "Abschnitte",
+      "talk": "Gerede",
+      "notes": "Zettel",
+      "reports": "Meldungen",
+      "texts": "Alle Texte",
+      "bans": "Sperren",
+      "boards": "Bretter"
+    },
+    "talk": {
+      "title": "Was man so hört",
+      "intro": "Bleib in den Gängen stehen, dann schnappst du auf, was dort getuschelt wird.",
+      "none": "Dir ist noch nichts zu Ohren gekommen. Stell dich dorthin, wo viele zusammenstehen.",
+      "new": "Ein Gerücht in die Welt setzen",
+      "newHint": "Du lässt es dort fallen, wo du gerade stehst. {time} lang hören es alle, die da eine Weile stehen bleiben.",
+      "pickedUp": "{day} aufgeschnappt",
+      "fromYou": "{day} von dir",
+      "heard": "Hast du schon gehört?",
+      "own": "Dein Gerücht",
+      "heardAt": "Aufgeschnappt",
+      "startedAt": "Angefangen",
+      "state": "Gerade",
+      "spread": "Verbreitung",
+      "tell": "Hier weitererzählen",
+      "tellHint": "Danach wird hier {time} darüber getuschelt. Beim Weitererzählen gehen Wörter verloren.",
+      "tellsLeft": {
+        "one": "Du kannst es noch einmal erzählen.",
+        "other": "Du kannst es noch {count}-mal erzählen."
+      },
+      "toldEnough": "Du hast es oft genug erzählt. Jetzt sind andere dran.",
+      "forget": "Vergessen",
+      "forgetSure": "Dann steht es nicht mehr in deinem Buch, und du schnappst es auch nicht noch einmal auf.",
+      "forgetDo": "Ja, vergessen"
+    },
+    "freshness": {
+      "fresh": "noch ganz frisch",
+      "going": "macht die Runde",
+      "fading": "bald vergessen"
+    },
+    "spread": {
+      "nobody": "Bisher hat es niemand gehört.",
+      "few": "Ein paar wissen davon.",
+      "some": "Es spricht sich herum.",
+      "everybody": "Die halbe Schule redet davon."
+    },
+    "notes": {
+      "title": "Deine Zettel",
+      "intro": "Selbst geschrieben, gefunden oder heimlich zugesteckt bekommen.",
+      "none": "Du hast keine Zettel bei dir.",
+      "new": "Einen Zettel schreiben",
+      "newHint": "Der fertige Zettel steckt erst einmal in deiner Tasche.",
+      "folded": "Ein gefalteter Zettel",
+      "unread": "noch nicht gelesen",
+      "yours": "von dir, ohne Unterschrift",
+      "own": "Dein Zettel",
+      "found": "Auf dem Zettel steht",
+      "lay": "Hier hinlegen",
+      "layHint": "Hingelegt bleibt er {time} liegen, wenn ihn niemand mitnimmt. Für die Tür stell dich direkt davor.",
+      "door": "Unter der Tür durchschieben",
+      "slip": "Zustecken",
+      "slipHint": "Wem schiebst du den Zettel in die Tasche? Manchmal wird es bemerkt.",
+      "slipNobody": "Näher als {metres} Meter ist niemand bei dir.",
+      "lookAgain": "Noch einmal umsehen",
+      "tear": "Zerreißen",
+      "tearSure": "Danach kann ihn niemand mehr lesen, auch du nicht.",
+      "tearDo": "Ja, zerreißen"
+    },
+    "writing": {
+      "title": "Überschrift",
+      "hand": "Schrift",
+      "sign": "Mit deinem Namen unterschreiben",
+      "anonymous": "Für andere bleibst du unbekannt. Unser Team kann aber sehen, von wem es kommt.",
+      "signed": "Dein Name steht darunter, alle können ihn lesen.",
+      "no": {
+        "title": "Es fehlt noch eine Überschrift.",
+        "text": "Da steht noch nichts."
+      },
+      "note": {
+        "text": "Dein Text, noch {left} Zeichen",
+        "submit": "Zettel schreiben"
+      },
+      "notice": {
+        "text": "Dein Text, noch {left} Zeichen",
+        "submit": "Anpinnen"
+      },
+      "rumor": {
+        "text": "Was erzählst du? Noch {left} Zeichen",
+        "submit": "Fallen lassen"
+      }
+    },
+    "hands": {
+      "neat": "ordentlich",
+      "hasty": "hastig",
+      "block": "Druckschrift"
+    },
+    "sheet": {
+      "unsigned": "ohne Unterschrift"
+    },
+    "report": {
+      "do": "Melden",
+      "title": "Dem Team melden",
+      "text": "Melde Beleidigungen gegen Mitspieler und alles Sexuelle. Streit und Spott zwischen Figuren gehören zum Spiel.",
+      "reason": "Was stört dich daran?",
+      "short": "Schreib bitte ein paar Worte dazu.",
+      "send": "Melden"
+    },
+    "ban": {
+      "text": "Du darfst bis {until} Uhr nichts schreiben und nichts weitergeben. Lesen und zuhören kannst du weiterhin.",
+      "reason": "Grund: {reason}"
+    },
+    "board": {
+      "label": "Schwarzes Brett",
+      "count": {
+        "one": "Ein Aushang hängt hier.",
+        "other": "{count} Aushänge hängen hier."
+      },
+      "full": "Das Brett ist voll.",
+      "fullHint": "Hier ist kein Platz mehr. Warte, bis ein Aushang abgenommen wird.",
+      "none": "Das Brett ist leer. Mach du den Anfang.",
+      "choose": "Such dir einen Aushang aus, dann kannst du ihn hier ganz lesen.",
+      "write": "Etwas anpinnen",
+      "writeHint": "Dein Aushang bleibt {time} hängen.",
+      "scrap": "Hier hat jemand etwas abgerissen.",
+      "unpin": "Abnehmen",
+      "unpinSure": "Dein Aushang ist danach weg.",
+      "unpinDo": "Ja, abnehmen",
+      "confiscate": "Abreißen",
+      "confiscateSure": "Du nimmst den Aushang mit. Am Brett bleibt ein Papierfetzen hängen, alle sehen also, dass hier etwas war.",
+      "confiscateDo": "Ja, abreißen"
+    },
+    "found": {
+      "label": "Gefundener Zettel",
+      "lying": "Hier hat jemand einen Zettel liegen lassen.",
+      "door": "Unter der Tür schaut ein Zettel hervor.",
+      "take": "Einstecken",
+      "leave": "Liegen lassen"
+    },
+    "kinds": {
+      "note": "Zettel",
+      "notice": "Aushang",
+      "rumor": "Gerücht"
+    },
+    "kindsMany": {
+      "note": "Zettel",
+      "notice": "Aushänge",
+      "rumor": "Gerüchte"
+    },
+    "states": {
+      "carried": "steckt in einer Tasche",
+      "lying": "liegt aus",
+      "pinned": "hängt am Brett",
+      "talked": "geht um",
+      "gone": "nicht mehr im Spiel",
+      "removed": "vom Team entfernt",
+      "hidden": "verborgen, bis das Team entscheidet"
+    },
+    "trail": {
+      "write": "{who} hat den Zettel geschrieben",
+      "lay": "{who} hat ihn hingelegt",
+      "door": "{who} hat ihn unter einer Tür durchgeschoben",
+      "take": "{who} hat ihn aufgehoben",
+      "tear": "{who} hat ihn zerrissen",
+      "slip": "{who} hat ihn {other} zugesteckt",
+      "pin": "{who} hat den Aushang angepinnt",
+      "unpin": "{who} hat ihn wieder abgenommen",
+      "confiscate": "{who} hat ihn abgerissen",
+      "start": "{who} hat das Gerücht in die Welt gesetzt",
+      "tell": "{who} hat es weitererzählt",
+      "report": "{who} hat den Text gemeldet",
+      "remove": "{who} hat den Text entfernt",
+      "release": "{who} hat die Meldungen abgewiesen",
+      "suspend": "{who} hat {other} das Schreiben gesperrt"
+    },
+    "staff": {
+      "reports": "Meldungen",
+      "reportsIntro": "Die ältesten stehen oben.",
+      "noReports": "Keine offenen Meldungen.",
+      "reportCount": {
+        "one": "Eine Meldung",
+        "other": "{count} Meldungen"
+      },
+      "texts": "Alle Texte",
+      "search": "Text oder Figur",
+      "searchDo": "Suchen",
+      "allKinds": "Alles",
+      "noTexts": "Dazu gibt es nichts.",
+      "nothing": "Kein Text ausgewählt",
+      "choose": "Such dir links einen Text aus. Hier steht dann, von wem er kommt und was mit ihm passiert ist.",
+      "author": "Geschrieben von",
+      "account": "{name}, Konto {account}",
+      "signature": "Unterschrift",
+      "isSigned": "mit Namen",
+      "isAnonymous": "keine",
+      "state": "Zustand",
+      "written": "Zeit",
+      "place": "Ort",
+      "trail": "Verlauf",
+      "own": "Der Text ist von dir. Darum muss sich jemand anders aus dem Team kümmern.",
+      "remove": "Entfernen",
+      "removeText": "Der Text verschwindet sofort überall. Wer ihn geschrieben hat, bekommt deinen Grund zu lesen.",
+      "removeDo": "Entfernen",
+      "ban": "Schreibsperre",
+      "banNone": "keine",
+      "banDays": {
+        "one": "{count} Tag",
+        "other": "{count} Tage"
+      },
+      "takeAll": "Auch alles andere von diesem Konto",
+      "release": "Text behalten",
+      "releaseText": "Die Meldungen sind damit erledigt. War der Text verborgen, ist er wieder zu sehen.",
+      "releaseDo": "Behalten",
+      "bans": "Schreibsperren",
+      "bansHow": "So sperrst du jemanden",
+      "bansIntro": "Eine Sperre setzt du beim Entfernen eines Textes. Sie gilt für das ganze Konto. Wer gesperrt ist, kann lesen und zuhören, aber nichts schreiben, hinlegen, zustecken oder weitererzählen.",
+      "noBans": "Zurzeit ist niemand gesperrt.",
+      "until": "bis {until}",
+      "lift": "Sperre aufheben",
+      "liftText": "{name} kann danach sofort wieder schreiben.",
+      "liftDo": "Aufheben",
+      "boards": "Schwarze Bretter",
+      "noBoards": "Es gibt noch kein Schwarzes Brett.",
+      "boardNew": "Ein Brett aufstellen",
+      "boardNewIntro": "Es entsteht dort, wo du gerade stehst und hinschaust.",
+      "boardName": "Name",
+      "boardShort": "Der Name ist zu kurz.",
+      "boardModel": "Ein Brett aus Holz dazustellen",
+      "boardModelHint": "Schalte das aus, wenn an der Wand schon ein Brett hängt.",
+      "boardCreate": "Aufstellen",
+      "boardTurn": "Drehen",
+      "boardRemove": "Brett entfernen",
+      "boardRemoveSure": "„{title}“ verschwindet mit allen Aushängen, die daran hängen.",
+      "boardRemoveDo": "Entfernen",
+      "reason": "Grund"
+    }
+  }
+}

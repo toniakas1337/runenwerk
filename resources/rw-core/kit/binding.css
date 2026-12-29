@@ -1,0 +1,242 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.book > .halo::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 142rem;
+    height: 86rem;
+    margin: -43rem 0 0 -71rem;
+    box-shadow: 0 1.4rem 4rem 1.4rem rgb(0 0 0 / .62);
+}
+
+.binding {
+    position: absolute;
+    top: -2.4rem;
+    width: 75.4rem;
+    height: 94.8rem;
+    background: url("art/half-left.webp") 0 0 / 100% 100% no-repeat;
+}
+
+.binding.left {
+    left: -2.4rem;
+    transform-origin: 100% 50%;
+}
+
+.binding.right {
+    left: 73rem;
+    background-image: url("art/half-right.webp");
+    transform-origin: 0 50%;
+}
+
+.dial-hand {
+    position: absolute;
+    left: 1.2rem;
+    width: 7.4rem;
+    height: 7.4rem;
+    transform: rotate(calc(var(--from) + var(--opened, 0) * 60deg));
+    transition: transform 900ms var(--rw-spring);
+}
+
+.binding.right .dial-hand {
+    right: 1.2rem;
+    left: auto;
+}
+
+.dial-hand.high {
+    top: 1.2rem;
+}
+
+.dial-hand.low {
+    bottom: 1.2rem;
+}
+
+.dial-hand path {
+    fill: var(--rw-hand);
+    stroke: var(--rw-hand-line);
+    stroke-width: .7;
+}
+
+.dial-hand circle {
+    fill: var(--rw-hand-hub);
+    stroke: var(--rw-hand-hub-line);
+}
+
+.sky {
+    position: absolute;
+    top: 4.8rem;
+    left: 5.8rem;
+    width: 134.4rem;
+    height: 79.6rem;
+    overflow: hidden;
+    isolation: isolate;
+    pointer-events: none;
+}
+
+.sky-chart {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 160rem;
+    height: 160rem;
+    margin: -80rem 0 0 -80rem;
+    transform: rotate(calc(var(--opened, 0) * -24deg));
+    transition: transform 1100ms cubic-bezier(.35, .05, .2, 1);
+    will-change: transform;
+}
+
+.sky::before,
+.sky::after {
+    content: "";
+    position: absolute;
+    top: 4rem;
+    bottom: 1.6rem;
+    left: 2.9rem;
+    z-index: 1;
+    width: 58.6rem;
+    background: rgb(var(--rw-book-page-rgb) / .8);
+    box-shadow: 0 0 1.8rem 1.8rem rgb(var(--rw-book-page-rgb) / .8);
+}
+
+.sky::after {
+    left: 73.1rem;
+}
+
+.sky-lines {
+    fill: none;
+    stroke: var(--rw-sky-line);
+    stroke-width: 1;
+    opacity: .3;
+}
+
+.sky-figures {
+    fill: none;
+    stroke: var(--rw-sky-figure);
+    stroke-width: 1.2;
+    opacity: .42;
+}
+
+.sky-stars {
+    fill: var(--rw-sky-star);
+    opacity: .8;
+}
+
+.spine {
+    position: absolute;
+    top: 0;
+    left: 68rem;
+    width: 10rem;
+    height: 90rem;
+    background: url("art/spine.webp") 0 0 / 100% 100% no-repeat;
+    pointer-events: none;
+}
+
+.moon {
+    position: absolute;
+    top: 1.9rem;
+    left: 2.9rem;
+    width: 4.2rem;
+    height: 4.2rem;
+}
+
+.moon-dark {
+    fill: var(--rw-moon-dark);
+}
+
+.moon-lit {
+    fill: var(--rw-moon-lit);
+}
+
+.moon-seas {
+    fill: var(--rw-moon-seas);
+    opacity: .5;
+}
+
+.book-seal {
+    position: absolute;
+    top: 76.4rem;
+    left: 66rem;
+    z-index: 2;
+    width: 14rem;
+    height: 14rem;
+    background: url("art/seal-disc.webp") 0 0 / 100% 100% no-repeat;
+    pointer-events: none;
+}
+
+.seal-runes,
+.seal-face,
+.seal-comet {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.seal-runes {
+    background: url("art/seal-rete.webp") 0 0 / 100% 100% no-repeat;
+    transition: transform 900ms var(--rw-spring);
+}
+
+.seal-face {
+    background: url("art/seal-hub.webp") 50% 50% / 50% 50% no-repeat;
+}
+
+.seal-sign,
+.seal-comet path {
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.seal-sign {
+    stroke: var(--rw-seal-sign);
+    stroke-width: 2.6;
+}
+
+.seal-comet {
+    opacity: 0;
+}
+
+.seal-comet path {
+    stroke: #fff;
+    stroke-width: 3.4;
+}
+
+.book.busy .seal-comet {
+    opacity: 1;
+    animation: circle-seal 900ms linear infinite;
+}
+
+.book.refused .book-seal {
+    animation: shake 380ms ease-out;
+}
+
+.slim > .sky,
+.slim .dial-hand {
+    display: none;
+}
+
+.slim > .binding {
+    width: 37.4rem;
+    background-image: url("art/slim-left.webp");
+}
+
+.slim > .binding.right {
+    left: 35rem;
+    background-image: url("art/slim-right.webp");
+}
+
+
+.slim > .spine {
+    left: 30rem;
+}
+
+.slim > .book-seal {
+    left: 28rem;
+}
+
+@keyframes circle-seal {
+    to { transform: rotate(360deg); }
+}

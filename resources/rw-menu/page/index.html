@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/crests.css" />
+    <link rel="stylesheet" href="menu.css" />
+    <link rel="stylesheet" href="areas.css" />
+    <link rel="stylesheet" href="cup.css" />
+    <link rel="stylesheet" href="wheel.css" />
+    <link rel="stylesheet" href="emotes.css" />
+  </head>
+  <body>
+    <section class="stage" id="wheel" data-t-aria-label="wheel.label" hidden>
+      <div id="radial">
+        <div class="halo"></div>
+        <div id="clouds"></div>
+        <svg class="layer" id="ring" viewBox="-300 -300 600 600" aria-hidden="true"></svg>
+        <div class="layer" id="wheel-runes"><svg viewBox="-300 -300 600 600" aria-hidden="true"></svg></div>
+        <svg class="layer resting" id="needle" viewBox="-300 -300 600 600" aria-hidden="true"></svg>
+        <div id="hub">
+          <svg id="hub-rune" viewBox="-2 -2 20 26" aria-hidden="true"><path d="" /></svg>
+          <p id="hub-text"></p>
+        </div>
+        <div id="fans"></div>
+        <p class="ornate" id="wheel-notice" hidden></p>
+        <p id="wheel-hint" data-t="wheel.hint"></p>
+      </div>
+    </section>
+
+    <main class="stage" id="hall" data-t-aria-label="menu.label" hidden>
+      <div id="device">
+        <div class="halo"></div>
+        <div class="ink"></div>
+        <div class="layer" id="rete"><svg viewBox="-430 -430 860 860" aria-hidden="true"></svg></div>
+        <svg class="layer" id="limb" viewBox="-430 -430 860 860" aria-hidden="true"></svg>
+        <div class="layer" id="rune-ring"><svg viewBox="-430 -430 860 860" aria-hidden="true"></svg></div>
+        <svg class="layer" id="pointer" viewBox="-430 -430 860 860" aria-hidden="true"></svg>
+        <div class="flare"></div>
+
+        <div id="lens">
+          <section class="area" data-area="character" data-rune="5" data-t-aria-label="areas.character">
+            <header id="character">
+              <span id="character-crest"></span>
+              <h1 id="character-name"></h1>
+              <p id="character-house"></p>
+            </header>
+            <div class="leaves" id="character-data"></div>
+          </section>
+
+          <section class="area" data-area="bank" data-rune="10" data-t-aria-label="areas.bank">
+            <div class="part" id="treasure">
+              <svg id="coin" viewBox="-40 -40 80 80" aria-hidden="true">
+                <circle class="coin-edge" r="31" />
+                <circle class="coin-face" r="27" />
+                <circle class="coin-ring" r="21" />
+                <path class="coin-rune" transform="translate(-9.6 -13.2) scale(1.2)" d="M8 1V7M8 15V21M3 11L8 6L13 11L8 16Z" />
+                <path class="coin-gleam" d="M-19 -13A23 23 0 0 1 2 -23" />
+              </svg>
+              <p id="balance"></p>
+              <p id="balance-text"></p>
+            </div>
+            <p class="part" id="account-row"><span class="caption" data-t="bank.accountNumber"></span><strong class="engraved" id="account-number"></strong></p>
+            <p class="sentence part" id="bank-note" data-t="bank.note"></p>
+          </section>
+
+          <section class="area" data-area="cup" data-rune="11" data-t-aria-label="areas.cup">
+            <div id="cup"></div>
+            <p class="sentence part" id="cup-note" data-t="cup.note"></p>
+          </section>
+
+          <section class="area" data-area="hud" data-rune="3" data-t-aria-label="areas.hud">
+            <p class="sentence part" id="hud-note" data-t="hud.note"></p>
+            <div class="part" id="switches"></div>
+            <div class="part" id="voice">
+              <h2 class="ornate" data-t="voice.title"></h2>
+              <div id="voice-tiers" role="radiogroup" data-t-aria-label="voice.title"></div>
+            </div>
+            <p class="sentence part" id="voice-note" data-t="voice.note"></p>
+          </section>
+
+          <section class="area" data-area="keys" data-rune="4" data-t-aria-label="areas.keys">
+            <div class="leaves" id="keys">
+              <p class="sentence" id="keys-note" data-t="keys.note"></p>
+            </div>
+          </section>
+        </div>
+
+        <section id="emotes" data-t-aria-label="emotes.label">
+          <h1 class="part" data-t="emotes.label"></h1>
+          <label class="input part" id="emote-field"><input id="emote-search" maxlength="32" autocomplete="off" spellcheck="false" data-t-placeholder="emotes.search" data-t-aria-label="emotes.search" /></label>
+          <div class="leaves" id="emote-list"></div>
+          <p class="sentence" id="emote-empty" hidden></p>
+          <button class="button part" id="emote-stop" type="button" data-t="emotes.stop"></button>
+        </section>
+        <nav id="emote-places" data-t-aria-label="emotes.favorites"></nav>
+
+        <nav id="stations" data-t-aria-label="menu.areas"></nav>
+
+        <footer id="foot">
+          <span class="caption" id="shortcuts-label" data-t="shortcuts.label"></span>
+          <nav id="shortcuts" data-t-aria-label="shortcuts.label"></nav>
+          <p id="emote-hint" data-t="emotes.hint"></p>
+          <button class="button quiet" id="close" type="button"></button>
+        </footer>
+      </div>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/crests.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="hourglass.js"></script>
+    <script src="device.js"></script>
+    <script src="wheel.js"></script>
+    <script src="emotes.js"></script>
+    <script src="menu.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

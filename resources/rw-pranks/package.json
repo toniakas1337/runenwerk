@@ -1,0 +1,33 @@
+{
+  "name": "rw-pranks",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The prank kit: dungbombs, jinxed corridors and enchanted boxes, with a reputation to earn and a detention for whoever gets caught.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "client/display.js",
+      "page/index.html",
+      "page/pranks.css",
+      "page/duty.css",
+      "page/fuse.js",
+      "page/polish.js",
+      "page/book.js",
+      "page/places.js",
+      "page/pranks.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters", "groups", "db", "notify", "world"],
+    "optional": ["inventory", "money", "permissions", "admin", "house", "housepoints", "jobs", "school", "downed", "chronicle", "display"]
+  }
+}

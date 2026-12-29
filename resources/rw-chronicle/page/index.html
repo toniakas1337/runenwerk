@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/crests.css" />
+    <link rel="stylesheet" href="kit/book.css" />
+    <link rel="stylesheet" href="chronicle.css" />
+    <link rel="stylesheet" href="entries.css" />
+  </head>
+  <body>
+    <main class="stage" id="desk" data-t-aria-label="title" hidden>
+      <div class="book" id="book">
+        <section class="spread" data-spread="journal" data-t-aria-label="title">
+          <div class="page">
+            <header class="page-head" id="person">
+              <div>
+                <h2 class="page-title" id="owner"></h2>
+                <p class="remark" id="belongs"></p>
+              </div>
+              <div id="emblem"></div>
+            </header>
+            <h3 class="page-sub" data-t="contents"></h3>
+            <p class="page-empty" id="no-chapters" data-t="chapters.none"></p>
+            <nav class="page-scroll fills" id="chapters" data-t-aria-label="contents"></nav>
+            <div class="page-band">
+              <h3 class="page-sub" data-t="milestones.title"></h3>
+              <ul id="milestones"></ul>
+            </div>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" id="chapter"></h2>
+              <p class="remark" id="chapter-remark"></p>
+            </header>
+            <ol class="page-scroll fills" id="entries"></ol>
+            <div class="blank" id="empty"></div>
+            <div class="page-band" id="writing-band">
+              <button class="button" id="write-line" type="button" data-key="write-line" data-t="writing.new"></button>
+              <p class="remark" id="lines-left"></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="nearby" data-t-aria-label="sections.others" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="nearby.title"></h2>
+              <p class="remark" id="nearby-hint"></p>
+            </header>
+            <div class="page-scroll" id="people"></div>
+            <div class="page-actions">
+              <button class="button quiet" id="look-again" type="button" data-t="nearby.again"></button>
+            </div>
+          </div>
+          <div class="page blank" id="nearby-blank"></div>
+        </section>
+
+        <header class="book-foot">
+          <h1 class="ornate" data-t="title"></h1>
+          <button class="button quiet" id="others" type="button" data-t="nearby.back"></button>
+        </header>
+        <footer class="book-foot">
+          <p data-t="hint"></p>
+          <button class="button quiet" id="close" type="button" data-t="close"></button>
+        </footer>
+      </div>
+
+      <div id="drawer" hidden>
+        <form id="writing" autocomplete="off">
+          <label class="input wide"><textarea id="line" spellcheck="false" data-t-aria-label="writing.title"></textarea></label>
+          <p class="remark" id="characters-free"></p>
+          <div id="sharing"></div>
+          <div class="page-actions">
+            <button class="button" id="write" type="submit" data-t="writing.write"></button>
+            <button class="button quiet" id="put-away" type="button" data-t="putAway"></button>
+          </div>
+        </form>
+      </div>
+    </main>
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/crests.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="kit/pages.js"></script>
+    <script src="kit/book.js"></script>
+    <script src="binding.js"></script>
+    <script src="person.js"></script>
+    <script src="entries.js"></script>
+    <script src="writing.js"></script>
+    <script src="chronicle.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

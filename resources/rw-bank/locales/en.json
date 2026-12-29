@@ -1,0 +1,157 @@
+{
+  "spot": {
+    "name": "Bank counter",
+    "text": "Deposit, withdraw, transfer"
+  },
+  "marker": {
+    "name": "Bank"
+  },
+  "counter": {
+    "noCharacter": "Choose a character first.",
+    "onlyAtCounter": "You can only reach the bank at a bank counter.",
+    "left": "You are no longer at the bank counter.",
+    "failedLog": "That did not work. The details are in the server log.",
+    "reopen": "{message} Please open the counter again.",
+    "tooFast": "Not so fast. Try again in a moment.",
+    "busy": "One moment, your last transaction is still running.",
+    "noAccess": "You have no access to this account right now.",
+    "noAccount": "This account does not exist.",
+    "ownAccount": "That is your own account.",
+    "closedAccount": "Nothing can be transferred to this account right now.",
+    "accountOf": "{name}'s account",
+    "deposited": {
+      "one": "You deposited {count} galleon.",
+      "other": "You deposited {count} galleons."
+    },
+    "withdrawn": {
+      "one": "You withdrew {count} galleon.",
+      "other": "You withdrew {count} galleons."
+    },
+    "transferred": {
+      "one": "You transferred {count} galleon to {recipient}.",
+      "other": "You transferred {count} galleons to {recipient}."
+    },
+    "received": {
+      "one": "{name} transferred {count} galleon to you.",
+      "other": "{name} transferred {count} galleons to you."
+    }
+  },
+  "history": {
+    "deposit": "Deposited",
+    "withdraw": "Withdrawn",
+    "transferIn": "Transfer received",
+    "transferInMemo": "Transfer received: {memo}",
+    "transferOut": "Transferred",
+    "transferOutMemo": "Transferred: {memo}",
+    "credit": "Credit",
+    "debit": "Debit"
+  },
+  "memos": {
+    "shopPurchase": "Purchase",
+    "shopSale": "Sale"
+  },
+  "staff": {
+    "notAllowed": "You can only reach the bank at the counter. There /bank alone is enough.",
+    "usage": "This is how it works: /bank set <name>, /bank remove <name>, /bank list. The name may contain spaces and umlauts.",
+    "noArea": "The game does not know your area right now. Try again in a moment.",
+    "limit": "More than {limit} bank counters are not possible. Remove one first with /bank remove <name>.",
+    "saved": "Bank counter {name} saved. It works from now on.",
+    "unknown": "There is no bank counter {name}. /bank list shows the names.",
+    "removed": "Bank counter {name} removed.",
+    "none": "There is no bank counter yet. Stand at the spot and type /bank set <name>."
+  },
+  "allowance": {
+    "memo": "Pocket money",
+    "paid": {
+      "one": "An owl brings your pocket money: {count} galleon is now in your account.",
+      "other": "An owl brings your pocket money: {count} galleons are now in your account."
+    }
+  },
+  "preview": {
+    "memos": {
+      "ingredients": "Potion ingredients",
+      "shop": "Down payment for the shop in Diagon Alley, first of three instalments",
+      "cauldrons": "Proceeds from selling the cauldrons to the apothecary in the village",
+      "bet": "Bet on the House Cup"
+    }
+  },
+  "setup": {
+    "title": "Bank",
+    "counter": {
+      "name": "Bank counters",
+      "about": "Players reach their account here. The goblin faces the way you are facing.",
+      "missing": "There is no bank counter yet, nobody can reach their account.",
+      "label": "Name for the list",
+      "hint": "Only the staff see this name. If it is already in the list, the counter moves here.",
+      "badName": "The name may contain letters, digits, spaces and hyphens, 24 characters at most."
+    }
+  },
+  "page": {
+    "title": "Bank counter",
+    "amount": "Amount",
+    "close": "Close",
+    "coins": {
+      "one": "{amount} galleon",
+      "other": "{amount} galleons"
+    },
+    "balance": {
+      "caption": {
+        "one": "galleon in your account",
+        "other": "galleons in your account"
+      }
+    },
+    "cash": {
+      "label": "In your pouch",
+      "caption": {
+        "one": "galleon",
+        "other": "galleons"
+      }
+    },
+    "number": {
+      "label": "Account number"
+    },
+    "tabs": {
+      "label": "At the counter",
+      "deposit": "Deposit",
+      "withdraw": "Withdraw",
+      "transfer": "Transfer",
+      "history": "History"
+    },
+    "deposit": {
+      "hint": "Enter how many galleons should go from your pouch into your account.",
+      "all": "Everything in the pouch",
+      "submit": "Deposit"
+    },
+    "withdraw": {
+      "hint": "Enter how many galleons you take from your account into your pouch.",
+      "all": "Everything in the account",
+      "submit": "Withdraw"
+    },
+    "transfer": {
+      "hint": "Transfers go from account to account. You need the recipient's account number.",
+      "number": "Account number",
+      "memo": "What for",
+      "next": "Continue"
+    },
+    "confirm": {
+      "text": "Transfer {coins} to {recipient} {number}?",
+      "number": "({number})",
+      "memo": "What for: {memo}",
+      "back": "Back",
+      "submit": "Transfer"
+    },
+    "entries": {
+      "empty": "Nothing has moved in this account yet."
+    },
+    "footer": {
+      "hint": "Pass on your account number when somebody wants to transfer something to you."
+    },
+    "errors": {
+      "amountMissing": "Enter a whole amount of at least 1 galleon.",
+      "insufficient": "There is not that much in your account.",
+      "insufficientCash": "You do not have that many galleons in your pouch.",
+      "notANumber": "That is not an account number. It starts with HMP-, for example HMP-0000002K.",
+      "failed": "That did not work. Try again in a moment."
+    }
+  }
+}

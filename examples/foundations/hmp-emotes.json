@@ -1,0 +1,13 @@
+{
+  "aliases": {
+    "wave": {
+      "path": "/Game/Pawn/Student/Abilities/PartialBody/Waving/ABL_Waving.ABL_Waving_C",
+      "kind": "ability",
+      "channel": "PartialBody"
+    },
+    "bow": "/Game/Animation/Human/Stations/Paintings/Missions/PortraitInAPickle/HU_PAINT_Pratt_DramaticBow_anm.HU_PAINT_Pratt_DramaticBow_anm",
+    "clap": "/Game/Animation/Human/Stations/Standing/HUF_STN_STND_FS_Cheering_Low_Clap_v01_anm.HUF_STN_STND_FS_Cheering_Low_Clap_v01_anm",
+    "laugh": "/Game/Animation/Human/Stations/Standing/Stu_STN_Stnd_Laugh_v01_anm.Stu_STN_Stnd_Laugh_v01_anm",
+    "sit": "/Game/Animation/Human/PhotoMode/Hu_PhotoMode_Sit1_01_pose_anm.Hu_PhotoMode_Sit1_01_pose_anm"
+  }
+}

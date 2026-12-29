@@ -1,0 +1,252 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#houses {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.house {
+  position: absolute;
+  left: calc(50% + var(--x) * .1rem);
+  top: calc(50% + var(--y) * .1rem);
+  width: 17rem;
+  height: 17rem;
+  margin: -8.5rem 0 0 -8.5rem;
+  border-radius: 50%;
+  pointer-events: auto;
+  transition: box-shadow 260ms ease-out;
+}
+
+.house:disabled {
+  cursor: default;
+}
+
+.setting {
+  position: absolute;
+  top: -2.5rem;
+  left: -2.5rem;
+  width: 22rem;
+  height: 22rem;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.setting .base {
+  fill: var(--rw-ground);
+  stroke: var(--rw-gold);
+  stroke-width: 1.4;
+  transition: stroke 220ms;
+}
+
+.setting .glow {
+  fill: var(--rw-house);
+  opacity: .1;
+  transition: opacity 320ms;
+}
+
+.setting .circlet {
+  fill: none;
+  stroke: var(--rw-gold-deep);
+  stroke-width: 1;
+  stroke-dasharray: 2 4.05;
+  transition: transform 700ms var(--rw-soft), stroke 220ms;
+}
+
+.setting .rays {
+  fill: none;
+  stroke: var(--rw-gold-light);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  opacity: 0;
+  transform: scale(.82) rotate(-20deg);
+  transition: opacity 260ms, transform 520ms var(--rw-spring);
+}
+
+.setting .moon {
+  fill: none;
+  stroke: var(--rw-paper);
+  stroke-width: 1.6;
+  stroke-dasharray: 9.9 5;
+  opacity: 0;
+  transform: scale(.9);
+  transition: opacity 260ms, transform 420ms var(--rw-spring);
+}
+
+.house .crest {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8.6rem;
+  height: 10.32rem;
+  margin: -4.9rem 0 0 -4.3rem;
+  transition: transform 320ms var(--rw-spring), opacity 400ms;
+}
+
+.house:hover:enabled .circlet {
+  stroke: var(--rw-gold);
+  transform: rotate(60deg);
+}
+
+.house:hover:enabled .glow {
+  opacity: .24;
+}
+
+.house:hover:enabled .crest {
+  transform: scale(1.06);
+}
+
+.house[data-role="wish"],
+.house.chosen {
+  box-shadow: 0 0 3.4rem rgb(var(--rw-house-rgb) / .6), 0 0 .9rem rgb(var(--rw-gold-rgb) / .5);
+}
+
+.house[data-role="wish"] .base,
+.house.chosen .base {
+  stroke: var(--rw-gleam);
+  stroke-width: 2.4;
+}
+
+.house[data-role="wish"] .glow,
+.house.chosen .glow {
+  opacity: .36;
+}
+
+.house[data-role="wish"] .rays,
+.house.chosen .rays {
+  opacity: 1;
+  transform: none;
+}
+
+.house[data-role="wish"] .crest,
+.house.chosen .crest {
+  transform: scale(1.1);
+}
+
+.house[data-role="alternative"] .base {
+  stroke: var(--rw-paper);
+}
+
+.house[data-role="alternative"] .glow {
+  opacity: .2;
+}
+
+.house[data-role="alternative"] .moon {
+  opacity: .9;
+  transform: none;
+}
+
+.sign {
+  position: absolute;
+  top: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 22rem;
+  height: 13rem;
+  margin-top: -6.5rem;
+  text-align: left;
+  text-shadow: 0 0 .9rem #000, 0 .1rem .3rem #000;
+  transition: opacity 400ms;
+}
+
+.house.right .sign {
+  left: calc(100% + 3.4rem);
+}
+
+.house.left .sign {
+  right: calc(100% + 3.4rem);
+  align-items: flex-end;
+  text-align: right;
+}
+
+.sign strong {
+  color: var(--rw-house-light);
+  font: 600 2.9rem/1.15 var(--rw-engraved);
+  letter-spacing: .05em;
+}
+
+.motto {
+  color: var(--rw-paper-muted);
+  line-height: 1.25;
+}
+
+.rank {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  height: 2.8rem;
+  margin-top: .7rem;
+  color: var(--rw-paper);
+  font: 600 var(--rw-small) / 1 var(--rw-engraved);
+  letter-spacing: .1em;
+}
+
+.rank:empty {
+  visibility: hidden;
+}
+
+.rank::before {
+  content: "";
+  flex: none;
+  width: 1.3rem;
+  height: 1.3rem;
+  border: var(--rw-hairline) dashed var(--rw-paper);
+  border-radius: 50%;
+}
+
+[data-role="wish"] .rank {
+  color: var(--rw-gold-light);
+}
+
+[data-role="wish"] .rank::before {
+  width: 2.6rem;
+  height: 2.6rem;
+  border: 0;
+  border-radius: 0;
+  background:
+    radial-gradient(circle, var(--rw-glint) 0, var(--rw-gold-light) 15%, rgb(var(--rw-gold-rgb) / 0) 32%),
+    linear-gradient(90deg, transparent, rgb(var(--rw-gold-rgb) / .85), transparent) no-repeat 50% / 100% var(--rw-hairline),
+    linear-gradient(transparent, rgb(var(--rw-gold-rgb) / .85), transparent) no-repeat 50% / var(--rw-hairline) 100%;
+}
+
+.house:disabled > .crest,
+.house:disabled > .sign {
+  opacity: .5;
+}
+
+[data-state="result"] .house:not(.chosen) > .crest,
+[data-state="result"] .house:not(.chosen) > .sign {
+  opacity: .26;
+}
+
+.house.chosen > .crest,
+.house.chosen > .sign {
+  opacity: 1;
+}
+
+.house:disabled:not(.chosen) {
+  box-shadow: none;
+}
+
+.house:disabled:not(.chosen) .base {
+  stroke: var(--rw-gold-deep);
+  stroke-width: 1.4;
+}
+
+.house[data-role="wish"]:disabled:not(.chosen) .rays,
+.house[data-role="alternative"]:disabled:not(.chosen) .moon {
+  opacity: .35;
+}
+
+#device.open .house {
+  animation: set-in 460ms var(--rw-spring) backwards;
+  animation-delay: calc(140ms + var(--n) * 70ms);
+}
+
+@keyframes set-in {
+  from { transform: scale(.2); opacity: 0; }
+}

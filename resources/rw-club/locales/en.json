@@ -1,0 +1,253 @@
+{
+  "title": "Duelling club",
+  "failed": "That did not work. Please try again in a moment.",
+  "notReady": "The duelling club is almost ready. Please try again in a moment.",
+  "noCharacter": "Choose a character first.",
+  "tooFast": "One moment, that was too fast for us.",
+  "duel": {
+    "counted": "The duel counts for the ranking: {change}. You are now at {rating}.",
+    "early": "The duel does not count for the ranking, because one of you gave up within the first {seconds} seconds.",
+    "pair": "The duel does not count for the ranking. The two of you have already used your {count} rated duels for today."
+  },
+  "rounds": {
+    "number": "Round {number}",
+    "quarterfinal": "Quarter-final",
+    "semifinal": "Semi-final",
+    "final": "Final"
+  },
+  "bout": {
+    "called": "{round}: {a} against {b}.",
+    "yourTurn": {
+      "one": "It is your turn, your opponent is {opponent}. You have {count} minute left for your duel. One of you challenges the other in the radial menu.",
+      "other": "It is your turn, your opponent is {opponent}. You have {count} minutes left for your duel. One of you challenges the other in the radial menu."
+    },
+    "again": "A draw. {a} and {b} duel each other once more.",
+    "lateTime": "{a} and {b} did not finish their duel in time. Decide in the duelling club who goes on. Otherwise both are out.",
+    "lateDraws": "{a} and {b} keep ending in a draw. Decide in the duelling club who goes on. Otherwise we draw lots.",
+    "lateCrowd": "The leader of the evening now decides about {a} against {b}.",
+    "gone": "This pairing is already decided.",
+    "ownBout": "You cannot decide your own duel.",
+    "result": {
+      "win": "{winner} beats {loser} and goes on.",
+      "forfeit": "{loser} gives up, {winner} goes on.",
+      "walkover": "{loser} is no longer taking part, {winner} goes on without a duel.",
+      "bye": "{winner} has a bye and goes on.",
+      "decided": "The leader has decided: {winner} goes on.",
+      "lot": "The lot has decided: {winner} goes on.",
+      "timeout": "{a} and {b} did not duel and are both out.",
+      "void": "{a} and {b} are both out.",
+      "alone": "{name} is no longer taking part."
+    }
+  },
+  "evening": {
+    "forbidden": "Club evenings are led by teachers and game masters.",
+    "alreadyOpen": "A club evening is already running.",
+    "title": "Give the evening a name of {min} to {max} characters.",
+    "noPlace": "The game does not know where you are right now. Please try again in a moment.",
+    "isOpen": "The evening is open. Anyone nearby can sign up now.",
+    "opened": "{leader} opens an evening at the duelling club: {title}. If you want to take part, come over and sign up.",
+    "noSignup": "Nobody can sign up right now.",
+    "alreadySigned": "You are already on the list.",
+    "leaderSigns": "You lead the evening, so you cannot take part yourself.",
+    "tooFar": "You are too far away. You can only sign up on site.",
+    "full": "The list is full.",
+    "signed": "You are on the list.",
+    "notSigned": "You are not taking part, or no longer.",
+    "withdrawn": "You are no longer taking part.",
+    "tooFew": "At least {min} from the list have to be here, right now there are {count}.",
+    "nothing": "There is no club evening right now.",
+    "drawn": {
+      "one": "{title}: the pairings are drawn, {count} character takes part.",
+      "other": "{title}: the pairings are drawn, {count} characters take part."
+    },
+    "won": "{winner} wins the tournament at the duelling club: {title}.",
+    "youWon": "You have won the tournament: {title}.",
+    "noWinner": "The tournament at the duelling club ends without a winner: {title}.",
+    "cancelled": "The club evening is cancelled: {title}.",
+    "lapsed": "The club evening is cancelled, because the pairings were not drawn in time: {title}.",
+    "stale": "The tournament was interrupted for too long and is over: {title}.",
+    "goesOn": "The tournament is still running and you are still in it: {title}."
+  },
+  "rewards": {
+    "reason": "Tournament won at the duelling club: {title}"
+  },
+  "chronicle": {
+    "firstTournament": "Took part in a tournament of the duelling club for the first time: {title}.",
+    "wonTournament": "Won a tournament of the duelling club: {title}."
+  },
+  "page": {
+    "title": "Duelling club",
+    "close": "Close",
+    "unknown": "Unknown",
+    "member": "{name}, {house}",
+    "keep": "No, go back",
+    "hint": "Esc closes the duelling club",
+    "ways": {
+      "board": "Ranking",
+      "evening": "Club evening"
+    },
+    "season": {
+      "older": "Earlier season",
+      "newer": "Later season",
+      "school": "School year {number}",
+      "schoolBefore": "Before the first school year",
+      "weeks": "Season {number}",
+      "weeksBefore": "Before the first season",
+      "line": "{name}, {span}",
+      "until": "runs until {date}",
+      "ended": "ended on {date}"
+    },
+    "board": {
+      "empty": {
+        "one": "Nobody is on the ranking yet. After {count} rated duel you get your place here.",
+        "other": "Nobody is on the ranking yet. After {count} rated duels you get your place here."
+      },
+      "place": "Place",
+      "name": "Name",
+      "house": "House",
+      "rating": "Rating",
+      "duelsShort": "Duels",
+      "you": "You",
+      "noHouse": "no house",
+      "standing": "{house}, {place}",
+      "ownPlace": "place {place}",
+      "noPlace": "no place yet",
+      "noDuels": "No rated duel in this season yet.",
+      "wins": {
+        "one": "{count} win",
+        "other": "{count} wins"
+      },
+      "losses": {
+        "one": "{count} loss",
+        "other": "{count} losses"
+      },
+      "draws": {
+        "one": "{count} draw",
+        "other": "{count} draws"
+      },
+      "gap": "Distance",
+      "above": {
+        "one": "{count} point above you",
+        "other": "{count} points above you"
+      },
+      "below": {
+        "one": "{count} point below you",
+        "other": "{count} points below you"
+      },
+      "level": "level with you",
+      "toPlace": "To place {place}",
+      "points": {
+        "one": "{count} point",
+        "other": "{count} points"
+      },
+      "houses": "The houses compared",
+      "missing": {
+        "one": "You need {count} more rated duel for a place.",
+        "other": "You need {count} more rated duels for a place."
+      },
+      "rule": "Beating someone stronger brings more. Against the same character at most {count} duels count per day.",
+      "members": {
+        "one": "{count} on the list",
+        "other": "{count} on the list"
+      },
+      "housesHint": "Average of the best {count} of each house. Free places count as {start}."
+    },
+    "houses": {
+      "gryffindor": "Gryffindor",
+      "hufflepuff": "Hufflepuff",
+      "ravenclaw": "Ravenclaw",
+      "slytherin": "Slytherin"
+    },
+    "tree": {
+      "bye": "Bye",
+      "round": "Round {number}",
+      "quarterfinal": "Quarterfinal",
+      "semifinal": "Semifinal",
+      "final": "Final"
+    },
+    "steps": {
+      "title": "How an evening goes",
+      "open": "A teacher or a game master opens the evening on the spot.",
+      "sign": "Whoever is at most {metres} metres away signs up here in the book. There are {max} places.",
+      "draw": "With at least {min} on the list, the leader draws the tournament tree.",
+      "duel": "Whoever is called challenges the opponent from the radial menu. The result enters itself.",
+      "win": "The winner moves on until only one character is left."
+    },
+    "bout": {
+      "versus": "{a} against {b}",
+      "rest": "{time} left for a result",
+      "late": "The leader decides, {time} left",
+      "winner": "{name} wins",
+      "nobody": "Both are out",
+      "nobodySure": "Really both?",
+      "nobodyText": "{a} and {b} are then both out of the tournament.",
+      "decide": "Decide a duel",
+      "none": "It goes on in a moment",
+      "noneText": "Nobody is called right now.",
+      "several": {
+        "one": "{count} duel is called",
+        "other": "{count} duels are called"
+      },
+      "severalText": "The time left is shown in the tree.",
+      "yourTurn": "It is your turn. One of you challenges the other from the radial menu.",
+      "next": "After that: {versus}"
+    },
+    "evening": {
+      "noneTitle": "There is no club evening right now",
+      "none": "Teachers and game masters invite to it. You will see the call in the chat.",
+      "leader": "Leader",
+      "places": "Places",
+      "taken": "{count} of {max} taken",
+      "begin": "Start",
+      "beginAt": "from {min} on the list",
+      "list": "Sign-up list",
+      "near": "You are close enough to sign up.",
+      "signed": "You are on the list.",
+      "youLead": "You lead the evening and cannot fight in it yourself.",
+      "leading": "For the leader",
+      "startHint": "Only players who are in the game are drawn.",
+      "won": "wins the tournament, ended on {date}",
+      "noWinner": "Ended without a winner",
+      "running": "Led by {leader}",
+      "finished": "Last tournament, ended on {date}",
+      "sign": "Sign up",
+      "withdraw": "Take my name off",
+      "giveUp": "Leave the tournament",
+      "giveUpSure": "Really leave?",
+      "giveUpText": "Your opponent then moves on. You cannot come back into the tournament.",
+      "full": "All places are taken.",
+      "far": "You can sign up on site, at most {metres} metres away.",
+      "start": "Draw and begin",
+      "cancel": "Cancel the evening",
+      "cancelSure": "Really cancel?",
+      "cancelText": "{title} is then over for everybody, and there is no winner.",
+      "open": "Open here",
+      "titleLabel": "Name of the evening",
+      "titleHint": "for example: Winter tournament in the courtyard"
+    },
+    "preview": {
+      "title": "Winter tournament in the courtyard",
+      "leader": "Prof. Aldwick",
+      "longName": "Maximiliane Theodora von Hohenfels-Greenhalgh",
+      "longTitle": "Great winter tournament of the four houses in the courtyard",
+      "names": {
+        "n0": "Elspeth Marlowe",
+        "n1": "Tobias Finch",
+        "n2": "Rosalind Ashcombe",
+        "n3": "Ambrose Thistlewood",
+        "n4": "Imogen Blackwood",
+        "n5": "Cassius Greenhalgh",
+        "n6": "Beatrix Penhallow",
+        "n7": "Linus Fairweather",
+        "n8": "Ottilie von Rabenau",
+        "n9": "Hector Swann",
+        "n10": "Maude Pennyworth-Jones",
+        "n11": "Silas Crane",
+        "n12": "Winifred Lark",
+        "n13": "Edmund Bell",
+        "n14": "Philippa Norwood",
+        "n15": "Jasper Quill"
+      }
+    }
+  }
+}

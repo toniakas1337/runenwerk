@@ -1,0 +1,32 @@
+{
+  "name": "rw-travel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Travelling: a floo network of fireplaces that characters discover on foot, and carriages that drive fixed lines between stops.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/travel.css",
+      "page/ride.css",
+      "page/device.js",
+      "page/network.js",
+      "page/ride.js",
+      "page/staff.js",
+      "page/travel.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters", "db", "notify", "money", "world"],
+    "optional": ["permissions", "groups", "downed", "admin", "chronicle"]
+  }
+}

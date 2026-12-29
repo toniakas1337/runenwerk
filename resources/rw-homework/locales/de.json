@@ -1,0 +1,282 @@
+{
+  "title": "Hausaufgaben",
+  "failed": "Das hat gerade nicht geklappt. Versuch es gleich noch einmal.",
+  "tooFast": "Einen Moment noch, eins nach dem anderen.",
+  "notReady": "Die Hefte werden noch verteilt. Versuch es gleich noch einmal.",
+  "noCharacter": "Dafür musst du mit einer Figur im Spiel sein.",
+  "gone": "Das steht nicht mehr im Heft.",
+  "notOpen": "Diese Hausaufgabe ist schon abgeschlossen.",
+  "tooLate": "Die Frist ist abgelaufen.",
+  "noBook": "Das Buch lässt sich gerade nicht aufschlagen.",
+  "unknown": "Unbekannt",
+  "words": {
+    "blocked": "So kann das nicht stehen bleiben. In deinem Text steckt ein Wort, das hier nicht erlaubt ist.",
+    "essayShort": "Schreib noch etwas mehr, mindestens {min} Zeichen.",
+    "essayLong": "Das ist zu lang. Höchstens {max} Zeichen passen ins Heft.",
+    "tooLong": "Fass dich kürzer, höchstens {max} Zeichen.",
+    "reason": "Nenn einen Grund, mindestens {min} Zeichen."
+  },
+  "questions": {
+    "noTries": "Du hast alle Versuche verbraucht. Dein bestes Ergebnis zählt.",
+    "paused": "Lies noch einmal nach. In {time} darfst du es wieder versuchen.",
+    "minutes": { "one": "einer Minute", "other": "{count} Minuten" },
+    "none": "Zu diesem Kapitel gibt es keine Fragen.",
+    "again": "Die Fragen liegen nicht mehr offen. Schlag sie noch einmal auf.",
+    "incomplete": "Es fehlt noch eine Antwort.",
+    "readFirst": "Lies zuerst das Kapitel.",
+    "first": "Beantworte zuerst die Fragen."
+  },
+  "handed": {
+    "waits": "Abgegeben. Jetzt ist die Lehrkraft dran.",
+    "done": "Abgegeben. Deine Note steht im Heft."
+  },
+  "points": {
+    "reason": "Gute Hausaufgaben in {subject}",
+    "reasonBy": "Gute Hausaufgaben in {subject}, aufgegeben von {teacher}",
+    "given": {
+      "one": "Deine Hausaufgabe bringt deinem Haus einen Punkt.",
+      "other": "Deine Hausaufgabe bringt deinem Haus {count} Punkte."
+    }
+  },
+  "chronicle": {
+    "first": "Die erste Hausaufgabe abgegeben, zum Kapitel „{chapter}“ aus „{title}“."
+  },
+  "notice": {
+    "several": {
+      "one": "Du hast eine neue Hausaufgabe, fällig bis {date}.",
+      "other": "Du hast {count} neue Hausaufgaben. Die erste ist bis {date} fällig."
+    },
+    "fresh": "Neue Hausaufgabe in {subject}, bis {date}.",
+    "open": {
+      "one": "Eine Hausaufgabe wartet noch auf dich.",
+      "other": "{count} Hausaufgaben warten noch auf dich."
+    },
+    "graded": {
+      "one": "Eine Hausaufgabe ist benotet.",
+      "other": "{count} Hausaufgaben sind benotet."
+    },
+    "missed": {
+      "one": "Eine Hausaufgabe hast du versäumt.",
+      "other": "{count} Hausaufgaben hast du versäumt."
+    },
+    "detention": "Du musst noch nachsitzen.",
+    "missedOne": "Deine Hausaufgabe in {subject} gilt als versäumt.",
+    "handed": "{name} hat die Hausaufgabe in {subject} abgegeben.",
+    "gradedOne": "Deine Hausaufgabe in {subject} ist benotet: {grade}.",
+    "detained": "{name} lässt dich nachsitzen. Grund: {reason}",
+    "lifted": "Dein Nachsitzen ist erledigt."
+  },
+  "teacher": {
+    "notYours": "Dieses Fach unterrichtest du nicht.",
+    "badChapter": "Zu diesem Kapitel gibt es keine Fragen. Nimm ein anderes.",
+    "badClass": "Wähl eine Klasse von 1 bis 7.",
+    "badWeek": "Bis dahin bleibt zu wenig Zeit. Wähl eine andere Frist.",
+    "tooMany": "Du hast schon {max} Hausaufgaben offen. Warte, bis eine davon fällig war.",
+    "set": "Klasse {year} hat die Hausaufgabe im Heft, fällig bis {date}.",
+    "alreadyHanded": "Es hat schon jemand abgegeben. Zurücknehmen geht nicht mehr.",
+    "withdrawn": "Die Hausaufgabe ist zurückgenommen.",
+    "badGrade": "Diese Note gibt es nicht.",
+    "notHanded": "Hier ist nichts abgegeben.",
+    "graded": "Die Note für {name} ist eingetragen.",
+    "missed": "Die Hausaufgabe von {name} gilt als versäumt.",
+    "notMissed": "Diese Hausaufgabe ist nicht versäumt.",
+    "excused": "{name} ist entschuldigt.",
+    "notSelf": "Bei deinen eigenen Figuren geht das nicht.",
+    "detainedAlready": "Dafür ist das Nachsitzen schon angesetzt.",
+    "detained": "{name} muss nachsitzen.",
+    "lifted": "Das Nachsitzen von {name} ist erledigt.",
+    "notAllowed": "Das darf nur das Team.",
+    "noEssay": "Hier steht kein Aufsatz.",
+    "removed": "Der Aufsatz ist entfernt, der Grund ist festgehalten."
+  },
+  "setup": {
+    "desk": {
+      "group": "Im Dorf und im Schloss",
+      "name": "Hausaufgaben",
+      "about": "Hier gibst du Aufgaben in jedem Fach auf, benotest Aufsätze und entfernst, was nicht ins Heft gehört."
+    }
+  },
+  "page": {
+    "title": "Hausaufgabenheft",
+    "close": "Zuklappen",
+    "back": "Zurück",
+    "sections": {
+      "open": "Offen",
+      "done": "Erledigt",
+      "works": "Hefte",
+      "set": "Aufgeben"
+    },
+    "place": "{title}, Kapitel {number}",
+    "subjectAndClass": "{subject}, Klasse {year}",
+    "until": "bis {date}",
+    "open": {
+      "title": "Was noch offen ist",
+      "remark": {
+        "one": "Eine Hausaufgabe wartet auf dich.",
+        "other": "{count} Hausaufgaben warten auf dich."
+      },
+      "none": "Alles erledigt. Mach, was du willst.",
+      "adult": "Du gehst nicht mehr zur Schule, also gibt es hier nichts für dich.",
+      "from": "Aufgegeben von",
+      "calendar": "dem Stundenplan",
+      "due": "Abgeben bis",
+      "steps": "Was zu tun ist",
+      "read": "Kapitel lesen",
+      "readRemark": "Bleib lange genug dabei, dann gilt es als gelesen.",
+      "readDone": "gelesen",
+      "openBook": "Aufschlagen",
+      "questions": "Fragen beantworten",
+      "best": "{right} von {count} richtig",
+      "tries": {
+        "one": "Du hast noch einen Versuch.",
+        "other": "Du hast {count} Versuche, der beste zählt."
+      },
+      "noTries": "Dein bestes Ergebnis zählt.",
+      "paused": "Nächster Versuch um {time}",
+      "begin": "Beginnen",
+      "again": "Noch einmal",
+      "essay": "Aufsatz schreiben",
+      "essayRemark": "Mindestens {min} Zeichen",
+      "letters": "{count} Zeichen",
+      "write": "Schreiben",
+      "hand": "Abgeben",
+      "handTitle": "Hausaufgabe abgeben?",
+      "handText": "Danach kannst du nichts mehr ändern.",
+      "handWithTries": "Du hättest noch einen Versuch bei den Fragen. Nach dem Abgeben kannst du nichts mehr ändern.",
+      "keep": "Noch nicht",
+      "detention": "Nachsitzen",
+      "detentionBy": "bei {name}",
+      "detentionRemark": "Solange du nachsitzen musst, bringen Hausaufgaben deinem Haus keine Punkte."
+    },
+    "quiz": {
+      "title": "Fragen zum Kapitel",
+      "number": "Frage {number} von {count}",
+      "missing": "noch offen",
+      "submit": "Antworten prüfen",
+      "right": "richtig",
+      "wrong": "falsch",
+      "result": "{right} von {count} richtig",
+      "full": "Alles richtig. Du hast gut aufgepasst.",
+      "retry": "Lies das Kapitel noch einmal nach. Um {time} darfst du es erneut versuchen.",
+      "over": "Das war dein letzter Versuch. Dein bestes Ergebnis zählt.",
+      "toTask": "Zur Hausaufgabe"
+    },
+    "essay": {
+      "title": "Dein Aufsatz",
+      "label": "Dein Aufsatz",
+      "placeholder": "Schreib hier mit deinen eigenen Worten.",
+      "hint": "Was du schreibst, bleibt im Heft stehen, auch wenn du es zuklappst. Lesen kann es erst jemand, wenn du abgibst.",
+      "missing": {
+        "one": "Noch ein Zeichen",
+        "other": "Noch {count} Zeichen"
+      },
+      "count": "{count} von {max} Zeichen"
+    },
+    "done": {
+      "title": "Was erledigt ist",
+      "remark": "Die neuesten stehen oben.",
+      "none": "Du hast noch keine Hausaufgabe abgegeben.",
+      "waits": "abgegeben",
+      "missed": "versäumt",
+      "excused": "entschuldigt",
+      "grade": "Note",
+      "questions": "Fragen",
+      "handedAt": "Abgegeben",
+      "gradedBy": "Benotet von",
+      "points": "Hauspunkte",
+      "teacherSays": "Anmerkung",
+      "essay": "Dein Aufsatz",
+      "waitsText": "Dein Aufsatz liegt bei der Lehrkraft.",
+      "missedText": "Diese Hausaufgabe fehlt. Sie zählt im Zeugnis wie die schlechteste Note.",
+      "excusedText": "Du bist entschuldigt. Diese Hausaufgabe zählt nicht."
+    },
+    "works": {
+      "title": "Aufgegebene Hausaufgaben",
+      "remark": "Neue Aufsätze warten auf deine Note.",
+      "none": "Hier ist noch nichts aufgegeben.",
+      "over": "Frist vorbei",
+      "handed": "{handed} von {all}",
+      "toGrade": {
+        "one": "ein Aufsatz zu benoten",
+        "other": "{count} Aufsätze zu benoten"
+      },
+      "question": "Deine Frage: {question}",
+      "nobody": "Bisher hat niemand aus der Klasse das Heft aufgeschlagen.",
+      "open": "noch nicht abgegeben",
+      "waits": "wartet auf eine Note",
+      "graded": "benotet",
+      "missed": "versäumt",
+      "excused": "entschuldigt",
+      "detention": "muss nachsitzen",
+      "withdraw": "Zurücknehmen",
+      "withdrawTitle": "Hausaufgabe zurücknehmen?",
+      "withdrawText": "Sie verschwindet aus allen Heften der Klasse.",
+      "keep": "Stehen lassen"
+    },
+    "sheet": {
+      "noEssay": "Hier gibt es keinen Aufsatz. Die Note kommt aus den Fragen.",
+      "missed": "Nichts abgegeben.",
+      "answers": "Fragen: {right} von {count} richtig",
+      "suggested": "Aus den Fragen allein ergibt sich {grade}.",
+      "gradeTitle": "Deine Note",
+      "grade": "Note",
+      "remark": "Anmerkung",
+      "remarkPlaceholder": "Ein, zwei Sätze, wenn du magst",
+      "save": "Note eintragen",
+      "pickGrade": "Wähl zuerst eine Note.",
+      "miss": "Nicht annehmen",
+      "missTitle": "Hausaufgabe nicht annehmen?",
+      "missText": "Sie zählt dann als versäumt.",
+      "missedTitle": "Versäumt",
+      "excusedTitle": "Entschuldigt",
+      "missedText": "Du kannst die Sache entschuldigen oder nachsitzen lassen.",
+      "excuse": "Entschuldigen",
+      "detain": "Nachsitzen lassen",
+      "detainText": "Bis du es aufhebst, bringen Hausaufgaben von {name} keine Hauspunkte.",
+      "reason": "Grund",
+      "detention": "Muss nachsitzen: {reason}",
+      "lift": "Nachsitzen ist erledigt",
+      "remove": "Aufsatz entfernen",
+      "removeText": "Der Text verschwindet aus dem Heft. Text, Grund und dein Name bleiben für das Team festgehalten.",
+      "removeYes": "Entfernen",
+      "cancel": "Doch nicht"
+    },
+    "set": {
+      "title": "Hausaufgabe aufgeben",
+      "subject": "Fach",
+      "class": "Klasse",
+      "due": "Fällig bis",
+      "question": "Frage für einen Aufsatz, wenn du einen willst",
+      "questionPlaceholder": "Zum Beispiel: Was würdest du an seiner Stelle tun?",
+      "questionHint": "Ohne eigene Frage ergibt sich die Note aus den Fragen zum Kapitel.",
+      "noSchool": "Gerade läuft kein Schuljahr. Aufgeben kannst du wieder, wenn der Unterricht beginnt.",
+      "books": "Buch wählen",
+      "booksRemark": "Hier stehen alle Bücher, zu denen es Fragen gibt.",
+      "noBooks": "In der Bibliothek liegt noch kein passendes Buch.",
+      "chapters": "Welches Kapitel?",
+      "otherBook": "Anderes Buch",
+      "submit": "Aufgeben",
+      "kinds": {
+        "textbook": "Schulbücher",
+        "history": "Geschichte und Sagen",
+        "reference": "Nachschlagewerke",
+        "story": "Unterhaltung"
+      }
+    },
+    "preview": {
+      "teacher": "Professor Aldwin Thorne",
+      "remark": "Sauber beobachtet. Beim nächsten Mal bitte auch die Gegenprobe.",
+      "question": "Beschreibe eine Lage, in der dir das aus diesem Kapitel geholfen hätte.",
+      "essay": "Letzte Woche stand ich mit dem Wassereimer vor dem Gewächshaus und kam nicht weiter, weil die Tür klemmte. Statt ruhig zu bleiben, habe ich gezogen und geschimpft.\n\nHeute würde ich zuerst nachsehen, was die Tür aufhält. Im Kapitel steht, dass man erst schaut und dann handelt, und genau das hatte ich vergessen.",
+      "reason": "Dreimal in Folge nichts abgegeben",
+      "names": {
+        "n0": "Edda Marlow",
+        "n1": "Jasper Quill",
+        "n2": "Wilhelmina Ashdown",
+        "n3": "Tobias Fenwick",
+        "n4": "Rosalind Hargreave",
+        "n5": "Barnaby Locke"
+      }
+    }
+  }
+}

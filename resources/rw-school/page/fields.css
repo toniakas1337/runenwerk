@@ -1,0 +1,114 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.line .input {
+  margin-top: 0;
+  text-align: left;
+}
+
+.input.short {
+  width: 9rem;
+}
+
+.picker {
+  position: relative;
+}
+
+.picker-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  height: 4rem;
+  border-bottom: var(--rw-hairline) solid var(--rw-gold-deep);
+  text-align: left;
+  transition: color 160ms, border-color 160ms;
+}
+
+.picker-head span {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.picker-head:hover:enabled,
+.picker-head[aria-expanded="true"] {
+  border-bottom-color: var(--rw-gold-light);
+  color: #fff;
+}
+
+.picker-head:disabled {
+  cursor: default;
+}
+
+.picker-head:disabled .chevron {
+  display: none;
+}
+
+.chevron {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  margin-right: .7rem;
+  border: solid var(--rw-gold);
+  border-width: 0 .2rem .2rem 0;
+  transform: translateY(-.3rem) rotate(45deg);
+  transition: transform 320ms var(--rw-spring), border-color 160ms;
+}
+
+.picker-head[aria-expanded="true"] .chevron {
+  border-color: var(--rw-gleam);
+  transform: translateY(.2rem) rotate(225deg);
+}
+
+.picks {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  max-height: 27rem;
+  margin: 0;
+  padding: .6rem 0;
+  background: var(--rw-book-fold);
+  box-shadow: 0 0 0 var(--rw-hairline) var(--rw-gold-deep), 0 1.2rem 3rem rgb(0 0 0 / .7);
+  animation: gather 160ms var(--rw-soft) backwards;
+}
+
+.picker.upwards .picks {
+  top: auto;
+  bottom: 100%;
+}
+
+.pick {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 3.8rem;
+  padding: .4rem 1.4rem .4rem 2.8rem;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.pick:hover,
+.pick:focus-visible {
+  background: rgb(var(--rw-gold-rgb) / .12);
+  color: #fff;
+}
+
+.pick[aria-current="true"] {
+  color: var(--rw-gold-light);
+}
+
+.pick[aria-current="true"]::before {
+  content: "";
+  position: absolute;
+  left: 1.1rem;
+  top: 50%;
+  width: .8rem;
+  height: .8rem;
+  margin-top: -.4rem;
+  background: var(--rw-gold-light);
+  transform: rotate(45deg);
+}

@@ -1,0 +1,102 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#lesson-form .page-head {
+  padding-bottom: .8rem;
+}
+
+#lesson-form .page-actions {
+  margin-top: 1.4rem;
+}
+
+#run-sheet .facts {
+  margin-bottom: 1.8rem;
+}
+
+.participant .orb {
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0 .2rem;
+  border: var(--rw-hairline) solid var(--rw-paper-muted);
+  border-radius: 50%;
+}
+
+.participant.near .orb {
+  border-color: var(--rw-green);
+  background: var(--rw-green);
+  box-shadow: 0 0 1rem rgb(var(--rw-green-rgb) / .6);
+}
+
+.participant:not(.near) .entry-name {
+  color: var(--rw-paper-muted);
+}
+
+.participant-side {
+  flex: none;
+  display: grid;
+  justify-items: end;
+}
+
+.participant .entry-value {
+  max-width: none;
+}
+
+.participant .choice-row {
+  flex: none;
+  flex-wrap: nowrap;
+  gap: 0 .9rem;
+}
+
+.participant .choice-row .button {
+  min-width: 2.8rem;
+  justify-content: center;
+}
+
+#staff-sheet .page-sigil {
+  display: block;
+  height: 30rem;
+  margin: 14rem auto 0;
+}
+
+.switch-list .switch {
+  height: 4rem;
+}
+
+.switch-list .switch span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.topic-id .input {
+  flex: 1;
+  width: auto;
+}
+
+.desk-form {
+  display: grid;
+  gap: 1.6rem;
+}
+
+.desk-form .input {
+  width: 100%;
+  margin: 0;
+  text-align: left;
+}
+
+.desk-form .button {
+  justify-self: start;
+}
+
+.looks {
+  columns: 3;
+  column-gap: 2rem;
+  line-height: 1.7;
+  user-select: text;
+}
+
+.looks li {
+  break-inside: avoid;
+  overflow-wrap: anywhere;
+}

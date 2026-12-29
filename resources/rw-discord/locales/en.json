@@ -1,0 +1,7 @@
+{
+  "outage": "{sender}The Discord check cannot be reached right now. Try again in a few minutes.",
+  "noAccount": "{sender}Your client did not send a verified account id. Update ArcaneMP and try again.",
+  "left": "{sender}Your linked Discord account is no longer on our Discord server. Join again{invite} and then try once more.",
+  "unconfirmed": "{sender}First confirm your age and the rules in the channel \"{channel}\" on our Discord server{invite}. Then try again here.",
+  "unlinked": "{sender}Your game is not linked to Discord yet. Your code: {code} (valid for 15 minutes, do not give it to anyone). Join our Discord server{invite}, confirm your age and the rules there and click \"Redeem code\" in the channel \"{channel}\". Then try again here."
+}

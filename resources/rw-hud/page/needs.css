@@ -1,0 +1,125 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#character.has-needs::before {
+  bottom: -8.2rem;
+}
+
+.no-account.has-needs .thread.second {
+  display: inline;
+}
+
+.pendants {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 5.6rem;
+  height: 14.2rem;
+  filter: drop-shadow(0 0 .25rem #000) drop-shadow(0 0 .7rem rgb(0 0 0 / .65));
+}
+
+.pendants .cord {
+  fill: none;
+  stroke: var(--rw-gold-light);
+  stroke-width: 1;
+  stroke-linecap: round;
+}
+
+.pendants .bead {
+  fill: var(--rw-gold-light);
+}
+
+.pendants .outline {
+  fill: none;
+  stroke: var(--rw-gold-light);
+  stroke-width: 1.05;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: stroke 400ms;
+}
+
+.pendants .liquid {
+  fill: rgb(var(--rw-gold-rgb) / .72);
+  transform: scaleY(var(--share, 0));
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  transition: transform 900ms var(--rw-soft), fill 400ms;
+}
+
+.pendants .sparkle {
+  fill: var(--rw-gleam);
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: opacity 400ms;
+}
+
+.pendants.fed .sparkle {
+  opacity: 1;
+  animation: glimmer 2800ms ease-in-out infinite;
+}
+
+.vessel {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.vessel.low {
+  animation: ache 2400ms ease-in-out infinite;
+}
+
+.vessel.low .outline {
+  stroke: var(--rw-ember);
+}
+
+.vessel.low .liquid {
+  fill: var(--rw-ember);
+}
+
+.vessel.filling {
+  animation: swell 720ms var(--rw-spring);
+}
+
+#spray-hunger {
+  left: 1.64rem;
+  top: 16.2rem;
+}
+
+#spray-thirst {
+  left: 4.54rem;
+  top: 15.7rem;
+}
+
+#needs-line {
+  grid-row: 4;
+  align-self: start;
+  margin: 2.2rem .5rem 0 0;
+  color: var(--ember-light);
+  text-shadow: var(--shadow), 0 0 1.2rem rgb(var(--rw-ember-rgb) / .6);
+}
+
+#needs-line.noticed {
+  --rw-from: 1.8rem;
+  animation: unfold 620ms var(--rw-soft) backwards;
+}
+
+.intro .pendants {
+  animation: fade-in 700ms 760ms ease-out backwards;
+}
+
+.intro #needs-line {
+  animation-delay: 960ms;
+}
+
+@keyframes glimmer {
+  0%, 100% { transform: scale(.7) rotate(0deg); opacity: .55; }
+  50% { transform: scale(1.2) rotate(45deg); opacity: 1; }
+}
+
+@keyframes ache {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .55; }
+}
+
+@keyframes swell {
+  35% { transform: scale(1.18); }
+}

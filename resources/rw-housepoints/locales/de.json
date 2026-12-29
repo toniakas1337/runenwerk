@@ -1,0 +1,42 @@
+{
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "standings": "Hauspokal: {standings}",
+  "award": {
+    "forbidden": "Hauspunkte vergeben nur Lehrkräfte, Vertrauensschüler ziehen sie ab. Den Stand zeigt /housepoints.",
+    "usage": "So geht es: /housepoints <Haus> <Zahl von -{max} bis {max}> <Grund>, zum Beispiel /housepoints ravenclaw 10 Saubere Antwort im Unterricht",
+    "deductOnly": "Als Vertrauensschüler kannst du Punkte nur abziehen.",
+    "cooldown": {
+      "one": "Einen Moment noch, in {count} Sekunde geht es wieder.",
+      "other": "Einen Moment noch, in {count} Sekunden geht es wieder."
+    },
+    "tooFew": {
+      "one": "{house} hat nur noch {count} Punkt.",
+      "other": "{house} hat nur noch {count} Punkte."
+    },
+    "given": {
+      "one": "{count} Punkt für {house}. {reason}",
+      "other": "{count} Punkte für {house}. {reason}"
+    },
+    "deducted": {
+      "one": "{count} Punkt Abzug für {house}. {reason}",
+      "other": "{count} Punkte Abzug für {house}. {reason}"
+    }
+  },
+  "role": {
+    "forbidden": "Dieser Befehl ist dem Team vorbehalten.",
+    "usage": "So geht es: /{command} <me, Name oder #Nummer> <on oder off>. Die Rolle gilt für die Figur, die gerade gespielt wird.",
+    "on": "{name} ist jetzt {role}.",
+    "off": "{name} ist nicht mehr {role}.",
+    "onTarget": "Deine Figur {name} ist jetzt {role}.",
+    "offTarget": "Deine Figur {name} ist nicht mehr {role}."
+  },
+  "roles": {
+    "prefect": "Vertrauensschüler"
+  },
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw",
+    "slytherin": "Slytherin"
+  }
+}

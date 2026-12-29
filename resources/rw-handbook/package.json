@@ -1,0 +1,29 @@
+{
+  "name": "rw-handbook",
+  "version": "0.4.0",
+  "private": true,
+  "description": "In-game handbook with keys, commands and rules, plus reports to the staff and help when a character is stuck.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/handbook.css",
+      "page/chapters.css",
+      "page/dial.js",
+      "page/handbook.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "keys": ["list"] },
+    "requires": ["characters"],
+    "optional": []
+  }
+}

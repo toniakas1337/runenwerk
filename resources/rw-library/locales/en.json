@@ -1,0 +1,343 @@
+{
+  "title": "Library",
+  "failed": "That did not work. Try again in a moment.",
+  "tooFast": "That was too fast. Wait a moment.",
+  "notReady": "The library is still being unlocked. Try again in a moment.",
+  "noCharacter": "You need to be in the game with a character for this.",
+  "notAllowed": "You are not allowed to do that.",
+  "shelves": {
+    "spot": {
+      "open": "Browse the shelf",
+      "forbidden": "Look at the forbidden shelf"
+    },
+    "gone": "This shelf is no longer here.",
+    "left": "You are no longer standing at the shelf.",
+    "badTitle": "The name needs between {min} and {max} characters.",
+    "badKind": "Choose whether the shelf is open or forbidden.",
+    "tooMany": "No more than {max} shelves are possible.",
+    "noArea": "No shelf can stand here. Walk a few steps further.",
+    "saved": "The shelf “{title}” now stands here.",
+    "removed": "The shelf “{title}” has been cleared away.",
+    "wrongBook": "This book does not belong on this shelf.",
+    "full": "A shelf holds {max} books at most."
+  },
+  "reading": {
+    "noBook": "This book is not on this shelf.",
+    "occupied": "Somebody else is reading this book right now.",
+    "known": "You already know what is written here.",
+    "chained": "By day the chains sit tight around the shelf. They only give way during curfew.",
+    "downed": "In your condition you are not reading anything.",
+    "tooDark": "The book will not open. Finish one that is less dangerous first.",
+    "enoughTonight": "You have read enough for this night. Come back on another one.",
+    "rests": "The book does not stir yet. Give it some time.",
+    "tooQuick": "You only skimmed it. Take your time and read to the end.",
+    "left": "You left “{title}” lying open. This night does not count.",
+    "failed": "“{title}” slammed shut with a bang. Somebody must have heard that.",
+    "passed": {
+      "one": "You quietly put “{title}” back. One more night and you will be through.",
+      "other": "You quietly put “{title}” back. {count} more nights and you will be through."
+    },
+    "learned": "You have finished “{title}”. You will find the spell in the spell menu now.",
+    "understood": "You have finished “{title}”."
+  },
+  "noise": {
+    "near": "Something slams shut with a bang close by. Paper flutters, then it is quiet.",
+    "hint": "The portraits are whispering: something is stirring in the library."
+  },
+  "traces": {
+    "unknown": "Unknown character",
+    "nothing": "There is nothing left to take here.",
+    "taken": "What was written in “{title}” is forgotten."
+  },
+  "chronicle": {
+    "firstForbidden": "Finished “{title}” in the Forbidden Section. Nobody needs to know."
+  },
+  "books": {
+    "dittany": {
+      "title": "Dittany and Other Friends",
+      "about": "A little book with green fingerprints on every page.",
+      "page1": "Dittany is not a herb for people in a hurry. It grows slowly, smells of lemon and smoke, and on warm evenings you can even set it alight without harming the plant.",
+      "page2": "Look for it where light gets in and water does not stand: along paths, on sunny slopes, next to old stonework. Deep in the forest you are wasting your time.",
+      "page3": "Never take the whole plant. If you only cut the upper leaves, you will find new ones next time. And whoever helps out in the hospital wing will be asking for the juice sooner than they would like."
+    },
+    "horklump": {
+      "title": "What Lives Beneath the Lawn",
+      "about": "The handbook of a gardener who lost the fight.",
+      "page1": "You take the Horklump for a mushroom until you pull at it. It is pink, bristly, and has more relatives around here than any old family.",
+      "page2": "It likes damp earth and shade. Where the ground stays wet long after the rain, under trees and beside streams, it sits in small groups and does nothing, all day long.",
+      "page3": "Its juice is thick and smells of cellar, but some potions cannot do without it. Wear gloves. Not because it is dangerous, but because you will smell of it until Sunday."
+    },
+    "houses": {
+      "title": "Four Tables, One Roof",
+      "about": "On the houses, by somebody who will not say which one was theirs.",
+      "page1": "Four people founded this school, and they agreed on almost nothing. That we still sit under one roof may be the greatest spell they ever cast.",
+      "page2": "Gryffindor wanted the brave, Ravenclaw the curious, Slytherin the ambitious. Hufflepuff took those who stayed, and so got the most reliable of them all.",
+      "page3": "A house tells you what somebody saw in you when you were eleven. It does not tell you what you make of it. Forget that, and you will sit at the same table for seven years and never get to know the other three."
+    },
+    "staircases": {
+      "title": "Of Stairs That Know Better",
+      "about": "The margins are full of notes from many school years.",
+      "page1": "The stairs of this castle do not move out of malice. They are old, and old things have habits.",
+      "page2": "Stand still when it jolts, and hold on tight. Most of them come back if you do not rush them. Those who jump land in the hospital wing and get to explain why.",
+      "page3": "A note in the margin, in pale ink: greet the portraits on the landing. They see everything, they like to talk, and at night they like it best."
+    },
+    "duelling": {
+      "title": "Bow Before the Bang",
+      "about": "A slim volume on good manners with a raised wand.",
+      "page1": "A duel does not begin with the first spell but with the bow. Whoever leaves it out may have won, but not a duel.",
+      "page2": "Challenge out loud and accept a refusal. Whoever goes down on their knees is beaten, and then you lower your wand. Whatever comes after that falls back on you.",
+      "page3": "The best protection is not the fastest arm. It is a calm eye on the other one's shoulders. They give the spell away before the mouth says it."
+    },
+    "owls": {
+      "title": "Keeping Company with Owls",
+      "about": "Nibbled at the corners, presumably by the subject itself.",
+      "page1": "An owl is not an errand boy. It carries your letter because it has decided to, and it remembers how you received it last time.",
+      "page2": "Do not wait at the window after sending. The journey takes time, and in bad weather it takes longer. A biscuit on arrival will not be forgotten.",
+      "page3": "Write nothing you would not say out loud. Owls are discreet. Whoever sits next to you at breakfast rarely is."
+    },
+    "register": {
+      "title": "The Night Register",
+      "about": "Names, dates, crossed-out lines. The last entry is still wet.",
+      "page1": "This is where it was written down who stood at the shelf by night. Not by the teachers. By the book itself. Nobody can read the oldest names any more, and yet they move if you look for too long.",
+      "page2": "Behind some of the names it says what they were looking for. Power, it often says. An answer, even more often. Behind yours the column is empty, and the ink is waiting."
+    },
+    "cutting": {
+      "title": "On the Clean Cut",
+      "about": "The binding has a notch that sits somewhere else every night.",
+      "page1": "The tailor begins with cloth, the author writes, and a student should stop there too. The following thirty pages are about everything that is not cloth.",
+      "page2": "A blade needs strength. This spell only needs the certainty of where one thing ends and another begins. You catch yourself seeing such lines everywhere."
+    },
+    "blasting": {
+      "title": "Sparks and Ashes",
+      "about": "It is warm, although the room is not.",
+      "page1": "I was told to wait until the students are ready for it, the preface begins. The rest of the sentence is charred.",
+      "page2": "A fire you lay asks you nothing. A fire you throw asks you once, and it asks beforehand: do you really want this? Those who hesitate over the answer burn their own fingers."
+    },
+    "shattering": {
+      "title": "On Breaking Solid Things",
+      "about": "Somebody has already blown the clasp open once and mended it again.",
+      "page1": "Stone holds because it has never thought about not doing so. The author spends many pages talking it into doubt, and sounds alarmingly reasonable about it.",
+      "page2": "In the margin, in another hand: second floor, the hole in the wall, that was me. Below it, smaller: I am sorry about the suit of armour."
+    },
+    "cursedfire": {
+      "title": "The Fire That Is Hungry",
+      "about": "It lies under glass. The glass is fogged from the inside.",
+      "page1": "Ordinary fire eats what is there. This one searches. It has faces, and whoever calls it sometimes recognises one of them.",
+      "page2": "Three wizards have written on this chapter, and each of them stops in the middle of a sentence. The fourth only writes: putting it out is harder than calling it. Please read that twice."
+    },
+    "puppets": {
+      "title": "On Unseen Strings",
+      "about": "You pulled it from the shelf. Or was that not your idea?",
+      "page1": "It is not the commanding that makes this curse unforgivable. It is how easily the other one smiles while it happens.",
+      "page2": "Turn the page, it says at the bottom. You already have. Turn the page, it says here too, and your hand is on the paper."
+    },
+    "torment": {
+      "title": "The School of Pain",
+      "about": "The binding twitches when it is touched.",
+      "page1": "Anger is not enough, says the very first sentence, and the whole book hopes that you will read on from here. It knows people who did. It is proud of them.",
+      "page2": "Between the pages lies a handkerchief, carefully folded, with a name stitched into it. You do not read the name. You fold it up again and notice that your hands are shaking."
+    },
+    "lastlight": {
+      "title": "The Last Light",
+      "about": "A thin book. It does not need many words.",
+      "page1": "There is no warning here. The author thought it unnecessary, for whoever comes as far as this shelf and opens this book has left all warnings behind already.",
+      "page2": "On the last page there is only green, a single colour from edge to edge. If you look for long enough, it grows brighter. Do not look for long enough."
+    },
+    "silence": {
+      "title": "The Art of Letting Others Be Silent",
+      "about": "When you open it, you no longer hear your own breath.",
+      "page1": "A wizard without a voice is a person with a stick, the author writes. She tried it on her brothers and regrets nothing.",
+      "page2": "There is nothing on this page. It takes you a while to understand that it has told you something all the same."
+    },
+    "confusion": {
+      "title": "Left Is the New Up",
+      "about": "The page numbers are wrong, and they know it.",
+      "page1": "Chapter three follows chapter nine, and both of them claim to be the first. If you read on here with confidence, you have half understood it already.",
+      "page2": "You do not take the other one's mind, you only move the furniture. Where was the door again?"
+    },
+    "ropes": {
+      "title": "Knots for the Unwilling",
+      "about": "It is tied shut with a string that tightens by itself.",
+      "page1": "A rope made of air holds better than one of hemp, because nobody thinks of cutting it. Eleven illustrations follow, and nobody looks happy in any of them.",
+      "page2": "The more you pull, the tighter it gets. That goes for the knot, says the book, and closes a little around your fingers."
+    },
+    "forgetting": {
+      "title": "Blank Spots",
+      "about": "Have you not held this book before?",
+      "page1": "A memory can be pulled out like a thread. The hard part is that a second one hangs on every thread. Somebody pulled too much here: half the page is missing.",
+      "page2": "At the bottom is your own handwriting. Do not read this again, you have written. You cannot remember it."
+    },
+    "own": "Your books",
+    "notHere": "This book is not here.",
+    "noChapter": "There is no such chapter.",
+    "all": {
+      "textbook": "All textbooks",
+      "history": "All books on history and legends",
+      "reference": "All reference works",
+      "story": "All books for entertainment"
+    }
+  },
+  "setup": {
+    "title": "Library",
+    "label": "Name on the shelf",
+    "empty": "Still without books: {titles}. You pick the books under “More settings”.",
+    "books": {
+      "one": "{count} book",
+      "other": "{count} books"
+    },
+    "open": {
+      "name": "Ordinary shelves",
+      "about": "Everybody reads here. Which books are on the shelf is set under “More settings”.",
+      "missing": "There is no ordinary shelf yet, the library has nothing to read."
+    },
+    "forbidden": {
+      "name": "Forbidden shelves",
+      "about": "The forbidden books are kept here, chained up during the day. Which ones is set under “More settings”.",
+      "missing": "There is no forbidden shelf yet. Nobody learns the Dark Arts from the library."
+    },
+    "desk": {
+      "group": "In the village and the castle",
+      "name": "Library",
+      "about": "Put up shelves, pick the books for them and see who was at the forbidden ones at night."
+    }
+  },
+  "page": {
+    "title": "Library",
+    "close": "Close",
+    "back": "Back to the shelf",
+    "steps": {
+      "0": "For everybody",
+      "1": "Disreputable",
+      "2": "Dangerous",
+      "3": "Dark",
+      "4": "Unforgivable"
+    },
+    "shelf": {
+      "chained": "The chains hold until curfew.",
+      "awake": "The chains hang loose. Something is whispering in there.",
+      "open": "Take out a book.",
+      "empty": "There is no book on this shelf yet.",
+      "pick": "Choose a spine.",
+      "lying": "Left lying open: {titles}",
+      "isRead": "Somebody is reading: {titles}",
+      "read": "Open it",
+      "again": "Read it again",
+      "teaches": "Teaches a spell",
+      "tells": "Tells what others keep quiet",
+      "done": "Finished",
+      "nights": {
+        "one": "Takes one night",
+        "other": "Takes {count} nights"
+      },
+      "progress": "{done} of {needed} nights read"
+    },
+    "tome": {
+      "finish": "Close it and remember",
+      "wait": "Take your time",
+      "isDone": "You already know this book."
+    },
+    "trial": {
+      "night": "Night {night} of {needed}",
+      "calm": "You are reading. Stay alert.",
+      "resist": "The book wants to slam shut",
+      "resistHint": "Hold {key} until the ring is closed.",
+      "whisper": "The book is whispering",
+      "whisperListen": "Listen, and remember which runes light up.",
+      "whisperHint": "Touch the runes in the same order.",
+      "snap": "The book is snapping at you",
+      "snapHint": "Press {key} at the moment the ring touches the rune.",
+      "space": "Space",
+      "held": "It gives way.",
+      "slipped": "It slips away from you.",
+      "lastChance": "One more mistake and it slams shut.",
+      "passed": "It keeps still for tonight",
+      "failed": "Slammed shut",
+      "left": "Left lying open",
+      "done": "Finished"
+    },
+    "list": {
+      "remark": "Only you can see this list.",
+      "forbidden": "From the Forbidden Section",
+      "open": "From the open shelves",
+      "noneForbidden": "There is nothing here. It may well stay that way.",
+      "noneOpen": "You have not finished a book yet. The shelves in the library are open to everybody."
+    },
+    "staff": {
+      "shelves": "Shelves",
+      "readers": "Traces",
+      "newShelf": "New shelf",
+      "newRemark": "It appears exactly where your character stands.",
+      "name": "Name of the shelf",
+      "open": "Open shelf",
+      "forbidden": "Forbidden shelf",
+      "create": "Set it up here",
+      "remove": "Clear away",
+      "sure": "Really?",
+      "noShelves": "There is no shelf in the world yet.",
+      "books": "Books on “{title}”",
+      "booksRemark": "{count} of {max} places taken",
+      "readersRemark": "Who has read in the Forbidden Section, newest first.",
+      "noReaders": "Nobody has opened a forbidden book so far.",
+      "reading": "reading, {done} of {needed} nights",
+      "done": "finished",
+      "taken": "forgotten again",
+      "take": "Make them forget",
+      "nameMissing": "Give the shelf a name."
+    },
+    "books": {
+      "sections": {
+        "textbook": "Textbooks",
+        "history": "History",
+        "reference": "Reference",
+        "story": "Stories",
+        "leaflet": "Slim volumes",
+        "begun": "Begun",
+        "nights": "Forbidden",
+        "sheet": "Open book"
+      },
+      "about": {
+        "textbook": "One book for every subject and year, one chapter for every school week.",
+        "history": "What happened long ago, and what people say about it.",
+        "reference": "For looking things up when you want to know exactly.",
+        "story": "For the evening when everything else can wait.",
+        "leaflet": "Slim volumes to read in one go.",
+        "begun": "These books are in the library.",
+        "nights": "Only you can see this list."
+      },
+      "subjects": {
+        "charms": "Charms",
+        "defence": "Defence Against the Dark Arts",
+        "transfiguration": "Transfiguration",
+        "potions": "Potions",
+        "herbology": "Herbology",
+        "flying": "Flying"
+      },
+      "subjectAndClass": "{subject}, year {year}",
+      "class": "Year {year}",
+      "classes": "Choose a year",
+      "none": "There is no book here for you yet.",
+      "whole": "read",
+      "part": "{done} of {count}",
+      "mark": "Your bookmark is here",
+      "read": "read",
+      "atShelf": "You can read on at a shelf in the library.",
+      "open": "Open",
+      "goOn": "Read on",
+      "contents": "Contents",
+      "chapter": "Chapter {number}",
+      "chapterEnd": "The chapter ends here.",
+      "chapterRead": "You have read this chapter.",
+      "next": "On to “{title}”",
+      "toTask": "Back to the homework",
+      "leaf": "Leaf {leaf} of {count}",
+      "back": "Turn back",
+      "forward": "Turn over"
+    },
+    "preview": {
+      "shelf": "Reading room, long shelf",
+      "own": "Your books",
+      "night": "On the Clean Cut",
+      "nightAbout": "There is a notch in the binding that moves every night."
+    }
+  }
+}

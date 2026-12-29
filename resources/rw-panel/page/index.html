@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="kit/crests.css" />
+    <link rel="stylesheet" href="kit/book.css" />
+    <link rel="stylesheet" href="panel.css" />
+    <link rel="stylesheet" href="players.css" />
+    <link rel="stylesheet" href="sheets.css" />
+    <link rel="stylesheet" href="sections.css" />
+    <link rel="stylesheet" href="log.css" />
+    <link rel="stylesheet" href="places.css" />
+    <link rel="stylesheet" href="manage.css" />
+  </head>
+  <body>
+    <main class="stage" id="hall" data-t-aria-label="title" hidden>
+      <div class="book" id="book">
+        <section class="spread" data-spread="players" data-t-aria-label="sections.players">
+          <div class="page" id="people">
+            <header class="page-head">
+              <h2 class="page-title" id="people-title"></h2>
+              <p class="remark" id="tally"></p>
+            </header>
+            <label class="input wide search" id="search-field">
+              <input id="search" type="text" maxlength="40" data-t-placeholder="list.search" data-t-aria-label="list.search" autocomplete="off" spellcheck="false" />
+            </label>
+            <p class="page-empty" id="nobody"></p>
+            <div class="page-scroll fills" id="roster"><div id="track"></div></div>
+          </div>
+          <div class="page" id="file">
+            <div id="file-head"></div>
+            <div id="deeds"></div>
+            <div class="choice-row" id="file-tabs"></div>
+            <div class="page-scroll fills" id="file-body"></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="me" data-t-aria-label="sections.me" hidden>
+          <div class="page">
+            <header class="page-head"><h2 class="page-title" data-t="sections.me"></h2></header>
+            <div class="own-tool" data-permission="noclip">
+              <h3 class="page-sub" data-t="noclip.title"></h3>
+              <p data-t="noclip.text"></p>
+              <div class="page-actions"><button class="button" id="noclip" type="button"></button></div>
+            </div>
+            <div class="own-tool" data-permission="heal">
+              <h3 class="page-sub" data-t="heal.title"></h3>
+              <p data-t="heal.text"></p>
+              <div class="page-actions"><button class="button" id="heal-self" type="button" data-t="heal.self"></button></div>
+            </div>
+          </div>
+          <div class="page">
+            <div class="page-part" data-permission="travel">
+              <header class="page-head"><h2 class="page-title" data-t="travel.title"></h2></header>
+              <div class="page-scroll fills" id="travel"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="cup" data-t-aria-label="sections.cup" hidden>
+          <div class="page">
+            <header class="page-head"><h2 class="page-title" data-t="sections.cup"></h2></header>
+            <div class="page-scroll fills" id="houses"></div>
+          </div>
+          <div class="page">
+            <form class="page-part" id="award" novalidate hidden>
+              <header class="page-head">
+                <h2 class="page-title" id="award-title"></h2>
+                <p class="remark" id="award-standing"></p>
+              </header>
+              <label class="input large short"><span data-t="points.amount"></span><input id="points-amount" type="text" inputmode="numeric" maxlength="6" autocomplete="off" /></label>
+              <label class="input wide"><span data-t="points.reason"></span><input id="points-reason" type="text" maxlength="120" autocomplete="off" /></label>
+              <div class="page-actions">
+                <button class="button" type="submit" data-t="points.award"></button>
+                <button class="button quiet risky" id="points-deduct" type="button" data-t="points.deduct"></button>
+              </div>
+            </form>
+            <div class="page-part" id="cup-idle"></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="server" data-t-aria-label="sections.server" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="sections.server"></h2>
+              <p class="remark" id="connected"></p>
+            </header>
+            <form class="server-part" data-permission="announce" id="announce" novalidate>
+              <h3 class="page-sub" data-t="announce.title"></h3>
+              <p class="remark" id="announce-hint"></p>
+              <label class="input wide"><textarea id="announce-text" maxlength="200" data-t-placeholder="announce.placeholder" data-t-aria-label="announce.title"></textarea></label>
+              <div class="page-actions"><button class="button" type="submit" data-t="announce.send"></button></div>
+            </form>
+            <form class="server-part" data-permission="restart" id="restart" novalidate>
+              <h3 class="page-sub" data-t="restart.title"></h3>
+              <p id="restart-state"></p>
+              <div class="form-row" id="restart-new">
+                <label class="input short"><input id="restart-minutes" type="text" inputmode="numeric" maxlength="4" value="10" data-t-aria-label="restart.minutes" autocomplete="off" /></label>
+                <span data-t="restart.minutes"></span>
+                <button class="button" type="submit" data-key="restart-set" data-t="restart.set"></button>
+              </div>
+              <div class="page-actions" id="restart-planned" hidden>
+                <button class="button quiet risky" id="restart-cancel" type="button" data-t="restart.cancel"></button>
+              </div>
+            </form>
+          </div>
+          <div class="page">
+            <div class="page-part" data-permission="environment">
+              <header class="page-head"><h2 class="page-title" data-t="environment.title"></h2></header>
+              <h3 class="page-sub first" data-t="clock.title"></h3>
+              <p id="clock-state"></p>
+              <div class="options" id="clock-quick"></div>
+              <form class="form-row" id="clock" novalidate>
+                <label class="input short"><input id="clock-hour" type="text" inputmode="numeric" maxlength="2" data-t-placeholder="clock.hour" data-t-aria-label="clock.hour" autocomplete="off" /></label>
+                <label class="input short"><input id="clock-minute" type="text" inputmode="numeric" maxlength="2" data-t-placeholder="clock.minute" data-t-aria-label="clock.minute" autocomplete="off" /></label>
+                <button class="button quiet" type="submit" data-t="clock.set"></button>
+              </form>
+              <h3 class="page-sub" data-t="weather.title"></h3>
+              <p id="weather-state"></p>
+              <div class="page-scroll"><div class="options" id="weather"></div></div>
+              <div class="page-band"><button class="button quiet" id="reset" type="button" data-t="environment.reset"></button></div>
+            </div>
+            <div class="page-part" id="no-environment"></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="places" data-t-aria-label="sections.places" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="sections.places"></h2>
+              <p class="remark" id="places-tally"></p>
+            </header>
+            <div class="page-scroll fills" id="place-kinds"></div>
+          </div>
+          <div class="page">
+            <div id="place-head"></div>
+            <div class="page-scroll fills" id="place-list"></div>
+            <div class="page-band" id="place-band"></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="desks" data-t-aria-label="sections.desks" hidden>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" data-t="sections.desks"></h2>
+              <p class="remark" id="desks-tally"></p>
+            </header>
+            <div class="page-scroll fills" id="desk-list"></div>
+          </div>
+          <div class="page">
+            <div id="desk-head"></div>
+            <div class="page-part" id="desk-page"></div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="settings" data-t-aria-label="sections.settings" hidden>
+          <div class="page">
+            <header class="page-head"><h2 class="page-title" data-t="sections.settings"></h2></header>
+            <div class="page-scroll fills" id="setting-modules"></div>
+          </div>
+          <div class="page">
+            <div id="setting-head"></div>
+            <label class="input wide search" id="setting-search-field">
+              <input id="setting-search" type="text" maxlength="40" data-t-placeholder="settings.search" data-t-aria-label="settings.search" autocomplete="off" spellcheck="false" />
+            </label>
+            <div class="page-scroll fills" id="setting-list"></div>
+            <div class="page-band">
+              <p class="remark" data-t="settings.hint"></p>
+              <button class="button quiet" id="setting-restart" type="button" data-t="settings.toServer"></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" data-spread="log" data-t-aria-label="sections.log" hidden>
+          <div class="page">
+            <header class="page-head"><h2 class="page-title" data-t="sections.log"></h2></header>
+            <label class="input wide search">
+              <input id="log-search" type="text" maxlength="40" data-t-placeholder="log.search" data-t-aria-label="log.search" autocomplete="off" spellcheck="false" />
+            </label>
+            <div class="page-scroll fills" id="log-filters"></div>
+          </div>
+          <div class="page">
+            <header class="page-head">
+              <h2 class="page-title" id="log-title"></h2>
+              <p class="remark" id="log-count"></p>
+            </header>
+            <div class="ledger" id="log-table" role="table" data-t-aria-label="sections.log">
+              <div class="ledger-head" id="log-columns" role="row"></div>
+              <div class="page-scroll fills" id="log-lines" role="rowgroup"></div>
+            </div>
+          </div>
+        </section>
+
+        <header class="book-foot">
+          <h1 class="ornate" data-t="title"></h1>
+          <p id="roles"></p>
+        </header>
+        <footer class="book-foot">
+          <p id="hint"></p>
+          <button class="button quiet" id="close" type="button" data-t="close"></button>
+        </footer>
+      </div>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/crests.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="kit/pages.js"></script>
+    <script src="kit/book.js"></script>
+    <script src="panel.js"></script>
+    <script src="slips.js"></script>
+    <script src="list.js"></script>
+    <script src="log.js"></script>
+    <script src="players.js"></script>
+    <script src="life.js"></script>
+    <script src="itemslip.js"></script>
+    <script src="sheets.js"></script>
+    <script src="sections.js"></script>
+    <script src="cup.js"></script>
+    <script src="placeform.js"></script>
+    <script src="places.js"></script>
+    <script src="desks.js"></script>
+    <script src="settings.js"></script>
+    <script src="settingslip.js"></script>
+    <script src="placepreview.js"></script>
+    <script src="managepreview.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

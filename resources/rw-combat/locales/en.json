@@ -1,0 +1,62 @@
+{
+  "potion": {
+    "name": "Wiggenweld Potion"
+  },
+  "wing": {
+    "title": "Hospital wing",
+    "woken": "You wake up in the hospital wing.",
+    "wokenWeak": "You wake up in the hospital wing and stay weakened for a while.",
+    "recovered": "You have your strength back.",
+    "noArea": "The game does not know your area right now. Try again in a moment.",
+    "wrongArea": "That does not work here. The hospital wing has to be in the castle or on the grounds.",
+    "set": "Hospital wing set. From now on, whoever was unconscious wakes up here.",
+    "noneSet": "No hospital wing is set.",
+    "removed": "Hospital wing removed. Until a new one is set, the way leads to {fallback}.",
+    "missing": "No hospital wing is set yet, until then the way leads to {fallback}. Stand next to a bed and use /hospitalwing set.",
+    "shown": "Hospital wing: {area} ({x}, {y}, {z})",
+    "staffOnly": "The staff decide where the hospital wing is.",
+    "usage": "This is how it works: /hospitalwing set, /hospitalwing remove, /hospitalwing show.",
+    "failed": "That did not work. The details are in the server log."
+  },
+  "help": {
+    "title": "Helping up",
+    "tooFar": "You are too far away. Stay close while you help somebody up.",
+    "healerOnly": "Right now only a healer on duty can help somebody up.",
+    "needsPotion": "You need a {potion} for that, or you fetch a healer.",
+    "gone": "{name} is no longer lying here.",
+    "potionGone": "Your {potion} is gone.",
+    "done": "You have helped {name} up.",
+    "received": "{name} has helped you up. You are still unsteady on your feet.",
+    "nobody": "Nobody you could help up is lying near you."
+  },
+  "setup": {
+    "title": "Hospital wing",
+    "wing": {
+      "name": "Waking place",
+      "about": "Whoever was unconscious and got no help wakes up here. It has to be in the castle or outside on the big map.",
+      "missing": "The waking place is missing. Until it is set, unconscious characters wake up at the game's own hospital wing."
+    }
+  },
+  "page": {
+    "title": "Unconscious",
+    "potionFallback": "healing potion",
+    "downed": {
+      "title": "You are unconscious",
+      "until": "until you wake up in the hospital wing",
+      "soon": "You are about to wake up in the hospital wing",
+      "helper": "{name} is helping you up.",
+      "advice": "A healer or somebody with a {potion} can help you up before that."
+    },
+    "weak": {
+      "title": "Weakened",
+      "remaining": "{time} left"
+    },
+    "help": {
+      "helping": "You are helping up",
+      "near": "Unconscious next to you",
+      "stay": "Stay close until it is done.",
+      "action": "help up",
+      "menu": "You find helping up in the radial menu."
+    }
+  }
+}

@@ -1,0 +1,134 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.preview {
+  background: linear-gradient(#9fb6cf, #d9c7a6 46%, #5d6f4c 47%, #33402f);
+}
+
+.page .input input,
+.slip .input input {
+  font: 400 2.3rem/1 var(--rw-ornate);
+}
+
+.page-head .input {
+  margin-top: 1.4rem;
+}
+
+.name-form .input {
+  margin-top: 2rem;
+}
+
+.name-form .page-actions {
+  margin-top: 1.2rem;
+}
+
+.reason {
+  color: var(--rw-ember);
+}
+
+#bearing {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 2.6rem;
+}
+
+#medallion {
+  flex: none;
+  width: 24rem;
+  height: 24rem;
+  overflow: visible;
+}
+
+#pet-state {
+  font: 400 2.3rem/1.25 var(--rw-ornate);
+  text-wrap: balance;
+}
+
+#pet-mood {
+  margin-top: .6rem;
+  color: var(--rw-paper-muted);
+}
+
+.satiety,
+.satiety-track {
+  fill: none;
+  stroke: var(--rw-gold-light);
+  stroke-width: 4;
+  stroke-linecap: round;
+  transition: stroke 500ms;
+}
+
+.satiety-track {
+  stroke: rgb(var(--rw-gold-rgb) / .14);
+}
+
+[data-mood="hungry"] .satiety {
+  stroke: var(--rw-ember);
+}
+
+[data-mood="hungry"] #pet-mood,
+[data-mood="starving"] #pet-state {
+  color: var(--rw-ember);
+}
+
+.portrait {
+  overflow: visible;
+  transition: opacity 500ms;
+}
+
+.away .portrait {
+  opacity: .42;
+}
+
+.portrait .fur {
+  fill: rgb(var(--rw-gold-rgb) / .1);
+  stroke: var(--rw-gold-light);
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+}
+
+.portrait .detail {
+  fill: none;
+  stroke: var(--rw-gold);
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.portrait .eye {
+  fill: var(--rw-gleam);
+}
+
+.portrait .pupil {
+  fill: var(--rw-book-page);
+}
+
+.portrait .solid {
+  fill: var(--rw-gold-light);
+}
+
+#paw {
+  align-self: center;
+  width: 28rem;
+  height: 28rem;
+  margin: auto 0;
+  opacity: .5;
+}
+
+#place {
+  margin-top: 1rem;
+}
+
+.level .leader,
+.level em {
+  display: none;
+}
+
+.page-band .page-actions {
+  margin-top: 0;
+}
+
+.page-scroll .page-sigil {
+  display: block;
+  margin: 10rem auto 0;
+}

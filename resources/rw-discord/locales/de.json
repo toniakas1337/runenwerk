@@ -1,0 +1,7 @@
+{
+  "outage": "{sender}Die Discord-Prüfung ist gerade nicht erreichbar. Versuch es in ein paar Minuten noch einmal.",
+  "noAccount": "{sender}Dein Client hat keine geprüfte Konto-Id gesendet. Aktualisiere ArcaneMP und versuch es noch einmal.",
+  "left": "{sender}Dein verbundenes Discord-Konto ist nicht mehr auf unserem Discord. Tritt wieder bei{invite} und versuch es dann noch einmal.",
+  "unconfirmed": "{sender}Bestätige zuerst in unserem Discord{invite} im Kanal \"{channel}\" dein Alter und die Regeln. Danach hier noch einmal versuchen.",
+  "unlinked": "{sender}Dein Spiel ist noch nicht mit Discord verbunden. Dein Code: {code} (15 Minuten gültig, gib ihn niemandem). Tritt unserem Discord bei{invite}, bestätige dort Alter und Regeln und klick im Kanal \"{channel}\" auf \"Code einlösen\". Danach hier noch einmal versuchen."
+}

@@ -1,0 +1,77 @@
+{
+  "error": {
+    "failed": "That did not work. Try again in a moment."
+  },
+  "challenge": {
+    "noCharacter": "Choose a character first.",
+    "inDuel": "You are already in a duel.",
+    "alreadyChallenging": "You have already challenged somebody.",
+    "alreadyChallenged": "Somebody has already challenged you. Answer that first.",
+    "selfLocked": "You cannot cast right now, so you cannot challenge anybody either.",
+    "opponentInDuel": "{name} is in a duel right now.",
+    "opponentBusy": "{name} has another challenge open right now.",
+    "opponentLocked": "{name} cannot cast right now.",
+    "cooldown": {
+      "one": "Wait one more second before you challenge {name} again.",
+      "other": "Wait another {count} seconds before you challenge {name} again."
+    },
+    "received": "{name} challenges you to a duel.",
+    "unanswered": "{name} did not answer.",
+    "expired": "The challenge from {name} has expired.",
+    "none": "Nobody has challenged you right now.",
+    "noneOpen": "There is no open challenge for that right now.",
+    "withdrawn": "{name} withdraws the challenge.",
+    "declined": "{name} turns the duel down.",
+    "gone": "{name} is no longer here, the challenge is off."
+  },
+  "start": {
+    "locked": "One of you cannot cast right now, the duel does not take place.",
+    "tooFar": "You are standing too far apart, the duel does not take place.",
+    "failed": "No duel can begin right now. Try again in a moment."
+  },
+  "forfeit": {
+    "none": "You are not in a duel."
+  },
+  "target": {
+    "noArea": "The game does not know your area right now. Try again in a moment.",
+    "nobody": "Nobody you could challenge is standing near you.",
+    "several": "That fits several people near you. Write the name more exactly or use /duel #number.",
+    "noMatch": "Nobody near you fits “{word}”."
+  },
+  "result": {
+    "won": "You won.",
+    "lost": "You lost.",
+    "draw": "A draw.",
+    "aborted": "The duel was called off."
+  },
+  "announce": {
+    "win": "{winner} has beaten {loser} in a duel.",
+    "forfeit": "{loser} has forfeited the duel against {winner}.",
+    "draw": "The duel between {a} and {b} ends in a draw.",
+    "distance": "The duel between {a} and {b} was called off because the two are too far apart.",
+    "gone": "The duel between {a} and {b} was called off because {loser} is no longer here.",
+    "death": "The duel between {a} and {b} was called off."
+  },
+  "chat": {
+    "author": "Duel"
+  },
+  "page": {
+    "title": "Duel",
+    "heading": {
+      "challenged": "Challenged to a duel by",
+      "challenging": "You are challenging",
+      "countdown": "Duel against",
+      "running": "In a duel against",
+      "end": "Duel against"
+    },
+    "remaining": {
+      "seconds": "{seconds} s left",
+      "clock": "{time} left"
+    },
+    "accept": "accept",
+    "decline": "decline",
+    "withdraw": "withdraw",
+    "forfeitHint": "forfeit in the radial menu",
+    "starting": "About to begin"
+  }
+}

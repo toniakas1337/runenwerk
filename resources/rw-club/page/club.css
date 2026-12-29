@@ -1,0 +1,33 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+:root {
+  --rw-silk-1: var(--rw-silk-club);
+}
+
+.preview {
+  background: linear-gradient(#9fb6cf, #d9c7a6 46%, #5d6f4c 47%, #33402f);
+}
+
+#reader {
+  overflow: hidden;
+  max-width: 40rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.number {
+  font-variant-numeric: lining-nums tabular-nums;
+  text-align: right;
+}
+
+.hue {
+  flex: none;
+  width: .9rem;
+  height: .9rem;
+  background: var(--rw-house);
+  transform: rotate(45deg);
+}
+
+.book.busy button {
+  cursor: progress;
+}

@@ -1,0 +1,39 @@
+{
+  "name": "rw-rumors",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The rumour mill: anonymous notes left at places or slipped to somebody, notice boards, and gossip that hangs in the corridors and loses its words on the way.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/rumors.css",
+      "page/sheet.css",
+      "page/board.css",
+      "page/staff.css",
+      "page/common.js",
+      "page/sheet.js",
+      "page/writing.js",
+      "page/talk.js",
+      "page/satchel.js",
+      "page/board.js",
+      "page/found.js",
+      "page/staff.js",
+      "page/places.js",
+      "page/rumors.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "rumors": ["suspension"] },
+    "requires": ["characters", "db", "notify", "world"],
+    "optional": ["permissions", "groups", "jobs", "downed", "school", "admin", "chronicle"]
+  }
+}

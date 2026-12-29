@@ -1,0 +1,51 @@
+{
+  "name": "rw-panel",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Staff panel in the game: players, own tools, places, management pages, settings, house cup, server and log in one window.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/panel.css",
+      "page/players.css",
+      "page/sheets.css",
+      "page/sections.css",
+      "page/log.css",
+      "page/places.css",
+      "page/manage.css",
+      "page/slips.js",
+      "page/list.js",
+      "page/panel.js",
+      "page/players.js",
+      "page/sheets.js",
+      "page/sections.js",
+      "page/log.js",
+      "page/cup.js",
+      "page/places.js",
+      "page/placeform.js",
+      "page/placepreview.js",
+      "page/desks.js",
+      "page/settings.js",
+      "page/settingslip.js",
+      "page/life.js",
+      "page/itemslip.js",
+      "page/managepreview.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [
+      { "name": "rw-core", "version": "0.3.0" }
+    ],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters", "permissions", "admin", "db"],
+    "optional": ["groups", "house", "jobs", "money", "needs", "downed", "inventory", "school", "paper"]
+  }
+}

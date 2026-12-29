@@ -1,0 +1,26 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.preview {
+  background: linear-gradient(#9fb6cf, #d9c7a6 46%, #5d6f4c 47%, #33402f);
+}
+
+#foot-title {
+  overflow: hidden;
+  margin-right: 2rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#classes {
+  margin-bottom: 1rem;
+}
+
+#chosen-about {
+  max-width: 54rem;
+  padding-bottom: 2rem;
+  font: italic 400 2.3rem/1.35 var(--rw-ornate);
+}
+
+#chosen-place {
+  padding-top: 1.4rem;
+}

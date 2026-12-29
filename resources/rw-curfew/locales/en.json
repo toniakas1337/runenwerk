@@ -1,0 +1,149 @@
+{
+  "title": "Curfew",
+  "noCharacter": "Choose a character first.",
+  "notReady": "The punishment book is not ready yet. Try again in a moment.",
+  "failed": "That did not work. Please try again in a moment.",
+  "roles": {
+    "teacher": "teacher",
+    "prefect": "prefect",
+    "caretaker": "caretaker"
+  },
+  "catch": {
+    "forbidden": "Only teachers, prefects and the caretaker on duty may catch students.",
+    "daytime": "There is no curfew right now, everybody may walk the corridors.",
+    "nobody": "Nobody in front of you should be in bed by now.",
+    "gone": "Too late, the moment has passed.",
+    "again": "{name} has only just been caught.",
+    "wait": {
+      "one": "Listen into the corridor for another second first.",
+      "other": "Listen into the corridor for another {count} seconds first."
+    },
+    "reason": "{name} was out during curfew",
+    "done": "Caught! You have put {student} in the punishment book.",
+    "donePoints": {
+      "one": "Caught! You have put {student} in the punishment book. That costs {house} one point.",
+      "other": "Caught! You have put {student} in the punishment book. That costs {house} {count} points."
+    },
+    "caught": "{catcher} caught you during curfew. It is in the punishment book now.",
+    "caughtPoints": {
+      "one": "{catcher} caught you during curfew. That costs {house} one point.",
+      "other": "{catcher} caught you during curfew. That costs {house} {count} points."
+    }
+  },
+  "lookUp": {
+    "forbidden": "Only teachers, prefects and the caretaker on duty may look things up in the punishment book.",
+    "gone": "You have to stand next to each other for that."
+  },
+  "measure": {
+    "forbidden": "Only the staff may measure places.",
+    "unknown": "The game has not reported your place yet.",
+    "outside": "Region {region}, not part of the castle. Position {x}, {y}, {z}.",
+    "allowed": "Region {region}, your character may be here at night. Position {x}, {y}, {z}.",
+    "closed": "Region {region}, the curfew applies here at night. Position {x}, {y}, {z}."
+  },
+  "chronicle": {
+    "caught": "{catcher} caught me in the corridor tonight. Next time I am taking my shoes off.",
+    "catcher": "{student} tried to sneak past me at night. It did not work."
+  },
+  "setup": {
+    "title": "Curfew",
+    "name": "Places allowed at night",
+    "about": "We recognise common rooms and the hospital wing by the name of the region. Stand inside and check here whether that is right. If not, allow the place yourself.",
+    "label": "Name of the place",
+    "who": "Who may be here at night?",
+    "radius": "Radius in metres",
+    "everyone": "Everybody",
+    "note": "{who}, within {metres} m",
+    "fromFile": "From the settings {number}",
+    "saved": "{title} is allowed at night ({who}).",
+    "removed": "{title} is no longer allowed at night.",
+    "gone": "This place no longer exists.",
+    "badTitle": "The name needs between {min} and {max} characters.",
+    "badHouse": "This house does not exist.",
+    "badRadius": "The radius is between 1 and {max} metres.",
+    "tooMany": "No more than {max} places are possible. Remove one first.",
+    "here": {
+      "outside": "You are outside the castle, there is no curfew here. Region: {region}",
+      "open": "Everybody may be here at night. Region: {region}",
+      "houses": "Only these houses may be here at night: {houses}. Region: {region}",
+      "closed": "Nobody may be here at night. Region: {region}"
+    }
+  },
+  "page": {
+    "title": "Punishment book",
+    "close": "Close",
+    "state": {
+      "on": "Curfew",
+      "off": "The corridors are open"
+    },
+    "hours": "{start} to {end}",
+    "dial": "Night clock",
+    "tabs": {
+      "label": "Pages of the punishment book",
+      "own": "About me",
+      "tonight": "Tonight",
+      "person": "Look up"
+    },
+    "houses": {
+      "gryffindor": "Gryffindor",
+      "hufflepuff": "Hufflepuff",
+      "ravenclaw": "Ravenclaw",
+      "slytherin": "Slytherin"
+    },
+    "count": {
+      "never": "Never caught",
+      "one": "Caught once",
+      "other": "Caught {count} times"
+    },
+    "spanYear": "this school year",
+    "spanDays": {
+      "one": "since yesterday",
+      "other": "in the last {count} days"
+    },
+    "lost": {
+      "one": "{count} house point lost",
+      "other": "{count} house points lost"
+    },
+    "points": {
+      "none": "no points lost",
+      "one": "{count} point",
+      "other": "{count} points"
+    },
+    "caughtBy": "by {name}",
+    "caughtByRole": "by {name}, {role}",
+    "tonightCount": {
+      "one": "Somebody was caught once",
+      "other": "Somebody was caught {count} times"
+    },
+    "tonightNote": "since the last curfew began",
+    "empty": {
+      "own": "There is nothing about you in here. Either you sleep at night, or you are good.",
+      "tonight": "Nobody has been written down tonight.",
+      "person": "There is nothing about {name} in here.",
+      "choose": "Pick somebody above."
+    },
+    "nearby": {
+      "choose": "Standing next to you",
+      "nobody": "To look somebody up, they have to stand within {metres} metres of you."
+    },
+    "bell": {
+      "startTitle": "The night bell rings",
+      "nightTitle": "It is curfew",
+      "endTitle": "Morning is breaking",
+      "start": {
+        "student": "Off to the common room. Whoever is still about had better be quiet.",
+        "catcher": "The students belong in bed now. Time for a round through the corridors.",
+        "other": "The day is over for the students. You may still walk the castle."
+      },
+      "night": {
+        "student": "You should be in your common room by now. Do not get caught.",
+        "catcher": "Whoever is still sneaking through the corridors belongs in bed.",
+        "other": "The students should be asleep. You may still walk the castle."
+      },
+      "end": "The curfew is over, the corridors belong to everybody again.",
+      "hint1": "Was that something …?",
+      "hint2": "Somewhere close by a floorboard creaks.",
+      "hint3": "You hear quiet footsteps."
+    }
+  }
+}

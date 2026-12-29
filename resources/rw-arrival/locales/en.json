@@ -1,0 +1,138 @@
+{
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw",
+    "slytherin": "Slytherin"
+  },
+  "places": {
+    "platform": "Platform",
+    "ollivander": "Ollivander",
+    "hat": "Sorting Hat"
+  },
+  "platform": {
+    "name": "Hogsmeade platform",
+    "text": "You arrive in Hogsmeade by train."
+  },
+  "shop": {
+    "name": "Buy a wand",
+    "text": "Ollivander's wands",
+    "keeper": "Gerbold Ollivander",
+    "marker": "Ollivander",
+    "route": "To Ollivander"
+  },
+  "wand": {
+    "lock": "No wand yet",
+    "notHere": "You have to stand in Ollivander's shop for that.",
+    "reminder": {
+      "title": "Still without a wand",
+      "text": "The marker leads you to Ollivander."
+    },
+    "welcome": {
+      "title": "Your first day",
+      "text": "Before you head to the castle, you need a wand. There are {amount} galleons of start money in your pouch. The marker leads you to Ollivander.",
+      "yes": "Off to Ollivander"
+    },
+    "owned": {
+      "title": "Ollivander",
+      "text": "You already have your wand. Take good care of it."
+    },
+    "scene": {
+      "name": "Your first wand",
+      "text": "Ollivander looks you over, disappears between the shelves and comes back with a slim box.",
+      "short": "You do not have enough with you. Ollivander takes what you have.",
+      "bought": "It sits well in your hand."
+    },
+    "offer": {
+      "title": "Ollivander's wands",
+      "text": "Ollivander looks you over, disappears between the shelves and comes back with a slim box. Your first wand costs {price} galleons.",
+      "yes": "Buy the wand",
+      "no": "Later"
+    },
+    "bought": {
+      "title": "Your wand",
+      "short": "You only have {paid} galleons on you. Ollivander takes them and lets the rest go. The Sorting Hat is waiting in the castle. The way there takes a moment to load.",
+      "full": "It sits well in your hand. The Sorting Hat is now waiting for you in the castle. The way there takes a moment to load."
+    }
+  },
+  "hat": {
+    "destination": "Great Hall",
+    "current": "You are in {house}.",
+    "reason": {
+      "wish": "Preferred house",
+      "alternative": "Alternative house"
+    }
+  },
+  "noCharacter": "Choose a character first.",
+  "staff": {
+    "only": "This command is reserved for the staff.",
+    "failed": "That did not work. The server log has the details.",
+    "noArea": "The game does not know your area right now. Try again in a moment.",
+    "saved": "{name} saved. It applies right away.",
+    "removed": "{name} removed.",
+    "placeSet": "{name}: set ({area})",
+    "placeMissing": "{name}: still missing",
+    "usage": "Set at your position: /arrival platform, /arrival ollivander, /arrival hat. Remove: /arrival ollivander remove",
+    "usageReset": "Repeat the arrival of your own character: /arrival reset",
+    "unknown": "I do not know that. Possible are platform, ollivander, hat and reset.",
+    "reset": "The arrival of this character starts over.",
+    "resetReason": "Arrival reset"
+  },
+  "client": {
+    "cannotOpen": "The ceremony cannot be opened right now. Type /sorting into the chat to try again."
+  },
+  "setup": {
+    "title": "Arrival",
+    "platform": {
+      "about": "New characters arrive here before they walk into the village for the first time.",
+      "missing": "The platform is missing. Until it is set, new characters end up wherever the game puts them."
+    },
+    "ollivander": {
+      "about": "Ollivander stands here and sells new characters their wand. He faces the way you are facing.",
+      "missing": "Ollivander is missing. New characters skip the wand and go straight to the Sorting Hat."
+    },
+    "hat": {
+      "about": "We bring new characters here when the Sorting Hat picks their house.",
+      "missing": "The place for the Sorting Hat is missing. New characters get their house wherever they happen to stand."
+    }
+  },
+  "page": {
+    "title": "The Sorting Hat",
+    "selection": "The Choice",
+    "verdict": "The Hat has decided",
+    "putOn": "Put on the Hat",
+    "continue": "Continue",
+    "hint": "You only end up in your alternative house if your preferred house is clearly fuller than the others right now.",
+    "thinking": {
+      "first": "Hm. Let's see who we have here.",
+      "second": "There is quite a lot in you, I can see that.",
+      "third": "Yes. I know where you belong."
+    },
+    "greeting": {
+      "named": "{name}, the Hat wants to know where you are drawn to.",
+      "plain": "The Hat wants to know where you are drawn to."
+    },
+    "prompt": {
+      "wish": "First choose the house you wish for.",
+      "alternative": "And now your alternative house.",
+      "both": "Preferably {wish}, otherwise {alternative}."
+    },
+    "role": {
+      "wish": "Preferred house",
+      "alternative": "Alternative house"
+    },
+    "motto": {
+      "gryffindor": "Courage and determination",
+      "hufflepuff": "Loyalty and hard work",
+      "ravenclaw": "Wit and curiosity",
+      "slytherin": "Ambition and cunning"
+    },
+    "welcome": "Welcome to {house}.",
+    "full": "{wish} is too full right now. The Hat sends you to {house}, your alternative house.",
+    "error": {
+      "interrupted": "The ceremony was interrupted. Type /sorting into the chat and it starts again.",
+      "same": "Preferred house and alternative house have to be two different houses.",
+      "unsure": "The Hat is not sure right now. Try again in a moment."
+    }
+  }
+}

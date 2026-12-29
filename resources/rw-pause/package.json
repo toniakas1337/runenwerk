@@ -1,0 +1,32 @@
+{
+  "name": "rw-pause",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pause menu on Esc: a letter to the character with map, inventory, gear, the books of the other modules, the settings and quitting the game.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/pause.css",
+      "page/envelope.css",
+      "page/motifs.js",
+      "page/letter.js",
+      "page/live.js",
+      "page/pause.js",
+      "page/preview.js",
+      "page/art/**",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters"],
+    "optional": ["house", "school", "money"]
+  }
+}

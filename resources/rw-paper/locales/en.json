@@ -1,0 +1,448 @@
+{
+  "title": "School newspaper",
+  "failed": "That did not work. Try again in a moment.",
+  "tooFast": "Not so hasty. Give it a moment.",
+  "notReady": "The newspaper office is only just opening. Try again in a moment.",
+  "noCharacter": "Choose a character first.",
+  "notAllowed": "Only our staff can do that.",
+  "unknownName": "Unknown",
+  "remarkMissing": "Write a few words about why.",
+  "remarkLong": "That is too long. {max} characters are the limit.",
+  "paper": {
+    "name": "The Gargoyle",
+    "motto": "Sits up high, hears everything, never holds it in.",
+    "dateline": "{day} {year}",
+    "isOut": "Issue no. {number} is out. You find it at the newspaper stands and in your menu."
+  },
+  "sections": {
+    "news": "News from the castle",
+    "sport": "Sport and duels",
+    "gossip": "Whispers",
+    "opinion": "Opinion",
+    "stories": "Stories",
+    "notices": "Notices"
+  },
+  "issues": {
+    "none": "There is no issue yet.",
+    "gone": "This issue no longer exists.",
+    "retracted": "Issue no. {number} is withdrawn.",
+    "toldRetracted": "Our staff has withdrawn issue no. {number}.",
+    "takenAway": "This issue has just been changed. Open it again."
+  },
+  "write": {
+    "gone": "This article no longer exists.",
+    "notOpen": "You cannot change this article right now.",
+    "suspended": "You may not write anything at the moment. Your rumour mill tells you until when.",
+    "tooManyOpen": "Your characters already have {max} articles started or handed in. Finish or delete one of them first.",
+    "enoughToday": "The editors take no more than {max} articles a day. Your text stays saved.",
+    "headlineLength": "The headline needs {min} to {max} characters.",
+    "tooShort": "The text is still too short. It should have at least {min} characters.",
+    "tooLong": "The text is too long. {max} characters are the limit.",
+    "blocked": "There is something in the text we do not want to read here. Please rewrite that part.",
+    "penLength": "The pen name needs {min} to {max} characters.",
+    "penLetters": "A pen name can have letters and numbers, and between them spaces, full stops, hyphens and apostrophes.",
+    "penTaken": "Somebody here already has that name. Choose another pen name.",
+    "submitted": "Your article is with the editors now.",
+    "submittedNoOffice": "Your article is handed in. There are no editors at the moment, so it waits until somebody takes care of it.",
+    "tooLate": "It is too late for that. The editors have already decided.",
+    "withdrawn": "You have taken the article back. It is a draft again.",
+    "discarded": "The article is deleted.",
+    "toldAccepted": "The editors have accepted your article “{headline}”.",
+    "toldReturned": "The editors have sent “{headline}” back to you. Their remark is with your articles.",
+    "toldPrinted": "Your article “{headline}” is in issue no. {number}.",
+    "toldRetracted": "Our staff has withdrawn your article “{headline}”. You find the reason with your articles.",
+    "toldNews": {
+      "one": "There is news about one of your articles. Have a look in the school newspaper.",
+      "other": "There is news about {count} of your articles. Have a look in the school newspaper."
+    }
+  },
+  "fee": {
+    "memo": "Fee for issue no. {number}",
+    "paid": {
+      "one": "A fee of one Galleon is in your account.",
+      "other": "A fee of {count} Galleons is in your account."
+    }
+  },
+  "chronicle": {
+    "firstArticle": "For the first time, an article of their own was printed in the school newspaper “{name}”."
+  },
+  "desk": {
+    "toldWaiting": "A new article is on the editors' desk: “{headline}”.",
+    "toldWithdrawn": "The article “{headline}” has been taken back.",
+    "toldPile": {
+      "one": "There is one article on the editors' desk.",
+      "other": "There are {count} articles on the editors' desk."
+    },
+    "gone": "The article is no longer on the desk.",
+    "changed": "The text has been changed in the meantime. Read it again before you decide.",
+    "own": "Somebody else has to decide about your own article.",
+    "corrected": "Your correction is saved.",
+    "correctedAgain": "Your correction is saved. The article is back on the desk and has to be accepted again.",
+    "accepted": "The article is accepted and can go into the next issue.",
+    "returned": "The article goes back with your remark."
+  },
+  "plan": {
+    "empty": "There is nothing in this issue yet.",
+    "full": "An issue has room for no more than {max} articles.",
+    "changed": "Something about the issue has just changed. Have another look at it.",
+    "tooFew": {
+      "one": "An issue needs at least one article.",
+      "other": "An issue needs at least {count} articles."
+    },
+    "tooSoon": {
+      "one": "The last issue is still too fresh. The next one can come out in an hour.",
+      "other": "The last issue is still too fresh. The next one can come out in {count} hours."
+    },
+    "published": "Issue no. {number} is out."
+  },
+  "office": {
+    "notEditor": "You are not one of the editors.",
+    "notChief": "Only the editor-in-chief can do that.",
+    "noName": "Enter a name.",
+    "unknown": "Nobody here is called {name}. Make sure to use the full name.",
+    "ambiguous": "There is more than one {name}. Please ask the technical staff.",
+    "already": "{name} already has this place or is one of the editors.",
+    "full": "There is no room left among the editors. {max} are the limit.",
+    "gone": "This person is no longer one of the editors.",
+    "appointed": "{name} now runs the school newspaper.",
+    "hired": "{name} is now one of the editors.",
+    "deputyOn": "The deputy is set.",
+    "deputyOff": "There is no deputy any more.",
+    "dismissed": "The place among the editors is free again.",
+    "resigned": "You are no longer one of the editors.",
+    "toldChief": "You now run the school newspaper. You find everything about it in the menu.",
+    "toldReplaced": "Somebody else runs the school newspaper now. Thank you for your work.",
+    "toldHired": "You are now one of the editors of the school newspaper.",
+    "toldDeputy": "You now stand in for the editor-in-chief when they are away for longer.",
+    "toldDismissed": "You are no longer one of the editors of the school newspaper.",
+    "vacant": "The school newspaper has no editor-in-chief. No new issue comes out until you appoint somebody.",
+    "chiefAbsent": {
+      "one": "The editor-in-chief of the school newspaper has not been here for a day.",
+      "other": "The editor-in-chief of the school newspaper has not been here for {count} days. You may need somebody new."
+    }
+  },
+  "texts": {
+    "gone": "This text can no longer be withdrawn.",
+    "retracted": "The text is withdrawn."
+  },
+  "reports": {
+    "sent": "Thank you. Our staff will look at the article.",
+    "own": "You wrote this article yourself.",
+    "already": "You have already reported this article.",
+    "tooMany": "You have just reported a lot. Wait a little or talk to our staff.",
+    "gone": "Nobody can read this article any more.",
+    "staff": "Somebody has reported an article in the school newspaper.",
+    "waiting": {
+      "one": "One article in the school newspaper has been reported. Please have a look at it.",
+      "other": "{count} articles in the school newspaper have been reported. Please have a look at them."
+    },
+    "ownArticle": "This is your own article. Somebody else on the staff has to deal with it.",
+    "nothingOpen": "There is no open report about this article any more.",
+    "dismissed": "The article stays. The reports are settled."
+  },
+  "stands": {
+    "spot": "Read {name}",
+    "badTitle": "The name of the stand needs {min} to {max} characters.",
+    "tooMany": "There can be no more than {max} newspaper stands.",
+    "noArea": "A newspaper stand cannot be put up here.",
+    "gone": "This newspaper stand no longer exists.",
+    "saved": "{title} now stands here.",
+    "removed": "{title} is taken down."
+  },
+  "setup": {
+    "title": "School newspaper",
+    "stand": {
+      "name": "Newspaper stands",
+      "about": "Players read and buy the school newspaper here.",
+      "missing": "There is no newspaper stand yet, nobody can get the paper.",
+      "label": "Name on the stand"
+    },
+    "desks": {
+      "stands": {
+        "group": "In the village and the castle",
+        "name": "Newspaper stands",
+        "about": "Put up newspaper stands and take them down again."
+      },
+      "office": {
+        "group": "What players write and found",
+        "name": "Newsroom of the school newspaper",
+        "about": "The desk of the newsroom: read articles, put issues together and manage the newspaper team."
+      },
+      "texts": {
+        "group": "What players write and found",
+        "name": "Articles of the school newspaper",
+        "about": "Withdraw printed articles and adverts that cannot stay as they are."
+      }
+    }
+  },
+  "page": {
+    "title": "School newspaper",
+    "close": "Close",
+    "back": "Back",
+    "hint": "Esc takes you back.",
+    "reason": "Reason",
+    "noHeadline": "No headline yet",
+    "byPenName": "{byline}, who is really {author}",
+    "bySection": "{section}, {byline}",
+    "sections": {
+      "label": "Sections",
+      "issues": "Issues",
+      "mine": "My articles",
+      "desk": "Editors' desk",
+      "plan": "Next issue",
+      "office": "Editors",
+      "texts": "All texts",
+      "stands": "Stands"
+    },
+    "status": {
+      "draft": "draft",
+      "submitted": "handed in",
+      "returned": "sent back",
+      "accepted": "accepted",
+      "printed": "printed",
+      "retracted": "withdrawn",
+      "discarded": "deleted"
+    },
+    "issues": {
+      "title": "All issues",
+      "number": "Issue no. {number}",
+      "none": "No issue has come out yet.",
+      "noneHint": "The first issue needs articles. Go to your articles and simply start writing.",
+      "isRetracted": "withdrawn by our staff",
+      "gap": "Withdrawn article",
+      "report": "Report",
+      "reportTitle": "Report the article",
+      "reportText": "What is wrong with “{headline}”? Only our staff reads your report.",
+      "reportDo": "Report",
+      "isReported": "Reported by you.",
+      "read": "Read",
+      "retract": "Withdraw",
+      "retractTitle": "Withdraw issue no. {number}?",
+      "retractText": "Nobody can read it after that, and it cannot be undone. The reason goes to everybody who wrote in it.",
+      "retractDo": "Withdraw"
+    },
+    "mine": {
+      "title": "My articles",
+      "create": "New article",
+      "none": "You have not written anything yet.",
+      "choose": "Pick an article on the left.",
+      "how": "Write about what happens in the castle. The editors read your article and accept it, or send it back to you with a remark. Accepted articles go into one of the next issues.",
+      "changed": "{section}, last on {day}",
+      "blank": "There is no text here yet.",
+      "edit": "Keep writing",
+      "withdraw": "Take back",
+      "discard": "Delete",
+      "discardTitle": "Delete the article?",
+      "discardText": "“{headline}” will be gone and cannot be brought back.",
+      "discardDo": "Delete",
+      "corrected": "The editors have revised the text.",
+      "printedIn": "Printed in issue no. {number}.",
+      "remarkTitle": "Remark from the editors",
+      "reasonTitle": "Reason given by our staff",
+      "notes": {
+        "draft": "Only you can see the draft.",
+        "submitted": "With the editors. You cannot change it for now.",
+        "returned": "Revise it and hand it in again.",
+        "accepted": "Accepted, waiting for an issue.",
+        "printed": "Printed.",
+        "retracted": "Our staff has withdrawn it."
+      }
+    },
+    "write": {
+      "title": "Write an article",
+      "correctTitle": "Revise an article",
+      "headline": "Headline",
+      "section": "Section",
+      "byline": "Who signs it?",
+      "penName": "Pen name, if you do not want to sign with your own",
+      "honest": "A pen name hides you from the readers. The editors and our staff still see who you are.",
+      "honestHidden": "A pen name hides you from the readers and the editors. Our staff still sees who you are.",
+      "outside": "Printed articles are also on our website and in Discord.",
+      "remark": "Remark from the editors: {remark}",
+      "body": "Text of the article",
+      "placeholder": "What happened, who was there, and why should anybody read it?",
+      "submit": "Hand in",
+      "keepCorrection": "Save",
+      "count": "{amount} of {max} characters",
+      "missing": {
+        "one": "One more character and it is long enough",
+        "other": "{count} more characters and it is long enough"
+      },
+      "saving": "Saving …",
+      "saved": "Draft saved",
+      "notSaved": "Not saved yet, we keep trying",
+      "dropTitle": "Drop the correction?",
+      "dropText": "Your changes to this article are not saved yet.",
+      "dropDo": "Drop it",
+      "dropNot": "Keep writing"
+    },
+    "desk": {
+      "title": "Editors' desk",
+      "submitted": "To read",
+      "accepted": "Accepted",
+      "isPlaced": "in the issue",
+      "none": "The desk is empty.",
+      "noneHint": "As soon as somebody hands in an article, it is here.",
+      "choose": "Pick an article on the left.",
+      "isCorrected": "Revised by the editors.",
+      "ownHint": "This is your own article. Somebody else has to revise and accept it.",
+      "accept": "Accept",
+      "correct": "Revise",
+      "return": "Send back",
+      "returnTitle": "Send the article back",
+      "returnText": "What should be different about “{headline}”? Only the person who wrote it gets your remark.",
+      "returnDo": "Send back",
+      "remark": "Remark"
+    },
+    "plan": {
+      "hint": "{min} to {max} articles. The first one gets the front page.",
+      "fee": {
+        "one": "Writing earns one Galleon.",
+        "other": "Writing earns {count} Galleons."
+      },
+      "none": "Take articles from the right into the issue.",
+      "free": "Accepted articles",
+      "noFree": "No accepted article is waiting here.",
+      "lead": "Front page, {signed}",
+      "length": {
+        "one": "{amount} character",
+        "other": "{amount} characters"
+      },
+      "place": "Take in",
+      "unplace": "Take out",
+      "up": "Move forward",
+      "down": "Move back",
+      "preview": "Preview",
+      "publish": "Publish",
+      "publishTitle": "Publish issue no. {number}?",
+      "publishDo": "Publish",
+      "sure": "Everybody can read it after that. You cannot change it any more.",
+      "sureOutside": "Everybody can read it after that, here in the game, on the website and in Discord. You cannot change it any more.",
+      "noChief": "Nothing comes out without an editor-in-chief. Our staff has to appoint somebody first.",
+      "onlyChief": "Only the editor-in-chief can publish.",
+      "standingIn": "You are standing in for the editor-in-chief.",
+      "missing": {
+        "one": "One article is still missing.",
+        "other": "{count} articles are still missing."
+      },
+      "wait": {
+        "one": "The next issue can come out in an hour.",
+        "other": "The next issue can come out in {count} hours."
+      }
+    },
+    "office": {
+      "title": "Editors",
+      "none": "There are no editors yet.",
+      "noChief": "Nobody runs the school newspaper at the moment.",
+      "away": {
+        "one": "The editor-in-chief has not been here for a day. The deputy may publish.",
+        "other": "The editor-in-chief has not been here for {count} days. The deputy may publish."
+      },
+      "roles": {
+        "chief": "Editor-in-chief",
+        "deputy": "Deputy",
+        "editor": "Editor"
+      },
+      "since": "since {day}",
+      "here": "Here right now.",
+      "seen": "Last here on {day}.",
+      "name": "Full name of the character",
+      "near": "Close to you right now",
+      "appointTitle": "Appoint an editor-in-chief",
+      "appointText": "Whoever runs it so far gives up the place.",
+      "appointDo": "Appoint",
+      "hireTitle": "Take on an editor",
+      "hireText": "Up to {max} people can help you.",
+      "hireDo": "Take on",
+      "deputyOn": "Make deputy",
+      "deputyOff": "No longer deputy",
+      "dismiss": "Dismiss",
+      "dismissTitle": "Dismiss from the editors?",
+      "dismissText": "{name} can no longer read articles before they come out.",
+      "dismissDo": "Dismiss",
+      "resign": "Resign",
+      "resignTitle": "Resign from the editors?",
+      "resignText": "You only come back if somebody takes you on again.",
+      "resignDo": "Resign",
+      "rulesTitle": "Who does what?",
+      "rules": {
+        "chief": "The editor-in-chief takes people on and publishes the issues. Our staff appoints them.",
+        "deputy": "The deputy may publish once the editor-in-chief has not been here for {days} days.",
+        "editor": "The editors read articles, revise them, accept them or send them back, and put the next issue together."
+      }
+    },
+    "texts": {
+      "title": "All texts",
+      "search": "Search by headline, text, pen name or full name",
+      "none": "Nothing has been handed in yet.",
+      "noHits": "We find nothing for that.",
+      "hint": "Every text that was handed in is here, with the real name behind it. You do not see drafts nobody has handed in yet.",
+      "choose": "Pick a text on the left.",
+      "author": "Written by",
+      "account": "{name}, account {id}",
+      "penName": "Pen name",
+      "state": "State",
+      "reported": "Reported",
+      "others": "Other texts",
+      "reports": {
+        "one": "one report",
+        "other": "{count} reports"
+      },
+      "reportsTitle": "Reports",
+      "ban": "Writing ban",
+      "banNote": "Until {moment}, set in the rumour mill, where it can also be lifted. Reason: {reason}",
+      "versions": {
+        "submitted": "As it was handed in",
+        "corrected": "As the editors revised it"
+      },
+      "keep": "Let it stand",
+      "keepTitle": "Let the article stand?",
+      "keepText": "“{headline}” stays as it is and the reports are settled. Only our staff reads the reason.",
+      "keepDo": "Let it stand",
+      "logTitle": "History",
+      "log": {
+        "submit": "Handed in",
+        "withdraw": "Taken back",
+        "accept": "Accepted",
+        "return": "Sent back",
+        "correct": "Revised",
+        "keep-article": "Reports settled by our staff",
+        "retract-article": "Withdrawn by our staff"
+      },
+      "retract": "Withdraw",
+      "retractTitle": "Withdraw the text?",
+      "retractText": "“{headline}” will not be printed then. The reason goes to the person who wrote it.",
+      "retractPrinted": "“{headline}” disappears from the printed issue, and that cannot be undone. The reason goes to the person who wrote it.",
+      "retractDo": "Withdraw"
+    },
+    "stands": {
+      "title": "Newspaper stands",
+      "create": "New stand",
+      "createHint": "It goes where you are standing. There can be up to {max}.",
+      "createDo": "Put up",
+      "name": "Name of the stand",
+      "hint": "Everybody reads the latest issue here. To move it, take it down and put it up again in the new place.",
+      "remove": "Take down",
+      "removeDo": "Take down",
+      "sure": "The stand also disappears from the map. The issues are kept."
+    },
+    "reader": {
+      "label": "Newspaper",
+      "issues": "All issues",
+      "write": "Write something",
+      "report": "Report",
+      "leave": "Put away",
+      "back": "Previous page",
+      "forward": "Next page",
+      "page": "Page {page} of {pages}",
+      "pageNumber": "Page {number}",
+      "index": "In this issue",
+      "preview": "Preview, not out yet",
+      "retracted": {
+        "one": "One article has been withdrawn.",
+        "other": "{count} articles have been withdrawn."
+      },
+      "colophon": "Written by you. The editors are glad about every new article."
+    }
+  }
+}

@@ -1,0 +1,267 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.area {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  visibility: hidden;
+}
+
+.area.shown,
+.area.leaving {
+  visibility: visible;
+}
+
+.area.shown {
+  pointer-events: auto;
+}
+
+.area.leaving {
+  animation: fade-out 150ms ease-in both;
+}
+
+.area:not(.shown) * {
+  animation: none !important;
+}
+
+.area.shown .part {
+  animation: gather 240ms var(--rw-soft) backwards;
+  animation-delay: calc(var(--delay) + var(--n, 0) * 26ms);
+}
+
+.area > .sentence {
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+}
+
+#character {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 3.4rem;
+  display: grid;
+  justify-items: center;
+}
+
+#character-crest {
+  width: 6.6rem;
+  height: 7.9rem;
+  filter: drop-shadow(0 0 1.2rem rgb(var(--rw-house-rgb) / .7));
+}
+
+#character-crest .crest {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#character-name {
+  max-width: 44rem;
+  margin-top: 1.2rem;
+  font: italic 400 4.4rem/1 var(--rw-ornate);
+  text-align: center;
+  text-shadow: 0 0 2.6rem rgb(var(--rw-house-rgb) / .75), 0 0 .6rem rgb(var(--rw-ink-rgb) / 1);
+}
+
+#character-name.long {
+  font-size: 3.1rem;
+}
+
+#character-house {
+  margin-top: .8rem;
+  color: var(--rw-house-light);
+  font: 600 var(--rw-small) / 1 var(--rw-engraved);
+  letter-spacing: .14em;
+}
+
+#character-data {
+  position: absolute;
+  left: 5.6rem;
+  top: 22.4rem;
+  width: 48rem;
+  height: 33.6rem;
+}
+
+#character-data .star.lit .caption {
+  color: var(--rw-green);
+}
+
+#character-data .star.lit .remark {
+  color: var(--rw-paper-muted);
+}
+
+#treasure {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 5.8rem;
+  display: grid;
+  justify-items: center;
+}
+
+#coin {
+  width: 6.4rem;
+  height: 6.4rem;
+  overflow: visible;
+  transition: transform 700ms var(--rw-soft);
+}
+
+#coin:hover {
+  transform: rotateY(360deg);
+}
+
+.coin-edge {
+  fill: var(--rw-gold-deep);
+}
+
+.coin-face {
+  fill: var(--rw-gold);
+}
+
+.coin-ring {
+  fill: none;
+  stroke: var(--rw-gold-deep);
+  stroke-width: 1;
+  stroke-dasharray: 1.5 2.5;
+}
+
+.coin-rune {
+  fill: none;
+  stroke: var(--rw-metal-line);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.coin-gleam {
+  fill: none;
+  stroke: rgb(var(--rw-flare-rgb) / .8);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+#balance {
+  margin-top: .4rem;
+  color: var(--rw-gold-light);
+  font: 400 12rem/1 var(--rw-ornate);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 3.4rem rgb(var(--rw-gold-rgb) / .5), 0 0 .6rem rgb(var(--rw-ink-rgb) / 1);
+}
+
+#balance[data-length="medium"] {
+  padding: 1.3rem 0;
+  font-size: 9.4rem;
+}
+
+#balance[data-length="long"] {
+  padding: 2.6rem 0;
+  font-size: 6.8rem;
+}
+
+#balance-text {
+  max-width: 40rem;
+  margin-top: .2rem;
+  font: italic 400 2.3rem/1.1 var(--rw-ornate);
+  text-align: center;
+}
+
+#account-row {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 32rem;
+  display: grid;
+  justify-items: center;
+}
+
+#bank-note {
+  top: 40.6rem;
+  width: 41rem;
+}
+
+#hud-note {
+  top: 7.6rem;
+  width: 36rem;
+}
+
+#switches {
+  position: absolute;
+  left: 4.4rem;
+  top: 18.2rem;
+  width: 26.6rem;
+}
+
+#voice {
+  position: absolute;
+  left: 33.6rem;
+  top: 19.4rem;
+  width: 21.2rem;
+}
+
+#voice-tiers {
+  margin-top: 1rem;
+}
+
+.area > #voice-note {
+  left: 33.6rem;
+  top: 35.4rem;
+  width: 21.2rem;
+  margin: 0;
+  text-align: left;
+}
+
+#switches .switch {
+  height: 3.3rem;
+  white-space: nowrap;
+}
+
+#keys {
+  position: absolute;
+  left: 6.1rem;
+  top: 6.6rem;
+  width: 47rem;
+  height: 49.4rem;
+}
+
+#keys .leaf {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2.2rem;
+  padding-bottom: 3.6rem;
+}
+
+.key-list {
+  display: grid;
+  grid-template-columns: max-content minmax(0, max-content);
+  align-items: center;
+  gap: .9rem 1.6rem;
+  max-width: 100%;
+  line-height: 1.15;
+}
+
+.key-list kbd {
+  justify-self: end;
+}
+
+#keys-note {
+  width: 40rem;
+}
+
+.area.shown #coin {
+  animation: mint 620ms var(--rw-soft) backwards;
+  animation-delay: var(--delay);
+}
+
+@keyframes fade-out {
+  to { transform: scale(.93); opacity: 0; }
+}
+
+@keyframes mint {
+  from { transform: rotateY(540deg) scale(.4); opacity: 0; }
+}

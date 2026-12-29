@@ -1,0 +1,172 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+:root {
+  --rw-stage-width: 142;
+}
+
+#record {
+  --rw-halo-width: 176rem;
+  --rw-halo-height: 124rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6rem;
+}
+
+#night {
+  --rw-dial-size: 50rem;
+}
+
+#hours .night {
+  fill: rgb(var(--rw-house-rgb) / .3);
+  stroke: var(--rw-house-light);
+  stroke-width: .6;
+}
+
+#hours .hour {
+  fill: var(--rw-gold-light);
+  font: 600 7px var(--rw-engraved);
+  text-anchor: middle;
+}
+
+#hours .hand {
+  fill: var(--rw-gleam);
+}
+
+#moon {
+  width: 9rem;
+  height: 9rem;
+  fill: var(--rw-paper-muted);
+  opacity: .35;
+  transition: opacity 400ms, fill 400ms;
+}
+
+.curfew #moon {
+  fill: var(--rw-gleam);
+  opacity: 1;
+  filter: drop-shadow(0 0 1.4rem rgb(var(--rw-gold-rgb) / .6));
+}
+
+#state {
+  margin-top: 1.6rem;
+  font-size: 3.2rem;
+}
+
+#span {
+  margin-top: .6rem;
+}
+
+#ledger {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 74rem;
+  height: 84rem;
+}
+
+#ledger h1 {
+  font-size: 5rem;
+  text-shadow: 0 0 2.6rem rgb(var(--rw-gold-rgb) / .35);
+}
+
+#tabs {
+  display: flex;
+  gap: 4.4rem;
+  margin-top: 1.2rem;
+}
+
+#tabs .button[aria-selected="true"] {
+  color: var(--rw-gold-light);
+}
+
+#tabs .button[aria-selected="true"]::after {
+  background: var(--rw-gold-light);
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+#summary {
+  min-height: 11rem;
+  margin-top: 2rem;
+}
+
+#subject {
+  overflow-wrap: anywhere;
+}
+
+#amount {
+  color: var(--rw-paper);
+  font: 400 3.8rem/1.25 var(--rw-ornate);
+}
+
+#sheet {
+  flex: 1;
+  min-height: 0;
+}
+
+.entry {
+  animation: gather 240ms var(--rw-soft) backwards;
+  animation-delay: calc(var(--n) * 30ms);
+}
+
+.entry .what {
+  min-width: 0;
+}
+
+.entry strong {
+  display: block;
+  overflow-wrap: anywhere;
+  color: var(--rw-paper);
+  font: italic 400 2.5rem/1.2 var(--rw-ornate);
+}
+
+.entry .cost {
+  flex: none;
+  color: var(--rw-paper-muted);
+}
+
+.entry .cost.charged {
+  color: var(--rw-ember);
+}
+
+#empty {
+  padding: 4rem 6rem;
+  color: var(--rw-paper-muted);
+  text-align: center;
+}
+
+#company {
+  flex: none;
+  margin-top: 1.8rem;
+}
+
+#people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 3rem;
+}
+
+#people .button {
+  display: block;
+  overflow: hidden;
+  max-width: 34rem;
+  color: var(--rw-gold-light);
+  font: italic 400 2.4rem/4.8rem var(--rw-ornate);
+  letter-spacing: 0;
+  text-overflow: ellipsis;
+}
+
+#people .button::after {
+  bottom: .5rem;
+}
+
+#foot {
+  display: flex;
+  flex: none;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+#record.busy button {
+  cursor: progress;
+}

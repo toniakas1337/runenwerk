@@ -1,0 +1,173 @@
+{
+  "items": {
+    "category": "Provisions",
+    "apple": { "name": "Apple", "text": "Crisp and juicy, for when you are only a little hungry." },
+    "sandwich": { "name": "Sandwich", "text": "Thickly filled, good for in between." },
+    "pumpkin_pasty": { "name": "Pumpkin pasty", "text": "Still warm if you are lucky." },
+    "treacle_tart": { "name": "Treacle tart", "text": "Sweet and a little sticky." },
+    "meat_pie": { "name": "Meat pie", "text": "Keeps you full for quite a while." },
+    "water": { "name": "Water", "text": "A cup of fresh water." },
+    "tea": { "name": "Tea", "text": "Hot, with a dash of milk." },
+    "pumpkin_juice": { "name": "Pumpkin juice", "text": "Cool and sweet." },
+    "butterbeer": { "name": "Butterbeer", "text": "Warms you from the inside." }
+  },
+  "meals": {
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "supper": "Late supper",
+    "night": "Night owls' snack"
+  },
+  "tables": {
+    "hall": { "name": "Table in the Great Hall", "text": "Sit down and join the meal" },
+    "inn": { "name": "Table at the inn", "text": "Order something to eat and drink" }
+  },
+  "notice": {
+    "hungry": {
+      "title": "Your stomach is rumbling",
+      "text": "On an empty stomach you take a little more damage in a fight. Meals in the Great Hall are free."
+    },
+    "thirsty": {
+      "title": "Your throat is dry",
+      "text": "Thirsty, you take a little more damage in a fight. Have a drink soon."
+    },
+    "both": {
+      "title": "Hungry and thirsty",
+      "text": "Like this you take a little more damage in a fight. Eat and drink something soon, the Great Hall costs nothing."
+    },
+    "fed": {
+      "title": "Well fed",
+      "text": "With a full stomach you shrug off a little more in a fight."
+    },
+    "mealStart": {
+      "one": "The tables in the Great Hall are laid. Sit down at one within the next minute and you eat your fill.",
+      "other": "The tables in the Great Hall are laid. Sit down at one within the next {count} minutes and you eat your fill."
+    },
+    "served": "You have eaten your fill in the Great Hall. That will last you a good while."
+  },
+  "window": {
+    "noCharacter": "Choose a character first.",
+    "ate": "{item}: that hit the spot.",
+    "missing": "You have none of that left.",
+    "tooFast": "Not so fast, one thing at a time.",
+    "left": "You have to sit at the table for that.",
+    "noCash": "The galleons in your pouch do not cover that.",
+    "packed": "{item} is wrapped up for you.",
+    "noRoom": "That does not fit into your pockets any more. You have your money back.",
+    "onlyHere": "What is on the house is served at the table only.",
+    "snack": "The house-elves have put out bread, fruit and pumpkin juice. That will do until the next meal.",
+    "snackDone": "You are looked after for now. The next meal will fill you up properly.",
+    "feast": "You have eaten your fill. That will last you a good while.",
+    "failed": "That did not work just now. Try again in a moment."
+  },
+  "staff": {
+    "notAllowed": "Only staff set tables.",
+    "saved": "The table {name} stands here now.",
+    "removed": "The table {name} is gone.",
+    "unknown": "There is no table {name}.",
+    "limit": "More than {limit} tables are not possible. Remove one first.",
+    "noArea": "The game does not know where you are right now. Try again in a moment.",
+    "badName": "The name may contain letters, digits, spaces and hyphens, 24 characters at most.",
+    "none": "No table is set yet.",
+    "usage": "Usage: /table set hall [name], /table set inn [name], /table remove <name> or /table list"
+  },
+  "setup": {
+    "title": "Food and drink",
+    "label": "Name for the list",
+    "hint": "Only staff see the name. Leave the field empty and we pick one.",
+    "hall": {
+      "name": "Tables in the Great Hall",
+      "about": "Everybody eats and drinks here for free, also during the shared meals.",
+      "missing": "There is no table in the Great Hall yet, nobody can eat there."
+    },
+    "inn": {
+      "name": "Tables at the inn",
+      "about": "Players order food and drinks here and can have something packed to take away.",
+      "missing": "There is no table at the inn yet, nobody gets anything there."
+    },
+    "desk": {
+      "group": "In the village and the castle",
+      "name": "Dining tables",
+      "about": "All tables in the Great Hall and at the inn on one page."
+    }
+  },
+  "page": {
+    "title": "Food and drink",
+    "close": "Close",
+    "footer": "Close with",
+    "hunger": {
+      "label": "Hunger",
+      "fed": "full",
+      "fine": "fine for now",
+      "low": "hungry"
+    },
+    "thirst": {
+      "label": "Thirst",
+      "fed": "refreshed",
+      "fine": "fine for now",
+      "low": "thirsty"
+    },
+    "state": {
+      "fed": "Well fed. You shrug off a little more in a fight.",
+      "feast": {
+        "one": "Full from the shared meal, that lasts for another minute.",
+        "other": "Full from the shared meal, that lasts for another {count} minutes."
+      },
+      "normal": "All is well. Properly fed you would be a little better off still.",
+      "low": "Like this you take a little more damage in a fight. Nobody starves here, though."
+    },
+    "meal": {
+      "running": "{meal} in the Great Hall, until {time}",
+      "next": "Next meal in the Great Hall: {meal} at {time}"
+    },
+    "provisions": {
+      "title": "Your provisions",
+      "empty": "You carry nothing to eat. An inn will wrap something up for you.",
+      "eat": "Eat",
+      "drink": "Drink"
+    },
+    "cash": {
+      "one": "{count} galleon in your pouch",
+      "other": "{count} galleons in your pouch"
+    },
+    "table": {
+      "none": {
+        "title": "No table nearby",
+        "text": "At the tables of the Great Hall you eat for free. At an inn you order for a few galleons and can have something wrapped up."
+      },
+      "hall": {
+        "title": "Great Hall",
+        "feast": "The table is groaning with food. Help yourself until you are full.",
+        "snack": "Between meals the house-elves put out bread, fruit and pumpkin juice. The proper meals fill you up.",
+        "help": "Help yourself"
+      },
+      "inn": {
+        "title": "Inn",
+        "hint": "You order at the table. Whatever has a price we also wrap up for you.",
+        "order": "Order",
+        "pack": "Wrap up",
+        "here": "Have it right here",
+        "free": "on the house",
+        "price": {
+          "one": "{count} galleon",
+          "other": "{count} galleons"
+        }
+      }
+    },
+    "staff": {
+      "title": "Tables",
+      "hint": "Stand where people are to eat and set a table there.",
+      "setHall": "Great Hall table here",
+      "setInn": "Inn table here",
+      "remove": "Remove",
+      "empty": "No table is set yet.",
+      "kinds": {
+        "hall": "Great Hall",
+        "inn": "Inn"
+      }
+    },
+    "errors": {
+      "failed": "That did not work just now. Try again in a moment."
+    }
+  }
+}

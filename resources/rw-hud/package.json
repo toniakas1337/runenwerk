@@ -1,0 +1,39 @@
+{
+  "name": "rw-hud",
+  "version": "0.6.0",
+  "private": true,
+  "description": "Own hud in the game: place and time, character and house, money and voice range, spells, health and potions, plus the announcement before a restart and announcements from the host.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js", "server/restart.js", "server/announce.js"],
+    "clientScripts": ["client/main.js", "client/combat.js"],
+    "files": [
+      "client/main.js",
+      "client/combat.js",
+      "page/index.html",
+      "page/hud.css",
+      "page/location.css",
+      "page/restart.css",
+      "page/character.css",
+      "page/needs.css",
+      "page/voice.css",
+      "page/combat.css",
+      "page/preview.css",
+      "page/effects.js",
+      "page/hud.js",
+      "page/glyphs.js",
+      "page/combat.js",
+      "page/preview.js",
+      "page/logo.png",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters", "house", "money"],
+    "optional": ["permissions", "needs"]
+  }
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="stage.title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="stage.css" />
+  </head>
+  <body>
+    <main id="stage" data-t-aria-label="stage.title" hidden>
+      <div id="dusk"></div>
+      <svg id="wreath" viewBox="-60 -60 120 120" aria-hidden="true"></svg>
+      <i id="thread"><i class="twinkle"></i></i>
+
+      <section id="words" aria-live="polite">
+        <h1 id="name"></h1>
+        <p id="price"></p>
+        <p id="text"></p>
+        <p id="spoken"></p>
+        <p id="look"><button type="button" id="look-back" data-t-aria-label="stage.lookBack"></button><span id="look-count"></span><button type="button" id="look-forward" data-t-aria-label="stage.lookForward"></button></p>
+        <p id="ways"></p>
+        <label id="field"><span id="field-label"></span><input id="field-input" autocomplete="off" spellcheck="false" /></label>
+        <p id="amount"><button type="button" id="less" data-t-aria-label="stage.less">−</button><span id="amount-count"></span><button type="button" id="more" data-t-aria-label="stage.more">+</button></p>
+        <button class="button quiet" id="act" type="button"></button>
+      </section>
+
+      <button type="button" class="side" id="page-back" data-t-aria-label="stage.pageBack"></button>
+      <button type="button" class="side" id="page-forward" data-t-aria-label="stage.pageForward"></button>
+
+      <footer>
+        <div id="place">
+          <h2 id="title"></h2>
+          <p id="subtitle"></p>
+          <nav id="extras"></nav>
+        </div>
+        <div id="hints">
+          <p id="page-count"></p>
+          <p id="keys"></p>
+        </div>
+        <div id="purse">
+          <p id="cash"></p>
+          <p id="balance"></p>
+        </div>
+      </footer>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="stage.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

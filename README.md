@@ -2,19 +2,27 @@
 
 Runenwerk ist ein modulares Rollenspiel-Framework für [ArcaneMP](https://docs.arcane.mp/), den Mehrspielermod für Hogwarts Legacy. Es wird ursprünglich für unseren Server [Tunichtgut RP](https://tunichtgut-rp.de/) entwickelt, ist jedoch von Anfang an so konzipiert, dass auch andere Server es nutzen und an ihre eigenen Bedürfnisse anpassen können.
 
-Das gesamte Framework ist in JavaScript geschrieben. Code und Bezeichner werden bis zur Veröffentlichung auf Englisch umgestellt. Die in dieser Übersicht aufgeführten Modul- und Dienstnamen sind daher vorläufig und können sich noch ändern. Alle spielerseitigen Texte befinden sich in separaten Sprachdateien und lassen sich dadurch problemlos übersetzen.
+**Runenwerk ist ein früher Alpha-Stand.** Vieles ist noch nicht fertig, und manches funktioniert noch nicht so, wie es gedacht ist. Einige Module wurden bisher nur auf unserem eigenen Server ausprobiert, andere noch gar nicht im laufenden Spiel. Rechne mit Fehlern und fehlenden Teilen und damit, dass sich Schnittstellen, Einstellungen und Datenbanktabellen ohne Vorwarnung ändern. Für einen Server im Live-Betrieb ist dieser Stand noch nicht gedacht.
+
+Das gesamte Framework ist in JavaScript geschrieben. Code und Bezeichner sind auf Englisch gehalten. Alle spielerseitigen Texte befinden sich in separaten Sprachdateien und lassen sich dadurch problemlos übersetzen.
 
 ## Entwicklungsstand
 
-Runenwerk befindet sich derzeit auf unserem Server im Alpha-Betrieb. Dieses Repository wurde neu angelegt und dient zunächst als zentrale Anlaufstelle für das Projekt. Der Quellcode wird hier veröffentlicht, sobald die Sprachdateien und ein neutrales, serverübergreifend nutzbares Farbschema für die Benutzeroberflächen fertiggestellt sind.
+Runenwerk befindet sich derzeit auf unserem Server im Alpha-Betrieb. Der Quellcode in diesem Repository entspricht diesem Stand. Die Benutzeroberflächen bringen ein neutrales, serverübergreifend nutzbares Farbschema mit, das jeder Server an sein eigenes Erscheinungsbild anpassen kann.
 
-Bis zur Veröffentlichung befindet sich das Framework weiterhin in aktiver Entwicklung. Funktionen, Schnittstellen und interne Abläufe können sich daher jederzeit ändern.
+Das Framework befindet sich weiterhin in aktiver Entwicklung. Funktionen, Schnittstellen und interne Abläufe können sich daher jederzeit ändern. Viele Module sind unvollständig oder noch nicht im Spielbetrieb erprobt. Eine Zusage, dass ein Modul fehlerfrei läuft, gibt es in diesem Stand nicht.
+
+Nicht enthalten sind die serverspezifischen Inhalte von Tunichtgut RP, etwa unser Erscheinungsbild, unsere Wappen und die Bücher unserer Bibliothek. Der Bibliothek liegt stattdessen ein Beispielbuch bei.
+
+## Dokumentation
+
+Die Dokumentation liegt im Verzeichnis [`docs/`](docs/README.md) und ist auf Englisch verfasst. Den Einstieg mit Voraussetzungen und Installation beschreibt [Getting started](docs/getting-started.md).
 
 ## Aufbau
 
 Runenwerk besteht aus einem schlanken Kern, einer Schnittstelle zu ArcaneMP und beliebig vielen eigenständigen Modulen.
 
-### Der Kern (`rw-kern`)
+### Der Kern (`rw-core`)
 
 Der Kern ist vollständig unabhängig von konkreten Spielsystemen und bildet das Fundament des gesamten Frameworks.
 
@@ -57,34 +65,40 @@ Dadurch können Module jederzeit weggelassen, ausgetauscht oder durch eigene Imp
 
 | Modul | Aufgabe |
 | --- | --- |
-| `rw-kern` | Diensteverwaltung, Einstellungen, Sprache, Anfragedrosselung und Startprüfung |
+| `rw-core` | Diensteverwaltung, Einstellungen, Sprache, Anfragedrosselung und Startprüfung |
 | `rw-foundations` | Schnittstelle zu den Foundations von ArcaneMP |
-| `rw-hud` | Spielanzeige für Ort, Uhrzeit, Geld, Haus, Sprachreichweite und Neustartankündigungen |
-| `rw-menue` | Haupt- und Radialmenü mit frei konfigurierbarer Belegung |
-| `rw-bank` | Bankschalter in der Spielwelt mit Einzahlungen, Auszahlungen, Überweisungen und Taschengeld |
-| `rw-berufe` | Berufssystem mit Stufen, Dienstzeiten und Lohnzahlungen |
-| `rw-hauspunkte` | Vergabe und Abzug von Hauspunkten |
-| `rw-einstieg` | Einstieg neuer Figuren mit Bahnsteig, Zauberstab und Hauswahl |
-| `rw-duell` | Duelle herausfordern, annehmen und austragen |
-| `rw-handbuch` | Integriertes Spielerhandbuch mit Tastenübersicht und Hilferuf |
-| `rw-team` | Verwaltung von Teamrechten auf Grundlage der Discord-Rollen |
-| `rw-panel` | Team-Verwaltungsoberfläche mit Spielerübersicht, Werkzeugen, Hauspokal, Serververwaltung und Protokollen |
 | `rw-discord` | Zugangsbeschränkung auf Spieler mit verknüpftem Discord-Konto |
-
-### In Entwicklung
-
-Folgende Module befinden sich derzeit in Arbeit:
-
-- `rw-schule`: Unterricht, Stundenpläne, Schuljahre, Prüfungen und Zeugnisse
-- `rw-kampf`: Ortsabhängiges Kampfsystem mit Ohnmacht statt Tod, Wiederbelebung durch andere Spieler und Versorgung im Krankenflügel
-
-### Geplant
-
-Weitere Module sind bereits vorgesehen. Dazu gehören unter anderem:
-
-- Essen und Trinken
-- Läden und Handel
-- Sammeln und Brauen
+| `rw-staff` | Verwaltung von Teamrechten auf Grundlage der Discord-Rollen |
+| `rw-panel` | Team-Verwaltungsoberfläche mit Spielerübersicht, Werkzeugen, Orten, Einstellungen, Hauspokal, Serververwaltung und Protokollen |
+| `rw-hud` | Spielanzeige für Ort, Uhrzeit, Geld, Haus, Sprachreichweite, Zauber, Gesundheit und Neustartankündigungen |
+| `rw-menu` | Haupt- und Radialmenü mit frei konfigurierbarer Belegung sowie Emote-Auswahl |
+| `rw-pause` | Eigenes Esc-Menü mit Inventar, Ausrüstung, Einstellungen und Beenden des Spiels |
+| `rw-handbook` | Integriertes Spielerhandbuch mit Tastenübersicht, Regeln und Hilferuf |
+| `rw-arrival` | Einstieg neuer Figuren mit Bahnsteig, Zauberstab und Hauswahl |
+| `rw-bank` | Bankschalter in der Spielwelt mit Einzahlungen, Auszahlungen, Überweisungen und Taschengeld |
+| `rw-jobs` | Berufssystem mit Dienstzeiten und Lohnzahlungen |
+| `rw-needs` | Essen und Trinken mit Hunger, Durst und gemeinsamen Mahlzeiten |
+| `rw-trade` | Handel von Hand zu Hand und Ladentheken, die auch ohne Verkäufer verkaufen |
+| `rw-display` | Ladenansicht, bei der die Waren als Objekte der Spielwelt vor dem Käufer stehen |
+| `rw-travel` | Reisen über ein Kaminnetz und über Kutschenlinien |
+| `rw-housing` | Mietunterkünfte mit Wochenmiete, Schlüsseln und Truhe |
+| `rw-combat` | Ortsabhängiges Kampfsystem mit Ohnmacht statt Tod, Wiederbelebung durch andere Spieler und Versorgung im Krankenflügel |
+| `rw-duel` | Duelle herausfordern, annehmen und austragen |
+| `rw-club` | Duellierclub mit Saisonrangliste, Hausvergleich und Clubabenden mit Turnier |
+| `rw-school` | Unterricht, Stundenpläne, Schuljahre, Prüfungen und Zeugnisse |
+| `rw-homework` | Hausaufgaben aus den Büchern der Bibliothek mit Fragen und Aufsätzen |
+| `rw-library` | Bibliothek mit Bücherregalen in der Spielwelt und einer Verbotenen Abteilung |
+| `rw-housepoints` | Vergabe und Abzug von Hauspunkten |
+| `rw-housetasks` | Wöchentliche Gemeinschaftsaufgabe der Häuser, die für den Hauspokal zählt |
+| `rw-curfew` | Nachtruhe im Schloss, bei der Lehrkräfte und Vertrauensschüler Herumschleichende erwischen können |
+| `rw-alchemy` | Zutaten sammeln, Tränke brauen und verkaufen |
+| `rw-pets` | Haustiere zum Kaufen, Mitnehmen und Füttern sowie die Eule für die Post |
+| `rw-post` | Eulenpost mit Briefen und Heulern |
+| `rw-chronicle` | Chronik der Figur, die sich aus den Ereignissen der anderen Module selbst schreibt |
+| `rw-paper` | Schulzeitung mit Artikeln der Spieler, Redaktion und Archiv |
+| `rw-rumors` | Anonyme Zettel, Schwarze Bretter und Gerüchte, die sich weitererzählen |
+| `rw-societies` | Geheimbünde mit eigenem Raum, verborgenem Eingang und Erkennungszeichen |
+| `rw-pranks` | Streiche mit Ruf und Nachsitzen für alle, die sich erwischen lassen |
 
 Dank der modularen Architektur lässt sich Runenwerk jederzeit um weitere Spielsysteme und Funktionen erweitern.
 
@@ -96,22 +110,22 @@ Ein vereinfachtes Beispiel:
 
 ```json
 "runenwerk": {
-    "bietet": {
-        "wetter": ["heute"]
+    "provides": {
+        "weather": ["today"]
     },
-    "braucht": ["figuren"],
-    "kann": ["geld"]
+    "requires": ["characters"],
+    "optional": ["money"]
 }
 ```
 
 Im eigentlichen Skript wird zunächst der Kern eingebunden. Anschließend kann sich das Modul beim Kern registrieren und seine Dienste bereitstellen:
 
 ```javascript
-const Kern = Imports.get("rw-kern").kern;
+const Core = Imports.get("rw-core").core;
 
-Kern.sobald("mein-wetter", ["figuren"], () => {
-    Kern.biete("mein-wetter", "wetter", {
-        heute: () => "Regen über dem Schwarzen See",
+Core.when("my-weather", ["characters"], () => {
+    Core.provide("my-weather", "weather", {
+        today: () => "Regen über dem Schwarzen See",
     });
 });
 ```
@@ -119,18 +133,18 @@ Kern.sobald("mein-wetter", ["figuren"], () => {
 Andere Module können den bereitgestellten Dienst anschließend nutzen, ohne wissen zu müssen, welches Modul dahintersteckt:
 
 ```javascript
-const Wetter = Kern.dienst("wetter");
+const Weather = Core.service("weather");
 
-Wetter.heute();
+Weather.today();
 ```
 
 Auf diese Weise bleiben alle Module voneinander unabhängig und kommunizieren ausschließlich über die zentrale Schnittstelle des Kerns.
 
 ## Sprachsystem
 
-Die Sprache wird zentral für den jeweiligen Server festgelegt. Jedes Modul bringt seine eigenen Sprachdateien mit und stellt diese im Verzeichnis `sprache/` bereit.
+Die Sprache wird zentral für den jeweiligen Server festgelegt. Jedes Modul bringt seine eigenen Sprachdateien mit und stellt diese im Verzeichnis `locales/` bereit.
 
-Die deutsche Sprachdatei `sprache/de.json` dient als Grundlage. Weitere Sprachen können durch Kopieren und Übersetzen dieser Datei ergänzt werden, beispielsweise als `sprache/en.json`.
+Mitgeliefert werden Deutsch (`locales/de.json`) und Englisch (`locales/en.json`). Die englische Sprachdatei dient als Grundlage: Fehlt ein Text in der gewählten Sprache, wird der englische verwendet. Weitere Sprachen können durch Kopieren und Übersetzen einer dieser Dateien ergänzt werden, beispielsweise als `locales/fr.json`.
 
 Auch individuelle Anpassungen sind möglich: Serverbetreiber können eigene Sprachdateien im Datenverzeichnis des Servers hinterlegen. Diese haben Vorrang vor den mitgelieferten Dateien und bleiben bei Updates erhalten.
 
@@ -142,7 +156,7 @@ Für den Betrieb von Runenwerk werden folgende Komponenten benötigt:
 
 - ArcaneMP ab Version 1.20.0
 - Die Foundations von ArcaneMP ab Version 0.15.0
-- MariaDB ab Version 10.6 oder MySQL ab Version 8
+- MariaDB ab Version 10.6 (MySQL wird derzeit nicht unterstützt)
 
 Die Foundations sind Bestandteil von ArcaneMP und werden nicht über dieses Repository bereitgestellt. Sie müssen separat über ArcaneMP bezogen werden.
 
@@ -150,7 +164,7 @@ Die Foundations sind Bestandteil von ArcaneMP und werden nicht über dieses Repo
 
 Fehlerberichte, Verbesserungsvorschläge und neue Ideen sind jederzeit willkommen. Nutze dafür gerne die Issues dieses Repositories.
 
-Sobald der Quellcode hier veröffentlicht ist, freuen wir uns auch über Pull Requests und Beiträge aus der Community.
+Auch über Pull Requests und Beiträge aus der Community freuen wir uns.
 
 Bitte beachte bei eigenen Erweiterungen und Beiträgen die grundlegenden Architekturregeln von Runenwerk:
 
@@ -182,19 +196,27 @@ Runenwerk ist ein unabhängiges Fanprojekt und steht in keiner Verbindung zu War
 
 Runenwerk is a modular roleplay framework for [ArcaneMP](https://docs.arcane.mp/), the multiplayer mod for Hogwarts Legacy. Originally developed for our own server, [Tunichtgut RP](https://tunichtgut-rp.de/), it has been designed from the ground up to be usable by other servers and adaptable to their individual needs.
 
-The entire framework is written in JavaScript. Code and identifiers will be converted to English before the initial public release. Module and service names listed in this overview are therefore provisional and may still change. All player-facing text is stored in separate language files, making the framework easy to translate.
+**Runenwerk is an early alpha build.** A lot is unfinished, and some things do not yet work the way they are meant to. Some modules have only been tried on our own server so far, others have not been tried in live play at all. Expect bugs and missing pieces, and expect interfaces, settings and database tables to change without notice. This build is not yet meant for a server in live operation.
+
+The entire framework is written in JavaScript. Code and identifiers are written in English. All player-facing text is stored in separate language files, making the framework easy to translate.
 
 ## Development Status
 
-Runenwerk is currently running in an alpha environment on our server. This repository has recently been created and will initially serve as the project's central home. The source code will be published here once the language files and a neutral, server-independent UI color scheme have been completed.
+Runenwerk is currently running in an alpha environment on our server. The source code in this repository reflects that state. The user interfaces ship with a neutral, server-independent color scheme that every server can adapt to its own appearance.
 
-Until then, the framework remains under active development. Features, interfaces and internal workflows may change at any time.
+The framework remains under active development. Features, interfaces and internal workflows may change at any time. Many modules are incomplete or have not been proven in live play yet. In this build there is no promise that any module runs without errors.
+
+Content that is specific to Tunichtgut RP is not included, such as our appearance, our crests and the books of our library. The library ships with a sample book instead.
+
+## Documentation
+
+The documentation lives in the [`docs/`](docs/README.md) directory. [Getting started](docs/getting-started.md) covers the requirements and the installation.
 
 ## Architecture
 
 Runenwerk consists of a lightweight core, an integration layer for ArcaneMP and an unlimited number of independent modules.
 
-### The Core (`rw-kern`)
+### The Core (`rw-core`)
 
 The core is entirely independent of specific game systems and serves as the foundation of the framework.
 
@@ -237,34 +259,40 @@ This allows modules to be removed, replaced or substituted with custom implement
 
 | Module | Description |
 | --- | --- |
-| `rw-kern` | Service management, settings, language management, request throttling and dependency checks |
+| `rw-core` | Service management, settings, language management, request throttling and dependency checks |
 | `rw-foundations` | Integration with ArcaneMP Foundations |
-| `rw-hud` | In-game HUD displaying location, time, currency, house, voice range and restart announcements |
-| `rw-menue` | Main menu and radial menu with fully configurable entries |
-| `rw-bank` | In-world banking with deposits, withdrawals, transfers and pocket money |
-| `rw-berufe` | Profession system with levels, shifts and salary payments |
-| `rw-hauspunkte` | Awarding and deducting house points |
-| `rw-einstieg` | Character onboarding with train platform arrival, wand selection and house assignment |
-| `rw-duell` | Challenge, accept and participate in duels |
-| `rw-handbuch` | In-game player handbook with key bindings and support requests |
-| `rw-team` | Team permission management based on Discord roles |
-| `rw-panel` | Team management interface with player overview, tools, house cup, server management and logs |
 | `rw-discord` | Restricts server access to players with a linked Discord account |
-
-### In Development
-
-The following modules are currently being developed:
-
-- `rw-schule`: Lessons, timetables, school years, exams and certificates
-- `rw-kampf`: Location-based combat system featuring incapacitation instead of death, player-assisted revivals and treatment in the hospital wing
-
-### Planned
-
-Additional modules are already planned, including:
-
-- Food and drink
-- Shops and trading
-- Gathering and brewing
+| `rw-staff` | Team permission management based on Discord roles |
+| `rw-panel` | Team management interface with player overview, tools, places, settings, house cup, server management and logs |
+| `rw-hud` | In-game HUD displaying location, time, currency, house, voice range, spells, health and restart announcements |
+| `rw-menu` | Main menu and radial menu with fully configurable entries, plus emote selection |
+| `rw-pause` | Custom Esc menu with inventory, gear, settings and quitting the game |
+| `rw-handbook` | In-game player handbook with key bindings, rules and support requests |
+| `rw-arrival` | Character onboarding with train platform arrival, wand selection and house assignment |
+| `rw-bank` | In-world banking with deposits, withdrawals, transfers and pocket money |
+| `rw-jobs` | Profession system with shifts and salary payments |
+| `rw-needs` | Food and drink with hunger, thirst and shared meals |
+| `rw-trade` | Hand-to-hand trading and shop counters that keep selling while nobody stands behind them |
+| `rw-display` | Shop view in which the goods stand in front of the buyer as objects of the game world |
+| `rw-travel` | Travel through a floo network and carriage lines |
+| `rw-housing` | Rented lodgings with weekly rent, keys and a chest |
+| `rw-combat` | Location-based combat system featuring incapacitation instead of death, player-assisted revivals and treatment in the hospital wing |
+| `rw-duel` | Challenge, accept and participate in duels |
+| `rw-club` | Duelling club with a season ranking, house comparison and club evenings with a tournament |
+| `rw-school` | Lessons, timetables, school years, exams and certificates |
+| `rw-homework` | Homework from the books of the library with questions and essays |
+| `rw-library` | Library with bookshelves in the game world and a Forbidden Section |
+| `rw-housepoints` | Awarding and deducting house points |
+| `rw-housetasks` | Weekly shared task of the houses that counts towards the house cup |
+| `rw-curfew` | Curfew in the castle, where teachers and prefects can catch whoever sneaks around |
+| `rw-alchemy` | Gathering ingredients, brewing potions and selling them |
+| `rw-pets` | Pets to buy, carry along and feed, plus the owl that takes the post |
+| `rw-post` | Owl post with letters and howlers |
+| `rw-chronicle` | Character chronicle that writes itself from the events of the other modules |
+| `rw-paper` | School newspaper with player-written articles, an editorial team and an archive |
+| `rw-rumors` | Anonymous notes, notice boards and rumours that travel from mouth to mouth |
+| `rw-societies` | Secret societies with a room of their own, a hidden entrance and a recognition sign |
+| `rw-pranks` | Pranks with a reputation to earn and detention for whoever gets caught |
 
 Thanks to its modular architecture, Runenwerk can be extended with additional game systems and features at any time.
 
@@ -276,22 +304,22 @@ A simplified example:
 
 ```json
 "runenwerk": {
-    "bietet": {
-        "wetter": ["heute"]
+    "provides": {
+        "weather": ["today"]
     },
-    "braucht": ["figuren"],
-    "kann": ["geld"]
+    "requires": ["characters"],
+    "optional": ["money"]
 }
 ```
 
 The module first imports the core. It can then register itself and provide its own services:
 
 ```javascript
-const Kern = Imports.get("rw-kern").kern;
+const Core = Imports.get("rw-core").core;
 
-Kern.sobald("mein-wetter", ["figuren"], () => {
-    Kern.biete("mein-wetter", "wetter", {
-        heute: () => "Rain over the Black Lake",
+Core.when("my-weather", ["characters"], () => {
+    Core.provide("my-weather", "weather", {
+        today: () => "Rain over the Black Lake",
     });
 });
 ```
@@ -299,18 +327,18 @@ Kern.sobald("mein-wetter", ["figuren"], () => {
 Other modules can access the registered service without needing to know which module provides it:
 
 ```javascript
-const Wetter = Kern.dienst("wetter");
+const Weather = Core.service("weather");
 
-Wetter.heute();
+Weather.today();
 ```
 
 This approach keeps all modules independent and ensures that communication takes place exclusively through the core's central interface.
 
 ## Localization
 
-The language is configured centrally for each server. Every module includes its own language files in its `sprache/` directory.
+The language is configured centrally for each server. Every module includes its own language files in its `locales/` directory.
 
-The German language file, `sprache/de.json`, serves as the base translation. Additional languages can be added by copying and translating this file, for example as `sprache/en.json`.
+German (`locales/de.json`) and English (`locales/en.json`) are included. The English language file serves as the base: if a text is missing in the selected language, the English one is used. Additional languages can be added by copying and translating one of these files, for example as `locales/fr.json`.
 
 Custom translations are also supported. Server administrators can provide their own language files in the server's data directory. These files take priority over the default translations and are preserved across updates.
 
@@ -322,7 +350,7 @@ Runenwerk requires the following components:
 
 - ArcaneMP version 1.20.0 or newer
 - ArcaneMP Foundations version 0.15.0 or newer
-- MariaDB 10.6 or newer, or MySQL 8 or newer
+- MariaDB 10.6 or newer (MySQL is currently not supported)
 
 ArcaneMP Foundations are part of ArcaneMP and are not distributed through this repository. They must be obtained separately from ArcaneMP.
 
@@ -330,7 +358,7 @@ ArcaneMP Foundations are part of ArcaneMP and are not distributed through this r
 
 Bug reports, feature requests and suggestions are always welcome. Feel free to use this repository's issue tracker.
 
-Once the source code has been published, contributions through pull requests are welcome as well.
+Contributions through pull requests are welcome as well.
 
 When developing custom extensions or contributing to Runenwerk, please follow these architectural guidelines:
 

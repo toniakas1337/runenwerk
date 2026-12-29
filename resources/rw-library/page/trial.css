@@ -1,0 +1,175 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#passage {
+  width: 100%;
+  margin-top: 1rem;
+  font: 400 2.8rem/1.42 var(--rw-ornate);
+  text-align: left;
+}
+
+#passage span {
+  opacity: 0;
+  filter: blur(.5rem);
+  transition: opacity 1600ms ease-out, filter 1600ms ease-out;
+}
+
+#passage span.written {
+  opacity: 1;
+  filter: none;
+}
+
+#trial-title {
+  min-height: 4.8rem;
+}
+
+#trial-hint {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem .8rem;
+  min-height: 6.4rem;
+  margin-top: 1rem;
+  color: var(--rw-paper);
+}
+
+#trial {
+  position: relative;
+  flex: none;
+  width: 48rem;
+  height: 48rem;
+  touch-action: none;
+}
+
+#trial-note {
+  min-height: 2.6rem;
+  margin-top: .8rem;
+}
+
+#trial .soul {
+  fill: none;
+  stroke: var(--rw-gold);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#trial .track,
+#trial .aim {
+  fill: none;
+  stroke: rgb(var(--rw-gold-rgb) / .22);
+  stroke-width: 9;
+}
+
+#trial .aim {
+  stroke: var(--rw-gold);
+  stroke-width: 3;
+}
+
+#trial .grip {
+  fill: none;
+  stroke: var(--rw-gold-light);
+  stroke-width: 9;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+#trial .jaw {
+  fill: none;
+  stroke: var(--rw-ember);
+  stroke-width: 6;
+}
+
+#trial[data-kind="resist"],
+#trial[data-kind="snap"] {
+  cursor: pointer;
+}
+
+#trial[data-kind="resist"] .soul {
+  animation: strain 140ms linear infinite;
+}
+
+#trial[data-kind="resist"].holding .soul {
+  stroke: var(--rw-gold-light);
+  animation-duration: 420ms;
+}
+
+#stones {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.stone {
+  position: absolute;
+  left: calc(50% + var(--x) * .1rem - 4.6rem);
+  top: calc(50% + var(--y) * .1rem - 4.6rem);
+  width: 9.2rem;
+  height: 9.2rem;
+  border: var(--rw-hairline) solid var(--rw-gold-deep);
+  border-radius: 50%;
+  background: rgb(var(--rw-ink-rgb) / .9);
+  transition: box-shadow 200ms, border-color 200ms, transform 200ms;
+}
+
+.stone svg {
+  width: 4rem;
+  height: 5rem;
+  overflow: visible;
+  fill: none;
+  stroke: var(--rw-paper-muted);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: stroke 200ms;
+}
+
+.stone:hover:enabled {
+  border-color: var(--rw-gold-light);
+  transform: scale(1.06);
+}
+
+.stone.glowing {
+  border-color: var(--rw-gleam);
+  box-shadow: 0 0 3.4rem .4rem rgb(var(--rw-gold-rgb) / .7), inset 0 0 2rem rgb(var(--rw-gold-rgb) / .5);
+}
+
+.stone.glowing svg {
+  stroke: var(--rw-gleam);
+}
+
+#tome.slipping {
+  animation: shake 380ms ease-out;
+}
+
+#tome.slamming {
+  animation: slam 700ms var(--rw-soft);
+}
+
+#outcome-title {
+  font-size: 4.6rem;
+}
+
+#outcome[data-outcome="failed"] .sign,
+#outcome[data-outcome="failed"] .stroke {
+  stroke: var(--rw-ember);
+}
+
+#outcome[data-outcome="failed"] #outcome-title {
+  color: var(--rw-ember);
+}
+
+@keyframes strain {
+  0%, 100% { transform: translate(0, 0); }
+  30% { transform: translate(3px, -2px); }
+  70% { transform: translate(-3px, 2px); }
+}
+
+@keyframes slam {
+  0% { transform: scaleX(1); }
+  22% { transform: scaleX(.03); }
+  34% { transform: scaleX(.03) translateX(20rem); }
+  100% { transform: scaleX(1); }
+}

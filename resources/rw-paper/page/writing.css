@@ -1,0 +1,71 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.writing-paper {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  padding: 3rem .8rem 2.4rem 3.4rem;
+  background:
+    radial-gradient(circle at 20% 8%, rgb(255 255 255 / .55), transparent 44%),
+    linear-gradient(135deg, transparent 62%, rgb(var(--rw-leaf-shade-rgb) / .22)),
+    var(--rw-leaf-ground);
+  box-shadow: 0 1rem 2.6rem rgb(0 0 0 / .5);
+  clip-path: polygon(0 .4%, 14% 0, 33% .5%, 58% 0, 80% .6%, 100% .1%, 99.6% 24%, 100% 49%, 99.5% 76%, 100% 99.6%, 79% 100%, 55% 99.5%, 30% 100%, 0 99.6%, .4% 68%, 0 40%, .3% 18%);
+}
+
+.writing-paper textarea {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding-right: 2.4rem;
+  color: var(--rw-leaf-text);
+  caret-color: var(--rw-leaf-caret);
+  font: 400 2.3rem/1.42 var(--rw-ornate);
+  resize: none;
+  outline: 0;
+  user-select: text;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rw-leaf-bar) transparent;
+}
+
+.writing-paper ::placeholder {
+  color: var(--rw-leaf-hint);
+  font-style: italic;
+}
+
+.writing-paper ::selection {
+  background: var(--rw-leaf-mark);
+  color: var(--rw-print-head);
+}
+
+#write-state {
+  flex: none;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 1rem;
+  color: var(--rw-paper-muted);
+}
+
+#write-remark {
+  color: var(--rw-gold-light);
+  overflow-wrap: anywhere;
+}
+
+#write-sections .leader,
+#write-sections em {
+  display: none;
+}
+
+#write-sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 2rem;
+}
+
+#write-byline .input {
+  margin-top: .6rem;
+}
+
+#write-honest {
+  margin-top: 1rem;
+}

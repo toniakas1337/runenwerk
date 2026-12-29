@@ -1,0 +1,182 @@
+{
+  "unknownName": "Unbekannt",
+  "window": {
+    "name": "Eulenpost",
+    "about": "Briefe lesen und schreiben."
+  },
+  "notice": {
+    "title": "Eulenpost",
+    "letter": "Eine Eule landet auf deiner Schulter und streckt dir einen Brief von {name} entgegen. Du findest ihn im Radialmenü unter Persönliches.",
+    "howler": "Eine Eule lässt einen roten Umschlag fallen und sucht das Weite. Er qualmt schon. Mach ihn lieber selbst auf, bevor er es tut.",
+    "several": {
+      "one": "In deinem Briefkasten liegt {count} neuer Brief.",
+      "other": "In deinem Briefkasten liegen {count} neue Briefe. Du findest sie im Radialmenü unter Persönliches."
+    },
+    "reported": "Jemand hat uns einen Brief gemeldet. Du findest ihn in der Eulenpost unter „Gemeldet“.",
+    "suspended": "Das Team hat einen gemeldeten Brief von dir gelesen. Bis {date} nehmen unsere Eulen keine Post von dir an.",
+    "lifted": "Unsere Eulen nehmen wieder Post von dir an."
+  },
+  "sent": {
+    "letter": {
+      "one": "Die Eule ist unterwegs. In etwa {count} Minute ist sie bei {name}.",
+      "other": "Die Eule ist unterwegs. In etwa {count} Minuten ist sie bei {name}."
+    },
+    "howler": {
+      "one": "Der Heuler ist unterwegs. In etwa {count} Minute ist er bei {name}.",
+      "other": "Der Heuler ist unterwegs. In etwa {count} Minuten ist er bei {name}."
+    }
+  },
+  "done": {
+    "kept": "Der Brief bleibt bei dir, bis du ihn wegwirfst.",
+    "unkept": "Der Brief liegt wieder bei den anderen.",
+    "discarded": "Der Brief ist im Kamin gelandet.",
+    "blocked": "Post von {name} schicken wir ab jetzt zurück.",
+    "unblocked": "Post von dort kommt wieder bei dir an.",
+    "reported": "Der Brief liegt jetzt beim Team. Danke, dass du uns Bescheid gibst."
+  },
+  "review": {
+    "gone": "Darum hat sich schon jemand gekümmert.",
+    "dismissed": "Die Meldung ist erledigt, der Brief war in Ordnung.",
+    "suspended": {
+      "one": "Für {count} Tag kann diese Person keine Post mehr verschicken.",
+      "other": "Für {count} Tage kann diese Person keine Post mehr verschicken."
+    },
+    "lifted": "Die Sperre ist aufgehoben."
+  },
+  "errors": {
+    "noCharacter": "Wähle zuerst eine Figur.",
+    "tooFast": "Langsam, die Eule kommt nicht hinterher.",
+    "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+    "empty": "Auf dem Pergament steht noch nichts.",
+    "tooLong": "Mehr als {max} Zeichen trägt die Eule nicht.",
+    "noName": "Schreib dazu, an wen der Brief gehen soll.",
+    "noSuchName": "Diesen Namen kennt keine unserer Eulen. Schreib ihn so, wie die Figur heißt, mit Vor- und Nachnamen.",
+    "ambiguousName": "Diesen Namen tragen mehrere Figuren, da weiß die Eule nicht, wohin. Antworte auf einen Brief der richtigen Person, dann findet sie den Weg.",
+    "self": "Die Eule schaut dich fragend an. An dich selbst kannst du nicht schreiben.",
+    "blocked": "{name} nimmt keine Post von dir an.",
+    "suspended": "Bis {date} nehmen unsere Eulen keine Post von dir an. Fragen dazu klären wir im Discord per Ticket.",
+    "tooMany": "Die Eulen brauchen eine Pause. In einer Stunde kannst du wieder schreiben.",
+    "tooManyToOne": "{name} hat von dir gerade genug Post bekommen. Warte erst einmal auf eine Antwort.",
+    "mailboxFull": "Der Briefkasten von {name} quillt über. Da passt nichts mehr hinein.",
+    "howlerCooldown": {
+      "one": "Dein letzter Heuler klingt noch nach. In {count} Minute kannst du wieder einen schicken.",
+      "other": "Dein letzter Heuler klingt noch nach. In {count} Minuten kannst du wieder einen schicken."
+    },
+    "insufficient": {
+      "one": "Das Porto kostet {count} Galleone, so viel ist nicht in deinem Beutel.",
+      "other": "Das Porto kostet {count} Galleonen, so viel ist nicht in deinem Beutel."
+    },
+    "letterGone": "Diesen Brief gibt es nicht mehr.",
+    "howlerStays": "Der lässt sich nicht wegwerfen. Er muss erst geschrien haben.",
+    "downed": "Bewusstlos liest es sich schlecht. Warte, bis deine Figur wieder wach ist.",
+    "keptFull": {
+      "one": "Mehr als {count} Brief kannst du nicht aufheben.",
+      "other": "Mehr als {count} Briefe kannst du nicht aufheben. Leg erst einen zurück."
+    },
+    "alreadyReported": "Diesen Brief hast du uns schon gemeldet.",
+    "tooManyReports": "Wir haben gerade schon einige Meldungen von dir. Wenn es brennt, schreib uns im Discord ein Ticket."
+  },
+  "setup": {
+    "desk": {
+      "group": "Was Spieler schreiben und gründen",
+      "name": "Gemeldete Briefe",
+      "about": "Hier liest du die Briefe, die Spieler uns gemeldet haben, und schließt die Meldungen ab."
+    }
+  },
+  "page": {
+    "title": "Eulenpost",
+    "close": "Schließen",
+    "purse": {
+      "one": "{amount} Galleone im Beutel",
+      "other": "{amount} Galleonen im Beutel"
+    },
+    "tabs": {
+      "label": "Bereiche",
+      "mailbox": "Briefkasten",
+      "writing": "Schreiben",
+      "review": "Gemeldet"
+    },
+    "kinds": {
+      "letter": "Brief",
+      "howler": "Heuler"
+    },
+    "mailbox": {
+      "count": "{count} von {max} Briefen",
+      "empty": "Noch keine Post. Vielleicht schreibst du den ersten Brief.",
+      "choose": "Such dir links einen Brief aus.",
+      "from": "Von {name}",
+      "howlerFrom": "Heuler von {name}",
+      "waiting": "Qualmt und zittert",
+      "kept": "aufgehoben",
+      "reported": "gemeldet",
+      "howlerWarning": "Der Umschlag ist heiß und wird immer lauter. Wenn du ihn öffnest, hören alle in deiner Nähe, was drinsteht. Wartest du zu lange, geht er von allein los.",
+      "greeting": "An {name}",
+      "blocks": "Von hier nimmst du nichts an",
+      "unblock": "Wieder annehmen"
+    },
+    "actions": {
+      "open": "Heuler öffnen",
+      "answer": "Antworten",
+      "keep": "Aufheben",
+      "unkeep": "Zurücklegen",
+      "discard": "Wegwerfen",
+      "report": "Melden",
+      "block": "Sperren",
+      "sure": "Wirklich?"
+    },
+    "writing": {
+      "to": "An wen?",
+      "toHint": "Vor- und Nachname",
+      "kind": "Was soll es sein?",
+      "price": {
+        "one": "{count} Galleone",
+        "other": "{count} Galleonen"
+      },
+      "letterHint": "Den Brief liest nur, wer ihn bekommt.",
+      "howlerHint": "Der Heuler schreit deinen Text heraus, und alle in der Nähe hören mit. Dein Name steht dabei.",
+      "placeholder": "Schreib hier …",
+      "howlerPlaceholder": "Was soll er schreien?",
+      "counter": "{count} von {max} Zeichen",
+      "send": "Eule losschicken",
+      "sendHowler": "Heuler losschicken",
+      "flying": "Unterwegs",
+      "soon": "gleich da",
+      "rules": "Was im Spiel nicht erlaubt ist, gehört auch in keinen Brief. Gemeldete Briefe liest das Team.",
+      "remaining": {
+        "one": "noch {count} Minute",
+        "other": "noch {count} Minuten"
+      }
+    },
+    "review": {
+      "empty": "Gerade liegt keine Meldung vor.",
+      "choose": "Such dir links eine Meldung aus.",
+      "fromTo": "{from} an {to}",
+      "reportedAt": "gemeldet {date}",
+      "sentAt": "Geschrieben {date}",
+      "earlier": {
+        "one": "{count} Mal gesperrt",
+        "other": "{count} Mal gesperrt"
+      },
+      "dismiss": "In Ordnung",
+      "suspend": {
+        "one": "{count} Tag sperren",
+        "other": "{count} Tage sperren"
+      },
+      "suspensions": "Ohne Eulenpost",
+      "until": "bis {date}",
+      "lift": "Aufheben"
+    },
+    "howler": {
+      "title": "Heuler",
+      "for": "Heuler für {to}",
+      "forMe": "Heuler für dich",
+      "from": "von {from}"
+    }
+  },
+  "preview": {
+    "letter": "Liebe Elspeth,\n\nich habe gestern in der Bibliothek auf dich gewartet, bis die Bibliothekarin mich mit dem Besen hinausgekehrt hat. Du schuldest mir also eine Erklärung und mindestens zwei Kürbispasteten.\n\nWenn du es wiedergutmachen willst: Morgen nach dem Abendessen am Bootshaus. Bring eine Laterne mit und sag Barnaby nichts, der kann kein Geheimnis länger als eine Treppe für sich behalten.",
+    "short": "Dein Kessel ist fertig geflickt. Hol ihn ab, bevor die Katze darin einzieht.",
+    "howler": "Elspeth Marlowe! Wer hat dir erlaubt, meinen besten Umhang an eine Vogelscheuche zu hängen? Bis heute Abend ist er zurück, und zwar gebügelt!",
+    "bad": "Glaub ja nicht, dass du dich noch einmal in den Gemeinschaftsraum trauen kannst. Wir warten alle auf dich."
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw",
+    "slytherin": "Slytherin"
+  },
+  "entries": {
+    "map": {
+      "name": "Karte",
+      "about": "Schau nach, wo du gerade steckst."
+    },
+    "inventory": {
+      "name": "Inventar",
+      "about": "Alles, was du bei dir trägst."
+    },
+    "gear": {
+      "name": "Ausrüstung",
+      "about": "Umhang, Hut und was sonst zu dir passt."
+    },
+    "talents": {
+      "name": "Talente",
+      "about": "Die Talente aus dem Spiel."
+    },
+    "quests": {
+      "name": "Aufträge",
+      "about": "Die Aufträge aus dem Spiel."
+    },
+    "collections": {
+      "name": "Sammlungen",
+      "about": "Was es im Spiel zu sammeln gibt."
+    },
+    "challenges": {
+      "name": "Herausforderungen",
+      "about": "Die Herausforderungen aus dem Spiel."
+    },
+    "mail": {
+      "name": "Post des Spiels",
+      "about": "Die Briefe aus dem Spiel."
+    },
+    "settings": {
+      "name": "Einstellungen",
+      "about": "Bild, Ton, Steuerung und Mikrofon."
+    },
+    "quit": {
+      "name": "Spiel beenden",
+      "about": "Schließt das Spiel. Wir fragen vorher nach."
+    }
+  },
+  "client": {
+    "category": "Karte und Inventar",
+    "map": "Karte öffnen",
+    "inventory": "Inventar öffnen",
+    "gear": "Ausrüstung öffnen",
+    "refused": "Das geht gerade nicht. Versuch es gleich noch einmal."
+  },
+  "preview": {
+    "name": "Elspeth Marlowe",
+    "place": "Hogsmeade",
+    "lesson": "Zauberkunst"
+  },
+  "page": {
+    "title": "Pause",
+    "dateline": "{place}, {time} Uhr",
+    "timeOnly": "{time} Uhr",
+    "greeting": "Hallo {name},",
+    "greetingPlain": "Hallo,",
+    "question": "wohin möchtest du?",
+    "resume": {
+      "name": "Weiter spielen",
+      "about": "Zurück ins Spiel, Esc geht auch."
+    },
+    "postscript": "P.S. Das Spiel läuft weiter, während du liest. Mikrofon und Verbindung stellst du mit F9 ein.",
+    "refused": "Das geht gerade nicht. Versuch es gleich noch einmal.",
+    "quit": {
+      "title": "Wirklich schon gehen?",
+      "text": "Damit schließt sich das ganze Spiel, nicht nur die Verbindung zu unserem Server. Steckst du noch in einer Szene, spiel sie bitte zu Ende.",
+      "stay": "Hier bleiben",
+      "leave": "Spiel beenden"
+    },
+    "address": {
+      "house": "Haus {house}",
+      "year": "{year}. Klasse",
+      "graduated": "mit Abschluss"
+    },
+    "online": {
+      "one": "Du bist gerade allein auf dem Server",
+      "other": "{count} Leute auf dem Server"
+    },
+    "purse": {
+      "one": "{count} Galleone im Beutel",
+      "other": "{count} Galleonen im Beutel"
+    },
+    "restart": {
+      "soon": "Der Server startet gleich neu",
+      "one": "Neustart in {count} Minute",
+      "other": "Neustart in {count} Minuten"
+    },
+    "lesson": {
+      "now": "Jetzt: {subject}",
+      "today": "Heute um {time}: {subject}",
+      "tomorrow": "Morgen um {time}: {subject}",
+      "weekday": "{day} um {time}: {subject}",
+      "date": "Am {day} um {time}: {subject}",
+      "fullHour": "{hour} Uhr",
+      "clock": "{hour}:{minute} Uhr"
+    }
+  }
+}

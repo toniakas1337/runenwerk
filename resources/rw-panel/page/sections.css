@@ -1,0 +1,125 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.own-tool p,
+.server-part p {
+  line-height: 1.4;
+}
+
+.own-tool:not([hidden]) + .own-tool:not([hidden]),
+.server-part:not([hidden]) + .server-part:not([hidden]) {
+  margin-top: 3rem;
+  padding-top: .6rem;
+  background: linear-gradient(90deg, var(--rw-gold), rgb(var(--rw-gold-rgb) / .1)) no-repeat 0 0 / 100% var(--rw-hairline);
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 2.4rem;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 4rem;
+  text-align: left;
+  transition: color 160ms;
+}
+
+.option .wick {
+  width: 1rem;
+  height: 1rem;
+}
+
+.option:hover {
+  color: #fff;
+}
+
+.option:hover .wick {
+  border-color: var(--rw-gleam);
+  box-shadow: 0 0 1rem rgb(var(--rw-gold-rgb) / .6);
+}
+
+.option[aria-current="true"] {
+  color: var(--rw-gold-light);
+}
+
+.option[aria-current="true"] .wick {
+  border-color: var(--rw-gleam);
+  background: var(--rw-gleam);
+  box-shadow: 0 0 1rem rgb(var(--rw-gold-rgb) / .7);
+}
+
+#announce-hint span {
+  color: var(--rw-paper);
+}
+
+#restart .form-row {
+  margin-top: 1.2rem;
+}
+
+#restart .form-row .button {
+  margin-left: auto;
+}
+
+#clock-quick,
+#weather {
+  margin-top: .6rem;
+}
+
+#clock {
+  margin-top: .8rem;
+}
+
+.cup-house {
+  gap: 1.6rem;
+  min-height: 11.6rem;
+}
+
+.cup-house:disabled {
+  opacity: 1;
+  color: inherit;
+  cursor: default;
+}
+
+.cup-house:disabled::before {
+  display: none;
+}
+
+.cup-house em {
+  width: 3rem;
+  color: var(--rw-paper-muted);
+  font: italic 400 2.3rem/1 var(--rw-ornate);
+  text-align: center;
+}
+
+.cup-house .crest {
+  flex: none;
+  width: 6.4rem;
+  height: 7.7rem;
+}
+
+.cup-house .entry-value.strong {
+  min-width: 8rem;
+}
+
+.gauge {
+  position: relative;
+  display: block;
+  height: .5rem;
+  margin-top: .9rem;
+  background: rgb(var(--rw-gold-rgb) / .14);
+}
+
+.gauge::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--rw-house);
+  transform: scaleX(var(--share));
+  transform-origin: 0 50%;
+}

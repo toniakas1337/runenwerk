@@ -1,0 +1,75 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.preview {
+  background: linear-gradient(#9fb6cf, #d9c7a6 46%, #5d6f4c 47%, #33402f);
+}
+
+.pane {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.pane .input {
+  margin-bottom: 1.2rem;
+}
+
+.pane .entry-name,
+#model-name {
+  overflow-wrap: anywhere;
+}
+
+#sources {
+  flex-wrap: wrap;
+  gap: 0 .9rem;
+  margin-bottom: .8rem;
+}
+
+#sources .button {
+  padding: 0;
+  font-size: 1.6rem;
+  letter-spacing: .02em;
+}
+
+#pick-hint {
+  margin-bottom: 1rem;
+}
+
+#model-name {
+  font: italic 400 2.3rem/1.2 var(--rw-ornate);
+}
+
+#dials {
+  margin: 1.6rem 0;
+}
+
+.dial-row {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  min-height: 4.4rem;
+}
+
+.dial-row .caption {
+  flex: 1;
+}
+
+.dial-row output {
+  min-width: 6.4rem;
+  text-align: center;
+}
+
+.dial-row .amount-step {
+  width: 3.4rem;
+  height: 3.4rem;
+}
+
+#good-actions {
+  flex-wrap: wrap;
+}
+
+#good-name {
+  font-size: 3.4rem;
+  hyphens: auto;
+}

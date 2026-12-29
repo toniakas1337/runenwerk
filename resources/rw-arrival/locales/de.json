@@ -1,0 +1,138 @@
+{
+  "houses": {
+    "gryffindor": "Gryffindor",
+    "hufflepuff": "Hufflepuff",
+    "ravenclaw": "Ravenclaw",
+    "slytherin": "Slytherin"
+  },
+  "places": {
+    "platform": "Bahnsteig",
+    "ollivander": "Ollivander",
+    "hat": "Sprechender Hut"
+  },
+  "platform": {
+    "name": "Bahnsteig Hogsmeade",
+    "text": "Du kommst mit dem Zug in Hogsmeade an."
+  },
+  "shop": {
+    "name": "Zauberstab kaufen",
+    "text": "Ollivanders Zauberstäbe",
+    "keeper": "Gerbold Ollivander",
+    "marker": "Ollivander",
+    "route": "Zu Ollivander"
+  },
+  "wand": {
+    "lock": "Noch kein Zauberstab",
+    "notHere": "Dafür musst du bei Ollivander im Laden stehen.",
+    "reminder": {
+      "title": "Noch ohne Zauberstab",
+      "text": "Die Markierung führt dich zu Ollivander."
+    },
+    "welcome": {
+      "title": "Dein erster Tag",
+      "text": "Bevor es ins Schloss geht, brauchst du einen Zauberstab. In deinem Beutel liegen {amount} Galleonen Startgeld. Die Markierung führt dich zu Ollivander.",
+      "yes": "Auf zu Ollivander"
+    },
+    "owned": {
+      "title": "Ollivander",
+      "text": "Du hast deinen Zauberstab schon. Pass gut auf ihn auf."
+    },
+    "scene": {
+      "name": "Dein erster Zauberstab",
+      "text": "Ollivander mustert dich, verschwindet zwischen den Regalen und kommt mit einer schmalen Schachtel zurück.",
+      "short": "Du hast nicht genug dabei. Ollivander nimmt, was du hast.",
+      "bought": "Er liegt gut in der Hand."
+    },
+    "offer": {
+      "title": "Ollivanders Zauberstäbe",
+      "text": "Ollivander mustert dich, verschwindet zwischen den Regalen und kommt mit einer schmalen Schachtel zurück. Dein erster Zauberstab kostet {price} Galleonen.",
+      "yes": "Zauberstab kaufen",
+      "no": "Später"
+    },
+    "bought": {
+      "title": "Dein Zauberstab",
+      "short": "Du hast nur {paid} Galleonen dabei. Ollivander nimmt sie und lässt den Rest gut sein. Im Schloss wartet der Sprechende Hut. Der Weg dorthin lädt einen Moment.",
+      "full": "Er liegt gut in der Hand. Im Schloss wartet jetzt der Sprechende Hut auf dich. Der Weg dorthin lädt einen Moment."
+    }
+  },
+  "hat": {
+    "destination": "Große Halle",
+    "current": "Du bist in {house}.",
+    "reason": {
+      "wish": "Wunschhaus",
+      "alternative": "Alternativhaus"
+    }
+  },
+  "noCharacter": "Wähle zuerst eine Figur.",
+  "staff": {
+    "only": "Dieser Befehl ist dem Team vorbehalten.",
+    "failed": "Das hat nicht geklappt. Einzelheiten stehen im Server-Log.",
+    "noArea": "Das Spiel kennt dein Gebiet gerade nicht. Versuch es gleich noch einmal.",
+    "saved": "{name} gespeichert. Er gilt ab sofort.",
+    "removed": "{name} gelöscht.",
+    "placeSet": "{name}: gesetzt ({area})",
+    "placeMissing": "{name}: fehlt noch",
+    "usage": "Setzen an deiner Stelle: /arrival platform, /arrival ollivander, /arrival hat. Löschen: /arrival ollivander remove",
+    "usageReset": "Einstieg der eigenen Figur wiederholen: /arrival reset",
+    "unknown": "Das kenne ich nicht. Möglich sind platform, ollivander, hat und reset.",
+    "reset": "Der Einstieg dieser Figur beginnt von vorn.",
+    "resetReason": "Einstieg neu"
+  },
+  "client": {
+    "cannotOpen": "Die Zeremonie lässt sich gerade nicht öffnen. Schreib /sorting in den Chat, um es noch einmal zu versuchen."
+  },
+  "setup": {
+    "title": "Einstieg",
+    "platform": {
+      "about": "Hier kommen neue Figuren an, bevor sie zum ersten Mal ins Dorf laufen.",
+      "missing": "Der Bahnsteig fehlt. Neue Figuren landen bis dahin dort, wo das Spiel sie absetzt."
+    },
+    "ollivander": {
+      "about": "Hier steht Ollivander und verkauft neuen Figuren ihren Zauberstab. Er schaut in deine Blickrichtung.",
+      "missing": "Ollivander fehlt. Neue Figuren überspringen den Zauberstab und gehen gleich zum Sprechenden Hut."
+    },
+    "hat": {
+      "about": "Hierher bringen wir neue Figuren, wenn der Sprechende Hut ihr Haus wählt.",
+      "missing": "Der Platz für den Sprechenden Hut fehlt. Neue Figuren bekommen ihr Haus dort, wo sie gerade stehen."
+    }
+  },
+  "page": {
+    "title": "Der Sprechende Hut",
+    "selection": "Die Auswahl",
+    "verdict": "Der Hut hat entschieden",
+    "putOn": "Hut aufsetzen",
+    "continue": "Weiter",
+    "hint": "In dein Alternativhaus kommst du nur, wenn dein Wunschhaus gerade deutlich voller ist als die anderen.",
+    "thinking": {
+      "first": "Hm. Mal sehen, wen wir hier haben.",
+      "second": "Da steckt einiges in dir, das sehe ich.",
+      "third": "Ja. Ich weiß, wohin du gehörst."
+    },
+    "greeting": {
+      "named": "{name}, der Hut will wissen, wohin es dich zieht.",
+      "plain": "Der Hut will wissen, wohin es dich zieht."
+    },
+    "prompt": {
+      "wish": "Wähle zuerst dein Wunschhaus.",
+      "alternative": "Und jetzt dein Alternativhaus.",
+      "both": "Am liebsten {wish}, sonst {alternative}."
+    },
+    "role": {
+      "wish": "Wunschhaus",
+      "alternative": "Alternativhaus"
+    },
+    "motto": {
+      "gryffindor": "Mut und Entschlossenheit",
+      "hufflepuff": "Treue und Fleiß",
+      "ravenclaw": "Klugheit und Neugier",
+      "slytherin": "Ehrgeiz und List"
+    },
+    "welcome": "Willkommen in {house}.",
+    "full": "{wish} ist gerade zu voll. Der Hut schickt dich nach {house}, in dein Alternativhaus.",
+    "error": {
+      "interrupted": "Die Zeremonie ist unterbrochen worden. Schreib /sorting in den Chat, dann beginnt sie neu.",
+      "same": "Wunschhaus und Alternativhaus müssen zwei verschiedene Häuser sein.",
+      "unsure": "Der Hut ist sich gerade nicht sicher. Versuch es gleich noch einmal."
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "rw-staff",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Staff roles from Discord, permissions per role for all Runenwerk modules.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {"permissions": ["roles", "of", "can", "all"]},
+    "requires": ["characters", "groups", "discord"],
+    "optional": []
+  }
+}

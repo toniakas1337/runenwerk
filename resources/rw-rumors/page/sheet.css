@@ -1,0 +1,82 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.sheet {
+  --rw-gold: var(--rw-slip-gold);
+  --rw-gold-light: var(--rw-leaf-gold-light);
+  --rw-paper: var(--rw-leaf-text);
+  --rw-paper-muted: var(--rw-leaf-text-muted);
+  --rw-green: var(--rw-slip-green);
+  position: relative;
+  z-index: 0;
+  display: block;
+  flex: none;
+  padding: 3rem 3rem 2.4rem;
+  color: var(--rw-paper);
+  text-align: left;
+  transform: rotate(var(--tilt, 0));
+}
+
+.sheet::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 24% 12%, rgb(255 255 255 / .45), transparent 46%),
+    linear-gradient(135deg, transparent 60%, rgb(var(--rw-leaf-shade-rgb) / .26)),
+    var(--rw-leaf-ground);
+  clip-path: polygon(0 1%, 14% 0, 37% 1%, 62% .2%, 84% 1.2%, 100% 0, 99.2% 31%, 100% 58%, 99.3% 99%, 76% 100%, 51% 98.8%, 27% 100%, .5% 99%, 0 66%, .8% 34%);
+}
+
+.sheet-title,
+.sheet-text,
+.sheet-name,
+.sheet-day {
+  display: block;
+}
+
+.sheet-title {
+  margin-bottom: 1rem;
+  color: var(--rw-gold-light);
+  font: 400 2.7rem/1.15 var(--rw-ornate);
+  overflow-wrap: anywhere;
+}
+
+.sheet-text {
+  font: 400 2.3rem/1.35 var(--rw-ornate);
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+  user-select: text;
+}
+
+.sheet-name {
+  margin-top: 1.4rem;
+  font: italic 400 2.1rem/1.2 var(--rw-ornate);
+  overflow-wrap: anywhere;
+}
+
+.sheet-name.unsigned {
+  color: var(--rw-paper-muted);
+  font: 400 var(--rw-small) / 1.2 var(--rw-text);
+}
+
+.sheet.hasty .sheet-title,
+.sheet.hasty .sheet-text,
+.hand-hasty,
+textarea[data-hand="hasty"] {
+  font-family: var(--rw-ornate);
+  font-style: italic;
+  letter-spacing: -.02em;
+  word-spacing: .12em;
+}
+
+.sheet.block .sheet-title,
+.sheet.block .sheet-text,
+.hand-block,
+textarea[data-hand="block"] {
+  font-family: var(--rw-engraved);
+  font-size: 1.9rem;
+}

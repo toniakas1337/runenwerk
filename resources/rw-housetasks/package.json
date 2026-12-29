@@ -1,0 +1,35 @@
+{
+  "name": "rw-housetasks",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Weekly task of the houses: every week the four houses get one shared task from things characters do anyway, and the result counts for the house cup.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/tasks.css",
+      "page/figures.css",
+      "page/past.css",
+      "page/staff.css",
+      "page/figures.js",
+      "page/words.js",
+      "page/week.js",
+      "page/past.js",
+      "page/staff.js",
+      "page/tasks.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": {},
+    "requires": ["characters", "db", "notify", "house"],
+    "optional": ["groups", "permissions", "school", "chronicle"]
+  }
+}

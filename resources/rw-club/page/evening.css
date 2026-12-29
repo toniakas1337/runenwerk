@@ -1,0 +1,92 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#opening {
+  display: flex;
+  align-items: flex-end;
+  gap: 2.4rem;
+}
+
+#opening .input {
+  flex: 1;
+  margin-top: 0;
+}
+
+#none-place {
+  margin-top: 1.6rem;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 2.4rem minmax(0, 1fr);
+  gap: 1.8rem;
+  padding: 1.2rem 0;
+  line-height: 1.4;
+}
+
+.step p {
+  text-wrap: balance;
+}
+
+.step .number {
+  color: var(--rw-gold-light);
+  font: 400 2.3rem/1.15 var(--rw-ornate);
+  text-align: left;
+}
+
+#signup-note {
+  margin-top: 2rem;
+  line-height: 1.4;
+}
+
+#leading {
+  margin-top: 1.4rem;
+}
+
+.seat {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  height: 3.8rem;
+  background: linear-gradient(90deg, rgb(var(--rw-gold-rgb) / .22), rgb(var(--rw-gold-rgb) / .1)) no-repeat 0 100% / 100% var(--rw-hairline);
+}
+
+.seat .number {
+  flex: none;
+  width: 2.2rem;
+  color: var(--rw-paper-muted);
+}
+
+.seat.free .number {
+  opacity: .55;
+}
+
+.seat-name {
+  overflow: hidden;
+  flex: 1;
+  font: 400 2.3rem/1.2 var(--rw-ornate);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.seat.mine .seat-name {
+  color: var(--rw-gold-light);
+}
+
+.verdicts {
+  max-height: 46rem;
+}
+
+.verdict + .verdict {
+  margin-top: 2.2rem;
+}
+
+.verdict .page-actions {
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 1rem;
+}
+
+.late,
+.verdict .late {
+  color: var(--rw-ember);
+}

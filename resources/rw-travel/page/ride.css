@@ -1,0 +1,163 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#ride {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #04070c;
+  animation: fade-in 420ms ease-out both;
+}
+
+#ride.over {
+  opacity: 0;
+  transition: opacity 900ms ease-in;
+}
+
+#scenery,
+#scenery svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#ride-words {
+  position: absolute;
+  right: 0;
+  left: 0;
+  display: grid;
+  justify-items: center;
+  gap: .8rem;
+  padding: 0 4rem;
+  text-align: center;
+  text-shadow: 0 0 1.4rem #000, 0 0 .5rem #000;
+}
+
+#ride h1 {
+  font: 400 6.4rem/1.08 var(--rw-ornate);
+  text-wrap: balance;
+}
+
+#ride .remark {
+  color: var(--rw-paper);
+  font-size: 2.2rem;
+}
+
+[data-ride="floo"] #ride-words {
+  top: 40%;
+}
+
+[data-ride="floo"] #road,
+[data-ride="floo"] #ride-time {
+  display: none;
+}
+
+#ride[data-ride="floo"] {
+  background: radial-gradient(circle at 50% 46%, #2f9a5e 0, #1f7f4b 18%, #115a35 36%, #07351f 60%, #020c08 100%);
+}
+
+.hearth-ring {
+  fill: none;
+  stroke: #04160d;
+  stroke-opacity: .55;
+  transform-origin: 0 0;
+  animation: rush 1500ms linear infinite;
+  animation-delay: calc(var(--k) * -300ms);
+}
+
+.blaze {
+  fill: rgb(126 240 164 / .2);
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: blaze 520ms ease-in-out infinite alternate;
+  animation-delay: calc(var(--k) * -170ms);
+}
+
+[data-ride="carriage"] #ride-words {
+  top: 14%;
+}
+
+#ride[data-ride="carriage"] {
+  background: var(--rw-ride-sky);
+}
+
+.drift {
+  animation: pass var(--time) linear infinite;
+}
+
+.far-hills { fill: var(--rw-ride-far); }
+.near-hills { fill: var(--rw-ride-near); }
+.trees { fill: var(--rw-ride-trees); }
+.ground { fill: var(--rw-ride-ground); }
+
+.moon {
+  fill: var(--rw-ride-moon);
+}
+
+.coach {
+  animation: sway 1400ms ease-in-out infinite alternate;
+}
+
+.coach-body {
+  fill: var(--rw-ride-coach);
+}
+
+.coach-window {
+  fill: var(--rw-ride-window);
+}
+
+.coach-line {
+  fill: none;
+  stroke: var(--rw-ride-coach);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+
+.coach-wheel {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: roll 1500ms linear infinite;
+}
+
+#road {
+  position: relative;
+  width: 60rem;
+  height: .2rem;
+  margin: 1.6rem 0 .8rem;
+  background: rgb(var(--rw-gold-rgb) / .35);
+}
+
+#passed {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--rw-gold-light);
+  box-shadow: 0 0 1.4rem rgb(var(--rw-gold-rgb) / .9);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+@keyframes rush {
+  from { transform: scale(.05) rotate(0deg); }
+  to { transform: scale(2.6) rotate(40deg); }
+}
+
+@keyframes blaze {
+  from { transform: scale(1, .8) skewX(-4deg); }
+  to { transform: scale(.92, 1.12) skewX(5deg); }
+}
+
+@keyframes pass {
+  to { transform: translateX(-1920px); }
+}
+
+@keyframes sway {
+  from { transform: translateY(0) rotate(-.4deg); }
+  to { transform: translateY(-3px) rotate(.4deg); }
+}

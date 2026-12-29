@@ -1,0 +1,364 @@
+{
+  "title": "Secret societies",
+  "failed": "That did not work. Try again in a moment.",
+  "tooFast": "Not so fast.",
+  "notReady": "The secret societies are almost ready. Try again in a moment.",
+  "noCharacter": "Choose a character first.",
+  "unknownName": "Unknown",
+  "yes": "Accept",
+  "no": "Decline",
+  "limitReached": "You already belong to as many societies as possible here. Leave one of them first.",
+  "words": {
+    "name": "The name needs {min} to {max} characters.",
+    "nameLetters": "Names can only use letters, numbers and simple punctuation.",
+    "hint": "The hint can have at most {max} characters.",
+    "password": "The password needs {min} to {max} characters.",
+    "notice": "A note needs {min} to {max} characters.",
+    "reason": "The reason needs {min} to {max} characters.",
+    "blocked": "We do not allow these words here."
+  },
+  "people": {
+    "gone": "That character is no longer standing near you.",
+    "busy": "{name} is being asked something else right now.",
+    "paused": "You only just asked {name}. Give it some time."
+  },
+  "found": {
+    "ask": "{name} wants to found the secret society “{society}” with you. Are you in?",
+    "asked": "Everybody has been asked. Stay together until the answers are in.",
+    "choose": {
+      "one": "Choose exactly {count} character to found it with you.",
+      "other": "Choose exactly {count} characters to found it with you."
+    },
+    "noSign": "Your society still needs a sign.",
+    "pending": "You are already founding a society. Wait for the answers.",
+    "declined": "Not everybody agreed. You paid nothing.",
+    "scattered": "You are no longer all standing together. You paid nothing.",
+    "failed": "Nothing came of it. You paid nothing.",
+    "nothing": "Nothing came of the new society.",
+    "noMoney": "Founding a society takes {fee} galleons, in your pouch or your account.",
+    "memo": "Private expense",
+    "refundMemo": "Private expense, refunded",
+    "refunded": "Your founding fee has been returned to your account.",
+    "done": "“{society}” is founded. Keep it to yourselves."
+  },
+  "society": {
+    "gone": "You no longer belong to this society.",
+    "dissolved": "“{society}” is no more."
+  },
+  "ranks": {
+    "1": "Novice",
+    "2": "Member",
+    "3": "Right hand",
+    "4": "Head",
+    "notAllowed": "You may not do that in your society."
+  },
+  "members": {
+    "ask": "{name} wants to take you into a secret society. You learn its name once you accept.",
+    "invited": "{name} has been asked.",
+    "declined": "{name} did not agree.",
+    "already": "{name} already belongs to you.",
+    "full": {
+      "one": "There is no room for more than {count} member.",
+      "other": "There is no room for more than {count} members."
+    },
+    "joined": "{name} is one of you now.",
+    "welcome": "You now belong to “{society}”. Not a word to anybody else.",
+    "gone": "That character is no longer a member.",
+    "rankSet": "New rank for {name}: {rank}.",
+    "newRank": "Your rank in “{society}” is now: {rank}.",
+    "nowLeader": "You now lead “{society}”.",
+    "handedOver": "{name} now leads your society.",
+    "expelled": "{name} is no longer one of you.",
+    "youLeft": "You no longer belong to “{society}”.",
+    "leaderStays": "You lead the society. Hand it over before you leave."
+  },
+  "notices": {
+    "posted": "Your note is up.",
+    "removed": "The note is gone.",
+    "gone": "That note is no longer up.",
+    "tooSoon": {
+      "one": "You can post again in {count} second.",
+      "other": "You can post again in {count} seconds."
+    }
+  },
+  "entrance": {
+    "label": "Step through",
+    "placed": "The entrance is hidden. Only you can see your sign in this spot.",
+    "described": "The hint has been changed.",
+    "notHere": "This only works inside the castle. Find a quiet spot there.",
+    "tooFar": "You have to stand at your entrance for that.",
+    "tooSoon": {
+      "one": "You can move the entrance in {count} day.",
+      "other": "You can move the entrance in {count} days."
+    }
+  },
+  "room": {
+    "outside": "Back in the castle",
+    "leaveLabel": "Step out",
+    "closed": "The room will not open right now. Try again in a moment.",
+    "already": "You are already on your way.",
+    "sentOut": "The room closes itself to you.",
+    "guestsOut": "Nobody from the society is left, so the room takes you outside.",
+    "relit": "The light in the room has changed.",
+    "relitJustNow": "You have only just changed the light. Wait a minute."
+  },
+  "knock": {
+    "askTitle": "Somebody knocks",
+    "ask": "{name} is outside and knows the password. Do you let {name} in?",
+    "yes": "Let in",
+    "no": "Stay quiet",
+    "empty": "Write down what you whisper.",
+    "quiet": "Wait a while before you knock again.",
+    "done": "You knock and whisper your word. Stand still for a moment and listen.",
+    "passwordSet": "The new password is in force.",
+    "passwordGone": "Without a password nobody can come in as a guest."
+  },
+  "signal": {
+    "given": "You make a discreet sign. Those in the know will understand.",
+    "seen": "{name} gives you the sign of “{society}”."
+  },
+  "blocks": {
+    "unconscious": "You cannot do that while unconscious.",
+    "weak": "You are still too weak. Recover first.",
+    "duel": "You cannot do that during a duel.",
+    "frozen": "You cannot move right now.",
+    "noclip": "Stop flying through walls first.",
+    "fight": {
+      "one": "You were fighting a moment ago. Wait {count} second.",
+      "other": "You were fighting a moment ago. Wait {count} seconds."
+    }
+  },
+  "staff": {
+    "notAllowed": "Only the staff may do that.",
+    "gone": "This society no longer exists.",
+    "noEntrance": "This society has no entrance yet.",
+    "renamed": "The society is now called “{name}”.",
+    "renamedNotice": "We renamed “{before}” to “{name}”. Reason: {reason}",
+    "dissolved": "“{name}” has been dissolved.",
+    "dissolvedNotice": "We dissolved “{name}”. Reason: {reason}",
+    "noticeRemovedNotice": "We took down one of your notes. Reason: {reason}"
+  },
+  "chronicle": {
+    "founded": "Helped to found a secret society: “{name}”.",
+    "joined": "Taken into a secret society: “{name}”.",
+    "left": "No longer part of “{name}”.",
+    "leader": "Became the head of “{name}”.",
+    "dissolved": "“{name}” was dissolved."
+  },
+  "setup": {
+    "desk": {
+      "group": "What players write and found",
+      "name": "Secret societies",
+      "about": "See all secret societies with their members and step in if one causes trouble."
+    }
+  },
+  "page": {
+    "title": "Secret societies",
+    "close": "Close",
+    "cancel": "Never mind",
+    "hint": "Other characters cannot see what is written here.",
+    "lookAgain": "Look around again",
+    "sections": {
+      "label": "Chapters",
+      "society": "Society",
+      "members": "Members",
+      "room": "Hideout",
+      "found": "Found",
+      "knock": "Knock"
+    },
+    "days": {
+      "today": "today",
+      "yesterday": "yesterday",
+      "ago": {
+        "one": "{count} day ago",
+        "other": "{count} days ago"
+      }
+    },
+    "ranks": {
+      "1": "Novice",
+      "2": "Member",
+      "3": "Right hand",
+      "4": "Head"
+    },
+    "signs": {
+      "eye": "Eye",
+      "key": "Key",
+      "moon": "Moon",
+      "feather": "Feather",
+      "candle": "Candle",
+      "serpent": "Serpent",
+      "hourglass": "Hourglass",
+      "moth": "Moth",
+      "star": "Star",
+      "crown": "Crown",
+      "owl": "Owl",
+      "gate": "Gate"
+    },
+    "society": {
+      "remark": "Your rank: {rank}. Founded {founded}.",
+      "giveSign": "Give the sign",
+      "signHint": "Only those who belong to you and stand nearby can see it.",
+      "others": "Your other societies",
+      "leave": "Leave society",
+      "leaveTitle": "Leave the society?",
+      "leaveText": "You will no longer belong to “{name}” and will not find the entrance again.",
+      "leaveLast": "You are the last one left. If you go, “{name}” is no more.",
+      "leaveYes": "Leave",
+      "dissolve": "Dissolve society",
+      "dissolveTitle": "Dissolve the society?",
+      "dissolveText": "“{name}” disappears for everybody, with its notes and its hideout. This cannot be undone."
+    },
+    "notices": {
+      "title": "Notes",
+      "none": "Nothing here yet. Write down when you will meet.",
+      "label": "New note",
+      "post": "Pin up",
+      "remove": "Take down"
+    },
+    "members": {
+      "title": "Members",
+      "count": "{count} of at most {max}",
+      "you": "you",
+      "rank": "Rank",
+      "joined": "Joined",
+      "seen": "Last here",
+      "handOver": "Hand over the lead",
+      "handOverTitle": "Hand over the lead?",
+      "handOverText": "{name} will lead your society and you become the right hand.",
+      "expel": "Expel",
+      "expelTitle": "Really expel?",
+      "expelText": "{name} will no longer be one of you. Change your password afterwards.",
+      "invite": "Near you",
+      "inviteDo": "Take in",
+      "nobodyNear": "Nobody is standing near you right now."
+    },
+    "room": {
+      "entrance": "Your entrance",
+      "inside": "You are in your room right now.",
+      "farAway": "A long way from here.",
+      "metres": "About {metres} metres from you.",
+      "none": "The head of your society has not hidden an entrance yet.",
+      "noneLeader": "You have no entrance yet. Stand in front of a wall in the castle that nobody looks at and hide it there.",
+      "noHint": "There is no hint yet.",
+      "enter": "Go in",
+      "exit": "Go out",
+      "hide": "Hide the entrance",
+      "move": "Move the entrance",
+      "hideHint": "The entrance goes exactly where you stand, in the direction you are facing.",
+      "movableIn": {
+        "one": "You can move it again in {count} day.",
+        "other": "You can move it again in {count} days."
+      },
+      "hideDo": "Hide it here",
+      "moveDo": "Move it here",
+      "hintLabel": "How the others find it",
+      "changeHint": "Change hint",
+      "password": "Password",
+      "passwordHint": "Whoever whispers it at the entrance can hope that you open.",
+      "passwordIs": "“{password}”",
+      "passwordNone": "You have none, so nobody can knock.",
+      "passwordLabel": "New password, empty for none",
+      "passwordSave": "Change",
+      "lighting": "Light in the room",
+      "lightings": {
+        "Default": "As the room likes it",
+        "Potnr": "Like the potions cellar",
+        "Hbgst": "Like a day in the village",
+        "Mzoo": "Like the menagerie",
+        "Dwiz": "Gloomy"
+      }
+    },
+    "found": {
+      "with": "Who is in?",
+      "about": "A society is founded together. Everybody has to agree and stay close until then. Other characters learn nothing of it.",
+      "needed": {
+        "one": "You need {count} more character standing near you.",
+        "other": "You need {count} more characters standing near you."
+      },
+      "alone": "You can found it on your own.",
+      "waiting": "Everybody has been asked. Stay together.",
+      "joins": "will be asked",
+      "nobodyNear": "Nobody is standing near you right now.",
+      "title": "New secret society",
+      "name": "Name",
+      "sign": "Your sign",
+      "free": "Founding costs nothing.",
+      "fee": {
+        "one": "Founding costs {count} galleon.",
+        "other": "Founding costs {count} galleons."
+      },
+      "fromAccount": "You do not have that much in your pouch, so your account pays.",
+      "tooLittle": "You do not have that much in your pouch.",
+      "do": "Found it"
+    },
+    "knock": {
+      "title": "Knock on the wall",
+      "about": "Some walls in the castle listen. If somebody told you a spot and a word, stand there, knock and whisper it. Perhaps somebody opens.",
+      "password": "What do you whisper?",
+      "label": "Password",
+      "do": "Knock"
+    },
+    "staff": {
+      "title": "All secret societies",
+      "hint": "What you read here stays outside the game. Every look is recorded.",
+      "none": "There is no secret society yet.",
+      "chooseTitle": "Choose a society",
+      "choose": "Its members, entrance, notes and history then appear here.",
+      "foundedOn": "Founded on {day}, {members}",
+      "goneOn": "Dissolved on {day}",
+      "members": {
+        "one": "{count} member",
+        "other": "{count} members"
+      },
+      "entrance": "Entrance",
+      "noEntrance": "none yet",
+      "noPassword": "none",
+      "inside": "In the room now",
+      "log": "History",
+      "toEntrance": "To the entrance",
+      "toRoom": "Into the room",
+      "rename": "Rename",
+      "renameTitle": "Rename the society",
+      "renameText": "All members who are here right now read the reason.",
+      "dissolveTitle": "Dissolve the society",
+      "dissolveText": "“{name}” disappears for all members. Everybody who is here right now reads the reason.",
+      "noticeTitle": "Take down the note",
+      "noticeText": "The author of the note reads the reason.",
+      "newName": "New name",
+      "reason": "Reason"
+    },
+    "log": {
+      "nobody": "Nobody",
+      "byStaff": "{text} (staff)",
+      "founded": "{actor} founded the society",
+      "joined": "{actor} joined, invited by {target}",
+      "left": "{actor} left the society",
+      "expelled": "{actor} expelled {target}",
+      "rank": "{actor} changed the rank of {target}",
+      "leader": "{target} now leads the society",
+      "entrance": "{actor} hid the entrance",
+      "hint": "{actor} changed the hint",
+      "password": "{actor} changed the password",
+      "notice": "{actor} took down a note by {target}",
+      "renamed": "{actor} renamed the society",
+      "dissolved": "{actor} dissolved the society",
+      "abandoned": "Nobody came for a long time, the society is dissolved",
+      "looked": "{actor} had a look",
+      "visited": "{actor} went there"
+    },
+    "errors": {
+      "name": "The name needs {min} to {max} characters.",
+      "nameLetters": "Names can only use letters, numbers and simple punctuation.",
+      "sign": "Choose a sign for your society.",
+      "founders": {
+        "one": "Choose exactly {count} character on the left.",
+        "other": "Choose exactly {count} characters on the left."
+      },
+      "notice": "A note needs {min} to {max} characters.",
+      "hint": "The hint can have at most {max} characters.",
+      "password": "The password needs {min} to {max} characters.",
+      "reason": "The reason needs {min} to {max} characters.",
+      "knock": "Write down what you whisper."
+    }
+  }
+}

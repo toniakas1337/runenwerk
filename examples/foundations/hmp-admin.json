@@ -1,0 +1,73 @@
+{
+  "protectedGroups": [
+    "admin",
+    "gamemaster",
+    "developer"
+  ],
+  "roleRules": [
+    {
+      "group": "admin",
+      "minimumGrade": 1,
+      "capabilities": [
+        "admin.view",
+        "admin.teleport",
+        "admin.freeze",
+        "admin.warn",
+        "admin.kick",
+        "admin.noclip"
+      ]
+    },
+    {
+      "group": "admin",
+      "minimumGrade": 2,
+      "capabilities": [
+        "admin.ban",
+        "admin.audit",
+        "admin.announce"
+      ]
+    },
+    {
+      "group": "admin",
+      "minimumGrade": 3,
+      "capabilities": [
+        "admin.jobs",
+        "admin.inventory",
+        "admin.appearance",
+        "admin.spells",
+        "admin.banking",
+        "admin.treasury",
+        "admin.environment"
+      ]
+    },
+    {
+      "group": "admin",
+      "minimumGrade": 4,
+      "capabilities": [
+        "admin.groups",
+        "admin.reconcile"
+      ]
+    },
+    {
+      "group": "gamemaster",
+      "minimumGrade": 1,
+      "capabilities": [
+        "admin.view",
+        "admin.teleport",
+        "admin.noclip",
+        "admin.announce",
+        "admin.environment"
+      ]
+    },
+    {
+      "group": "developer",
+      "minimumGrade": 1,
+      "capabilities": [
+        "admin.view",
+        "admin.teleport",
+        "admin.noclip",
+        "admin.environment",
+        "admin.audit"
+      ]
+    }
+  ]
+}

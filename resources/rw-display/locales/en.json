@@ -1,0 +1,128 @@
+{
+  "title": "Shop models",
+  "failed": "That did not work. Try again in a moment.",
+  "tooFast": "Not so fast. One moment.",
+  "notAllowed": "Only the project leads choose the shop models.",
+  "badModel": "The game cannot use these values. Check model, size and height.",
+  "unknownGood": "No shop sells this any more.",
+  "saved": "{name} now has this model.",
+  "reset": "{name} is back to our preset.",
+  "setup": {
+    "desk": {
+      "group": "In the village and the castle",
+      "name": "Shop models",
+      "about": "Choose which object of the game floats in the shop for which good."
+    }
+  },
+  "page": {
+    "stage": {
+      "title": "Shopping",
+      "coins": {
+        "one": "{amount} galleon",
+        "other": "{amount} galleons"
+      },
+      "free": "free of charge",
+      "total": "{amount} for {coins}",
+      "payout": "You get {coins}",
+      "left": {
+        "one": "only one left",
+        "other": "{amount} left"
+      },
+      "pieces": {
+        "one": "1 piece",
+        "other": "{amount} pieces"
+      },
+      "soldOut": "Sold out",
+      "missing": {
+        "one": "You are one galleon short.",
+        "other": "You are {amount} galleons short."
+      },
+      "fromAccount": "Your pouch is not enough, your account pays.",
+      "pouch": "{coins} in your pouch",
+      "account": "{coins} in your account",
+      "buy": "Buy",
+      "take": "Take it",
+      "sure": "Yes, really",
+      "look": "Look {number} of {count}",
+      "lookBack": "Previous look",
+      "lookForward": "Next look",
+      "less": "Fewer",
+      "more": "More",
+      "pages": "Page {page} of {pages}",
+      "pageBack": "Previous page",
+      "pageForward": "Next page",
+      "keys": {
+        "move": "A D",
+        "buy": "Enter",
+        "amount": "+ −",
+        "look": "Q E",
+        "way": "Tab",
+        "page": "Page ↑↓",
+        "leave": "Esc"
+      },
+      "hints": {
+        "move": "Choose",
+        "buy": "Buy",
+        "amount": "Amount",
+        "look": "Look",
+        "way": "Here or to go",
+        "page": "Next page",
+        "leave": "Leave"
+      }
+    },
+    "models": {
+      "title": "Shop models",
+      "close": "Close",
+      "hint": "Esc closes the book",
+      "goods": "Goods",
+      "goodsHint": "Pick a good. Its model then floats to the left of the book.",
+      "search": "Search goods",
+      "noGoods": "No good matches.",
+      "origins": {
+        "own": "chosen by you",
+        "preset": "our preset",
+        "none": "no model yet"
+      },
+      "choose": "Pick a good on the left.",
+      "none": "No model yet. Until then the stand-in floats in the shop.",
+      "change": "Choose a model",
+      "size": "Size",
+      "turn": "Turn",
+      "lift": "Height",
+      "percent": "{amount} %",
+      "degrees": "{amount}°",
+      "centimetres": "{amount} cm",
+      "smaller": "Decrease {name}",
+      "bigger": "Increase {name}",
+      "save": "Save",
+      "reset": "Back to the preset",
+      "back": "Back to the good",
+      "sources": {
+        "catalogue": "Catalogue",
+        "near": "Nearby",
+        "path": "Path"
+      },
+      "find": "Search models",
+      "findHint": "The names come from the game, for example Book or Pot.",
+      "reading": "Reading the catalogue.",
+      "found": {
+        "one": "One model",
+        "other": "{count} models"
+      },
+      "nothing": "No model matches.",
+      "nearHint": "All of this stands within 15 metres. What you looked at when opening comes first.",
+      "nearNothing": "Nothing here that we can use.",
+      "aimed": "You looked at this",
+      "metres": {
+        "one": "{count} metre away",
+        "other": "{count} metres away"
+      },
+      "pathLabel": "Path in the game",
+      "pathHint": "The path starts with /Game/ and ends with the name of the model, for example /Game/Folder/Name.Name.",
+      "pathBad": "That is not a path of the game.",
+      "try": "Look at it",
+      "notShown": "The game cannot show this model. Take another one.",
+      "noRoom": "There is no room for the preview here. Stand somewhere more open and open the book again."
+    }
+  }
+}

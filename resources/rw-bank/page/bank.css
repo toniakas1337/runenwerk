@@ -1,0 +1,264 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+.backdrop {
+  background:
+    radial-gradient(ellipse 34% 44% at 16% 64%, rgb(196 128 60 / .5), transparent 70%),
+    radial-gradient(ellipse 28% 48% at 84% 28%, rgb(96 130 170 / .46), transparent 70%),
+    radial-gradient(ellipse 50% 30% at 56% 98%, rgb(70 84 60 / .55), transparent 70%),
+    linear-gradient(#1b1e24, #0d0f13);
+}
+
+.backdrop.bright {
+  background:
+    radial-gradient(ellipse 40% 50% at 20% 30%, rgb(255 244 214 / .9), transparent 70%),
+    radial-gradient(ellipse 36% 44% at 78% 60%, rgb(150 190 120 / .8), transparent 70%),
+    linear-gradient(#a9c4de, #8c9a86);
+}
+
+#lens {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 68rem;
+  height: 68rem;
+  margin: -34rem 0 0 -34rem;
+}
+
+#treasure {
+  position: absolute;
+  top: 7.5rem;
+  left: 0;
+  display: grid;
+  justify-items: center;
+  width: 100%;
+}
+
+.coin {
+  width: 6rem;
+  height: 6rem;
+  overflow: visible;
+}
+
+.coin-rim {
+  fill: var(--rw-gold-deep);
+}
+
+.coin-face {
+  fill: var(--rw-gold);
+}
+
+.coin-ring {
+  fill: none;
+  stroke: var(--rw-gold-deep);
+  stroke-dasharray: 1.5 2.5;
+}
+
+.coin-rune {
+  fill: none;
+  stroke: var(--rw-metal-line);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.coin-shine {
+  fill: none;
+  stroke: rgb(var(--rw-flare-rgb) / .8);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.sum {
+  color: var(--rw-gold-light);
+  font-family: var(--rw-ornate);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.sum.pulses {
+  animation: pulse 560ms var(--rw-spring);
+}
+
+#balance {
+  height: 10.4rem;
+  margin-top: .2rem;
+  font-size: calc(12rem * var(--scale, 1));
+  line-height: 10.4rem;
+  text-shadow: 0 0 2.6rem rgb(var(--rw-gold-rgb) / .45);
+}
+
+#balance-caption {
+  margin-top: .2rem;
+  color: var(--rw-paper);
+  font-size: 2.3rem;
+}
+
+#holder {
+  max-width: 56rem;
+  margin-top: .6rem;
+}
+
+#treasure .twinkle {
+  margin-top: 1.9rem;
+}
+
+.side-dial .sum {
+  height: 5.4rem;
+  font-size: calc(5.4rem * var(--scale, 1));
+  line-height: 5.4rem;
+}
+
+#number {
+  max-width: 17rem;
+  margin-top: .5rem;
+  font-size: 1.9rem;
+  letter-spacing: .04em;
+  overflow-wrap: break-word;
+}
+
+#content {
+  position: absolute;
+  top: 34rem;
+  left: 0;
+  width: 100%;
+  height: 30rem;
+}
+
+#content [data-tab],
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#content [data-tab] {
+  height: 100%;
+}
+
+#content [data-tab],
+.step {
+  animation: gather 240ms var(--rw-soft) backwards;
+}
+
+#content .sentence {
+  max-width: 46rem;
+  font-size: 2.1rem;
+}
+
+#content .input-error {
+  max-width: 50rem;
+  text-align: center;
+}
+
+#order .input-error {
+  min-height: 5rem;
+}
+
+#content .buttons {
+  margin-top: .4rem;
+}
+
+.fields {
+  display: flex;
+  gap: 2.4rem;
+}
+
+#field-number {
+  width: 21rem;
+}
+
+#field-amount {
+  width: 12rem;
+}
+
+#field-memo {
+  width: 23rem;
+}
+
+#transfer-number {
+  text-transform: uppercase;
+}
+
+#confirm-text {
+  max-width: 50rem;
+  margin-top: 1rem;
+  font: italic 400 2.9rem/1.14 var(--rw-ornate);
+  text-align: center;
+  text-shadow: 0 0 2rem rgb(var(--rw-gold-rgb) / .3);
+  overflow-wrap: break-word;
+}
+
+#confirm-text b {
+  color: var(--rw-gold-light);
+  font-weight: 400;
+}
+
+#confirm-text span {
+  white-space: nowrap;
+}
+
+#confirm-memo {
+  max-width: 46rem;
+  min-height: 2.5rem;
+  margin-top: 1rem;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+#confirm .buttons {
+  margin-top: 1.8rem;
+}
+
+#empty {
+  margin-top: 14rem;
+}
+
+#entries {
+  width: 48rem;
+  height: 49.2rem;
+}
+
+#entries .words {
+  overflow-wrap: break-word;
+}
+
+#entries .lit strong {
+  color: var(--rw-green);
+}
+
+#entries .lit .remark {
+  color: var(--rw-paper-muted);
+}
+
+[data-tab="history"] #treasure {
+  top: 3rem;
+}
+
+[data-tab="history"] .coin,
+[data-tab="history"] #holder,
+[data-tab="history"] #treasure .twinkle {
+  display: none;
+}
+
+[data-tab="history"] #balance {
+  height: 5.6rem;
+  margin-top: 0;
+  font-size: calc(5.8rem * var(--scale, 1));
+  line-height: 5.6rem;
+}
+
+[data-tab="history"] #content {
+  top: 16.4rem;
+  height: 49.2rem;
+}
+
+.open #treasure {
+  animation: gather 240ms var(--rw-soft) backwards;
+  animation-delay: calc(140ms * var(--rw-t));
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.12); }
+  100% { transform: scale(1); }
+}

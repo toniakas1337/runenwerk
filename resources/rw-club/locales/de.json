@@ -1,0 +1,253 @@
+{
+  "title": "Duellierklub",
+  "failed": "Das hat nicht geklappt. Versuch es gleich noch einmal.",
+  "notReady": "Der Duellierklub ist gleich so weit. Versuch es in einem Moment noch einmal.",
+  "noCharacter": "Wähle zuerst eine Figur.",
+  "tooFast": "Einen Moment, das ging uns zu schnell.",
+  "duel": {
+    "counted": "Das Duell zählt für die Rangliste: {change}. Du stehst jetzt bei {rating}.",
+    "early": "Das Duell zählt nicht für die Rangliste, weil in den ersten {seconds} Sekunden aufgegeben wurde.",
+    "pair": "Das Duell zählt nicht für die Rangliste. Ihr beide habt die {count} Wertungen für heute schon verbraucht."
+  },
+  "rounds": {
+    "number": "Runde {number}",
+    "quarterfinal": "Viertelfinale",
+    "semifinal": "Halbfinale",
+    "final": "Finale"
+  },
+  "bout": {
+    "called": "{round}: {a} gegen {b}.",
+    "yourTurn": {
+      "one": "Du bist dran, dein Gegenüber ist {opponent}. Ihr habt noch {count} Minute für euer Duell. Einer von euch fordert den anderen über das Radialmenü.",
+      "other": "Du bist dran, dein Gegenüber ist {opponent}. Ihr habt noch {count} Minuten für euer Duell. Einer von euch fordert den anderen über das Radialmenü."
+    },
+    "again": "Unentschieden. {a} und {b} treten noch einmal gegeneinander an.",
+    "lateTime": "{a} und {b} haben ihr Duell nicht rechtzeitig ausgetragen. Entscheide im Duellierklub, wer weiterkommt. Sonst scheiden beide aus.",
+    "lateDraws": "Zwischen {a} und {b} steht es immer wieder unentschieden. Entscheide im Duellierklub, wer weiterkommt. Sonst entscheidet das Los.",
+    "lateCrowd": "Bei {a} gegen {b} hat jetzt die Leitung des Abends das Wort.",
+    "gone": "Diese Paarung ist schon entschieden.",
+    "ownBout": "Über dein eigenes Duell kannst du nicht entscheiden.",
+    "result": {
+      "win": "{winner} gewinnt gegen {loser} und kommt weiter.",
+      "forfeit": "{loser} gibt auf, {winner} kommt weiter.",
+      "walkover": "{loser} ist nicht mehr dabei, {winner} kommt kampflos weiter.",
+      "bye": "{winner} hat ein Freilos und kommt weiter.",
+      "decided": "Die Leitung entscheidet: {winner} kommt weiter.",
+      "lot": "Das Los entscheidet: {winner} kommt weiter.",
+      "timeout": "{a} und {b} sind nicht angetreten und scheiden beide aus.",
+      "void": "{a} und {b} scheiden beide aus.",
+      "alone": "{name} ist nicht mehr dabei."
+    }
+  },
+  "evening": {
+    "forbidden": "Klubabende leiten bei uns Lehrkräfte und die Spielleitung.",
+    "alreadyOpen": "Es läuft schon ein Klubabend.",
+    "title": "Gib dem Abend einen Namen mit {min} bis {max} Zeichen.",
+    "noPlace": "Das Spiel kennt deinen Standort gerade nicht. Versuch es gleich noch einmal.",
+    "isOpen": "Der Abend ist eröffnet. Wer in der Nähe ist, kann sich jetzt eintragen.",
+    "opened": "{leader} eröffnet einen Abend im Duellierklub: {title}. Wer mitmachen will, kommt vorbei und trägt sich ein.",
+    "noSignup": "Gerade kann sich niemand eintragen.",
+    "alreadySigned": "Du stehst schon auf der Liste.",
+    "leaderSigns": "Du leitest den Abend und kannst deshalb nicht mitkämpfen.",
+    "tooFar": "Du bist zu weit weg. Eintragen kannst du dich nur vor Ort.",
+    "full": "Die Liste ist voll.",
+    "signed": "Du stehst auf der Liste.",
+    "notSigned": "Du bist nicht oder nicht mehr dabei.",
+    "withdrawn": "Du bist nicht mehr dabei.",
+    "tooFew": "Es müssen mindestens {min} von der Liste da sein, gerade sind es {count}.",
+    "nothing": "Es läuft gerade kein Klubabend.",
+    "drawn": {
+      "one": "{title}: Die Paarungen sind ausgelost, {count} Figur tritt an.",
+      "other": "{title}: Die Paarungen sind ausgelost, {count} Figuren treten an."
+    },
+    "won": "{winner} gewinnt das Turnier im Duellierklub: {title}.",
+    "youWon": "Du hast das Turnier gewonnen: {title}.",
+    "noWinner": "Das Turnier im Duellierklub endet ohne Sieg: {title}.",
+    "cancelled": "Der Klubabend ist abgesagt: {title}.",
+    "lapsed": "Der Klubabend ist abgesagt, weil nicht rechtzeitig ausgelost wurde: {title}.",
+    "stale": "Das Turnier war zu lange unterbrochen und ist beendet: {title}.",
+    "goesOn": "Das Turnier läuft noch, und du bist weiter dabei: {title}."
+  },
+  "rewards": {
+    "reason": "Turniersieg im Duellierklub: {title}"
+  },
+  "chronicle": {
+    "firstTournament": "Zum ersten Mal bei einem Turnier des Duellierklubs angetreten: {title}.",
+    "wonTournament": "Ein Turnier des Duellierklubs gewonnen: {title}."
+  },
+  "page": {
+    "title": "Duellierklub",
+    "close": "Schließen",
+    "unknown": "Unbekannt",
+    "member": "{name}, {house}",
+    "keep": "Nein, zurück",
+    "hint": "Esc schließt den Duellierklub",
+    "ways": {
+      "board": "Rangliste",
+      "evening": "Klubabend"
+    },
+    "season": {
+      "older": "Frühere Saison",
+      "newer": "Spätere Saison",
+      "school": "Schuljahr {number}",
+      "schoolBefore": "Vor dem ersten Schuljahr",
+      "weeks": "Saison {number}",
+      "weeksBefore": "Vor der ersten Saison",
+      "line": "{name}, {span}",
+      "until": "läuft bis {date}",
+      "ended": "endete am {date}"
+    },
+    "board": {
+      "empty": {
+        "one": "Noch steht niemand auf der Rangliste. Nach {count} gewerteten Duell bekommst du hier deinen Platz.",
+        "other": "Noch steht niemand auf der Rangliste. Nach {count} gewerteten Duellen bekommst du hier deinen Platz."
+      },
+      "place": "Platz",
+      "name": "Name",
+      "house": "Haus",
+      "rating": "Wertung",
+      "duelsShort": "Duelle",
+      "you": "Du",
+      "noHouse": "ohne Haus",
+      "standing": "{house}, {place}",
+      "ownPlace": "Platz {place}",
+      "noPlace": "noch ohne Platz",
+      "noDuels": "Noch kein gewertetes Duell in dieser Saison.",
+      "wins": {
+        "one": "{count} Sieg",
+        "other": "{count} Siege"
+      },
+      "losses": {
+        "one": "{count} Niederlage",
+        "other": "{count} Niederlagen"
+      },
+      "draws": {
+        "one": "{count} Unentschieden",
+        "other": "{count} Unentschieden"
+      },
+      "gap": "Abstand",
+      "above": {
+        "one": "{count} Punkt über dir",
+        "other": "{count} Punkte über dir"
+      },
+      "below": {
+        "one": "{count} Punkt unter dir",
+        "other": "{count} Punkte unter dir"
+      },
+      "level": "gleichauf mit dir",
+      "toPlace": "Bis Platz {place}",
+      "points": {
+        "one": "{count} Punkt",
+        "other": "{count} Punkte"
+      },
+      "houses": "Häuser im Vergleich",
+      "missing": {
+        "one": "Dir fehlt noch {count} gewertetes Duell für einen Platz.",
+        "other": "Dir fehlen noch {count} gewertete Duelle für einen Platz."
+      },
+      "rule": "Ein Sieg gegen Stärkere bringt mehr. Gegen dieselbe Figur zählen am Tag höchstens {count} Duelle.",
+      "members": {
+        "one": "{count} auf der Liste",
+        "other": "{count} auf der Liste"
+      },
+      "housesHint": "Schnitt der besten {count} je Haus. Freie Plätze zählen mit {start}."
+    },
+    "houses": {
+      "gryffindor": "Gryffindor",
+      "hufflepuff": "Hufflepuff",
+      "ravenclaw": "Ravenclaw",
+      "slytherin": "Slytherin"
+    },
+    "tree": {
+      "bye": "Freilos",
+      "round": "Runde {number}",
+      "quarterfinal": "Viertelfinale",
+      "semifinal": "Halbfinale",
+      "final": "Finale"
+    },
+    "steps": {
+      "title": "So läuft ein Abend",
+      "open": "Eine Lehrkraft oder die Spielleitung eröffnet den Abend an Ort und Stelle.",
+      "sign": "Wer höchstens {metres} Meter entfernt ist, trägt sich hier im Buch ein. Es gibt {max} Plätze.",
+      "draw": "Sind mindestens {min} auf der Liste, lost die Leitung den Turnierbaum aus.",
+      "duel": "Wer aufgerufen wird, fordert sein Gegenüber über das Radialmenü zum Duell. Das Ergebnis trägt sich von selbst ein.",
+      "win": "Wer gewinnt, kommt weiter, bis nur noch eine Figur übrig ist."
+    },
+    "bout": {
+      "versus": "{a} gegen {b}",
+      "rest": "noch {time} bis zum Ergebnis",
+      "late": "Die Leitung entscheidet, noch {time}",
+      "winner": "Sieg für {name}",
+      "nobody": "Beide scheiden aus",
+      "nobodySure": "Wirklich beide?",
+      "nobodyText": "{a} und {b} sind dann beide aus dem Turnier.",
+      "decide": "Duell entscheiden",
+      "none": "Gleich geht es weiter",
+      "noneText": "Gerade ist niemand aufgerufen.",
+      "several": {
+        "one": "{count} Duell ist aufgerufen",
+        "other": "{count} Duelle sind aufgerufen"
+      },
+      "severalText": "Die verbleibende Zeit steht im Turnierbaum.",
+      "yourTurn": "Du bist dran. Einer von euch fordert den anderen über das Radialmenü.",
+      "next": "Danach: {versus}"
+    },
+    "evening": {
+      "noneTitle": "Gerade ist kein Klubabend",
+      "none": "Lehrkräfte und Spielleitung laden dazu ein. Der Aufruf steht dann im Chat.",
+      "leader": "Leitung",
+      "places": "Plätze",
+      "taken": "{count} von {max} belegt",
+      "begin": "Beginn",
+      "beginAt": "ab {min} Eingetragenen",
+      "list": "Teilnehmerliste",
+      "near": "Du bist nah genug und kannst dich eintragen.",
+      "signed": "Du stehst auf der Liste.",
+      "youLead": "Du leitest den Abend und kannst deshalb nicht mitkämpfen.",
+      "leading": "Für die Leitung",
+      "startHint": "Ausgelost wird nur, wer gerade im Spiel ist.",
+      "won": "gewinnt das Turnier, beendet am {date}",
+      "noWinner": "Ohne Sieg beendet",
+      "running": "Leitung: {leader}",
+      "finished": "Letztes Turnier, beendet am {date}",
+      "sign": "Eintragen",
+      "withdraw": "Wieder austragen",
+      "giveUp": "Aus dem Turnier aussteigen",
+      "giveUpSure": "Wirklich aussteigen?",
+      "giveUpText": "Dein Gegenüber kommt dann weiter. Zurück ins Turnier kannst du nicht.",
+      "full": "Alle Plätze sind belegt.",
+      "far": "Eintragen kannst du dich vor Ort, höchstens {metres} Meter entfernt.",
+      "start": "Auslosen und beginnen",
+      "cancel": "Abend absagen",
+      "cancelSure": "Wirklich absagen?",
+      "cancelText": "{title} ist dann für alle vorbei, und es gibt keinen Sieg.",
+      "open": "Hier eröffnen",
+      "titleLabel": "Name des Abends",
+      "titleHint": "zum Beispiel: Winterturnier im Innenhof"
+    },
+    "preview": {
+      "title": "Winterturnier im Innenhof",
+      "leader": "Prof. Aldwick",
+      "longName": "Maximiliane Theodora von Hohenfels-Greenhalgh",
+      "longTitle": "Großes Winterturnier der vier Häuser im Innenhof der Schule",
+      "names": {
+        "n0": "Elspeth Marlowe",
+        "n1": "Tobias Finch",
+        "n2": "Rosalind Ashcombe",
+        "n3": "Ambrose Thistlewood",
+        "n4": "Imogen Blackwood",
+        "n5": "Cassius Greenhalgh",
+        "n6": "Beatrix Penhallow",
+        "n7": "Linus Fairweather",
+        "n8": "Ottilie von Rabenau",
+        "n9": "Hector Swann",
+        "n10": "Maude Pennyworth-Jones",
+        "n11": "Silas Crane",
+        "n12": "Winifred Lark",
+        "n13": "Edmund Bell",
+        "n14": "Philippa Norwood",
+        "n15": "Jasper Quill"
+      }
+    }
+  }
+}

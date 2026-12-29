@@ -1,0 +1,178 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+#season {
+  display: flex;
+  align-items: center;
+}
+
+#season .page-title {
+  flex: 1;
+}
+
+.ranks,
+#places {
+  scrollbar-gutter: stable;
+}
+
+.ranks {
+  flex: none;
+  overflow: hidden;
+  margin: 0 -1.6rem 0 -1rem;
+  padding: 0 1.4rem 0 1rem;
+  scrollbar-width: thin;
+}
+
+#columns,
+.place {
+  display: grid;
+  grid-template-columns: 4.4rem minmax(0, 1fr) 9.8rem 7.6rem 6.2rem;
+  align-items: center;
+  column-gap: 1.4rem;
+}
+
+#columns {
+  padding-top: .4rem;
+  padding-bottom: .6rem;
+  color: var(--rw-paper-muted);
+}
+
+#columns .number:first-child {
+  text-align: left;
+}
+
+.place {
+  padding: .5rem 0;
+}
+
+.place > .number:first-child {
+  padding-right: 1.2rem;
+}
+
+.place .who {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  min-width: 0;
+}
+
+.place .of-house,
+.place > .number {
+  color: var(--rw-paper-muted);
+}
+
+.place > .rating {
+  color: var(--rw-gold-light);
+}
+
+.place.mine {
+  background-color: rgb(var(--rw-gold-rgb) / .07);
+}
+
+.page-band #own {
+  margin-top: 0;
+}
+
+#own .place {
+  background: none;
+}
+
+.duel-beam svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+
+.strand {
+  fill: none;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.strand.thin {
+  opacity: .5;
+  stroke-width: 1;
+}
+
+.strand.wins {
+  stroke: var(--rw-gold-light);
+}
+
+.strand.losses {
+  stroke: var(--rw-ember);
+}
+
+.duel-beam .glint {
+  fill: #fff;
+  filter: drop-shadow(0 0 .6rem var(--rw-gold-light));
+}
+
+.duel-words {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 1.4rem;
+  margin-top: .4rem;
+  color: var(--rw-paper-muted);
+}
+
+.duel-words .wins {
+  color: var(--rw-gold-light);
+}
+
+.duel-words .losses {
+  color: var(--rw-ember);
+  text-align: right;
+}
+
+.duellist-lines {
+  margin: 1.4rem 0;
+}
+
+#duellist > p + p {
+  margin-top: .8rem;
+}
+
+.house {
+  display: grid;
+  grid-template-columns: 3.4rem minmax(0, 1fr) auto 7.6rem;
+  align-items: center;
+  column-gap: 1.4rem;
+  padding: .5rem 0;
+}
+
+.house .crest {
+  grid-row: span 2;
+  width: 3.4rem;
+  height: 4.1rem;
+}
+
+.house .members {
+  color: var(--rw-paper-muted);
+}
+
+.house .rating {
+  color: var(--rw-gold-light);
+}
+
+.house .beam {
+  position: relative;
+  grid-column: 2 / -1;
+  width: calc(var(--reach) * 1%);
+  height: .3rem;
+  background: var(--rw-house);
+}
+
+.house .beam::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -.5rem;
+  width: 1rem;
+  height: 1rem;
+  margin-top: -.5rem;
+  background: var(--rw-house-light);
+  transform: rotate(45deg);
+}
+
+#houses-hint {
+  margin-top: .8rem;
+}

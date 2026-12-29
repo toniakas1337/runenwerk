@@ -1,0 +1,32 @@
+{
+  "name": "rw-chronicle",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chronicle of a character: a journal that writes itself from the shared events of the other modules, with own diary lines and pages others may read when they stand next to you.",
+  "author": "Dennis Andres",
+  "license": "MPL-2.0",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": [
+      "client/main.js",
+      "page/index.html",
+      "page/chronicle.css",
+      "page/entries.css",
+      "page/binding.js",
+      "page/person.js",
+      "page/entries.js",
+      "page/writing.js",
+      "page/chronicle.js",
+      "page/preview.js",
+      "page/kit/**"
+    ],
+    "resourceDependencies": [{ "name": "rw-core", "version": "0.3.0" }],
+    "errorBehavior": "stop"
+  },
+  "runenwerk": {
+    "provides": { "chronicle": ["add", "list", "milestones"] },
+    "requires": ["characters", "db", "notify"],
+    "optional": ["permissions", "house", "jobs", "school"]
+  }
+}

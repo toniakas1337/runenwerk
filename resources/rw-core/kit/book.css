@@ -1,0 +1,259 @@
+/* Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de */
+
+@import "pages.css";
+@import "forms.css";
+@import "binding.css";
+@import "opening.css";
+
+:root {
+    --rw-stage-width: 166;
+    --rw-stage-height: 94;
+}
+
+.book {
+    --rw-gold: var(--rw-book-gold);
+    --rw-gold-light: var(--rw-book-gold-light);
+    --rw-gold-deep: var(--rw-book-gold-deep);
+    --rw-gold-rgb: var(--rw-book-gold-rgb);
+    --rw-gleam: var(--rw-book-gleam);
+    --rw-paper: var(--rw-book-text);
+    --rw-paper-muted: var(--rw-book-text-muted);
+    --rw-ember: var(--rw-book-ember);
+    --rw-ember-rgb: var(--rw-book-ember-rgb);
+    --rw-green: var(--rw-book-green);
+    --rw-green-rgb: var(--rw-book-green-rgb);
+    --rw-halo-width: 206rem;
+    --rw-halo-height: 122rem;
+    position: relative;
+    flex: none;
+    width: 146rem;
+    height: 90rem;
+    margin-right: 18rem;
+    text-align: left;
+}
+
+.book.bare {
+    margin-right: 0;
+}
+
+.fitting-metal {
+    stroke: var(--rw-metal-line);
+    stroke-width: 1;
+}
+
+.fitting-line {
+    fill: none;
+    stroke: var(--rw-fitting-line);
+    stroke-width: 1.6;
+    stroke-linecap: round;
+}
+
+.fitting-rivet {
+    fill: var(--rw-gleam);
+    stroke: var(--rw-fitting-line);
+    stroke-width: 1.2;
+}
+
+.spread {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.page {
+    position: absolute;
+    top: 7rem;
+    left: 8rem;
+    display: flex;
+    flex-direction: column;
+    width: 59.5rem;
+    height: 73rem;
+}
+
+.page ~ .page {
+    left: 78.5rem;
+}
+
+.book-foot {
+    position: absolute;
+    left: 8rem;
+    top: 81.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 57.5rem;
+    height: 3.8rem;
+    color: var(--rw-paper-muted);
+}
+
+.book-foot ~ .book-foot {
+    left: 80.5rem;
+}
+
+.book .button {
+    text-shadow: none;
+}
+
+.book .page .button.warning {
+    --rw-ember: var(--rw-book-warning);
+}
+
+.book-foot .button {
+    height: 3.8rem;
+}
+
+.bookmarks {
+    position: absolute;
+    top: 8rem;
+    left: 142.2rem;
+    z-index: 2;
+    display: grid;
+    gap: 1.6rem;
+}
+
+.bookmark {
+    position: relative;
+    display: block;
+    width: 20.4rem;
+    height: 4.8rem;
+    transition: width 320ms var(--rw-spring);
+}
+
+.bookmark:hover,
+.bookmark[aria-current="true"] {
+    width: 22.2rem;
+}
+
+.bookmark::before {
+    content: "";
+    position: absolute;
+    top: 1rem;
+    right: 2.4rem;
+    bottom: .4rem;
+    left: .4rem;
+    box-shadow: 0 .4rem .9rem .3rem rgb(0 0 0 / .6);
+}
+
+.bookmark span {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 2rem .1rem 2.5rem;
+    background:
+        radial-gradient(circle at 1.2rem 50%, var(--rw-tag-rivet) 0 .12rem, var(--rw-tag-rivet-edge) .2rem .42rem, transparent .5rem),
+        linear-gradient(rgb(255 255 255 / var(--rw-shine, .1)), transparent 40%, rgb(0 0 0 / .32)) 2rem 50% / calc(100% - 3.9rem) calc(100% - 1.2rem) no-repeat,
+        linear-gradient(var(--silk), var(--silk)) 2rem 50% / calc(100% - 3.9rem) calc(100% - 1.2rem) no-repeat,
+        linear-gradient(rgb(var(--rw-tag-edge-rgb) / .7), rgb(var(--rw-tag-edge-rgb) / .7)) 1.9rem 50% / calc(100% - 3.7rem) calc(100% - 1rem) no-repeat,
+        linear-gradient(90deg, rgb(0 0 0 / .5), transparent 1.4rem),
+        var(--rw-tag-metal);
+    clip-path: polygon(0 0, calc(100% - 1.6rem) 0, 100% 50%, calc(100% - 1.6rem) 100%, 0 100%);
+    color: var(--rw-book-text);
+    font: 600 var(--rw-small) / 1 var(--rw-engraved);
+    letter-spacing: 0;
+    white-space: nowrap;
+}
+
+.bookmark:hover span,
+.bookmark[aria-current="true"] span {
+    --rw-shine: .28;
+    color: #fff;
+}
+
+.bookmark[aria-current="true"] span::before {
+    content: "";
+    flex: none;
+    width: .9rem;
+    height: .9rem;
+    margin-right: .9rem;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 0 1rem .2rem rgb(var(--rw-book-glow-rgb) / .9);
+}
+
+.book > .toasts {
+    position: absolute;
+    top: auto;
+    right: auto;
+    bottom: -1.8rem;
+    left: 79.8rem;
+    width: 66rem;
+}
+
+.book > .toasts .toast {
+    gap: 1.2rem;
+    max-width: 100%;
+    padding: .8rem 4rem;
+    background: linear-gradient(90deg, rgb(var(--rw-ink-rgb) / 0), rgb(var(--rw-ink-rgb) / .92) 4rem, rgb(var(--rw-ink-rgb) / .92) calc(100% - 4rem), rgb(var(--rw-ink-rgb) / 0));
+    font-size: var(--rw-small);
+    line-height: 1.25;
+}
+
+.book > .toasts .toast::before {
+    top: 0;
+}
+
+.book > .toasts .toast::after {
+    bottom: 0;
+}
+
+.book > .toasts .toast-icon {
+    width: 3.2rem;
+    height: 3.2rem;
+}
+
+.book.slim {
+    justify-self: start;
+    width: 70rem;
+    margin: 0 0 0 calc(50vw + 12rem);
+}
+
+.slim > .halo,
+.slim > .bookmarks {
+    display: none;
+}
+
+.slim .page {
+    left: 5.8rem;
+    width: 25.2rem;
+    height: 69.5rem;
+}
+
+.slim .page ~ .page {
+    left: 39rem;
+}
+
+.slim .book-foot {
+    left: 5.8rem;
+    width: 22rem;
+}
+
+.slim .book-foot ~ .book-foot {
+    left: 42.2rem;
+    justify-content: flex-end;
+}
+
+.slim .turn-box {
+    left: 35rem;
+    transform: scaleX(.48);
+    transform-origin: 0 50%;
+}
+
+.slim .slip,
+.slim .slip.right {
+    left: 4.2rem;
+    width: 29rem;
+    padding: 4.2rem 2.8rem 3rem;
+}
+
+.slim .slip.right {
+    left: 36.6rem;
+}
+
+.book.slim > .toasts {
+    right: calc(100% + 2rem);
+    left: auto;
+    justify-items: end;
+}

@@ -1,0 +1,52 @@
+{
+  "failed": "That did not work. Try again in a moment.",
+  "noCharacter": "Choose a character first.",
+  "none": "Your character has no job yet. Jobs are given by the staff, ask with a ticket on Discord.",
+  "gradeFallback": "Grade {grade}",
+  "position": {
+    "onDuty": "{job}: {grade}, on duty. Use /duty {id} to clock in and out.",
+    "offDuty": "{job}: {grade}, off duty. Use /duty {id} to clock in and out."
+  },
+  "duty": {
+    "unknownJob": "Your character does not have this job. /job shows what it has.",
+    "noJob": "Your character has no job yet.",
+    "on": "You are now on duty as {job}. Salary is only paid for time on duty.",
+    "off": "You are no longer on duty as {job}."
+  },
+  "assign": {
+    "forbidden": "Jobs are given by the staff. /job without anything else shows your own.",
+    "usage": "How it works: /job <me, name or #number> <{jobs}> <grade or off>",
+    "grades": "Grades of {job}: {grades}",
+    "notHeld": "{name} does not have this job.",
+    "hired": "{name} is now {job} ({grade}).",
+    "dismissed": "{name} is no longer {job}.",
+    "hiredTarget": "Your character {name} is now {job} ({grade}).",
+    "dismissedTarget": "Your character {name} is no longer {job}."
+  },
+  "paid": {
+    "one": "Your salary has arrived: {count} galleon is in your account.",
+    "other": "Your salary has arrived: {count} galleons are in your account."
+  },
+  "jobs": {
+    "teacher": {
+      "name": "Teacher",
+      "grades": { "0": "Teacher", "10": "Head of School" }
+    },
+    "healer": {
+      "name": "Healer",
+      "grades": { "0": "Trainee Healer", "5": "Healer", "10": "Senior Healer" }
+    },
+    "alchemist": {
+      "name": "Alchemist",
+      "grades": { "0": "Apprentice", "5": "Alchemist", "10": "Master" }
+    },
+    "innkeeper": {
+      "name": "Innkeeper",
+      "grades": { "0": "Helper", "5": "Barkeeper", "10": "Innkeeper" }
+    },
+    "caretaker": {
+      "name": "Caretaker",
+      "grades": { "0": "Caretaker's assistant", "5": "Caretaker", "10": "Castle steward" }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Copyright (c) 2026 Dennis Andres, tunichtgut-rp.de -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-t="title"></title>
+    <link rel="stylesheet" href="kit/base.css" />
+    <link rel="stylesheet" href="kit/parts.css" />
+    <link rel="stylesheet" href="kit/content.css" />
+    <link rel="stylesheet" href="needs.css" />
+    <link rel="stylesheet" href="lists.css" />
+  </head>
+  <body>
+    <main class="stage" id="hall" hidden>
+      <div id="spread">
+        <div class="halo"></div>
+
+        <section class="wing" id="pantry">
+          <div class="cloud"></div>
+          <h2 class="engraved" data-t="provisions.title"></h2>
+          <p class="remark" id="pantry-empty" data-t="provisions.empty"></p>
+          <ul class="rows scroll" id="provisions"></ul>
+          <p class="remark" id="cash"></p>
+        </section>
+
+        <div class="dial" id="device">
+          <div class="ink"></div>
+          <div class="layer" id="rune-ring"><svg viewBox="-250 -250 500 500" aria-hidden="true"></svg></div>
+          <svg class="layer" id="limbus" viewBox="-250 -250 500 500" aria-hidden="true"></svg>
+          <div class="flare"></div>
+          <div class="dial-content" id="lens">
+            <p class="ornate" id="title" data-t="title"></p>
+            <div id="vessels">
+              <figure class="gauge" id="gauge-hunger">
+                <svg class="vessel" viewBox="0 0 24 26" aria-hidden="true"></svg>
+                <figcaption><span class="caption" data-t="hunger.label"></span><strong id="word-hunger"></strong></figcaption>
+              </figure>
+              <figure class="gauge" id="gauge-thirst">
+                <svg class="vessel" viewBox="0 0 24 26" aria-hidden="true"></svg>
+                <figcaption><span class="caption" data-t="thirst.label"></span><strong id="word-thirst"></strong></figcaption>
+              </figure>
+            </div>
+            <p class="sentence" id="state-line"></p>
+          </div>
+        </div>
+
+        <section class="wing" id="board">
+          <div class="cloud"></div>
+          <h2 class="engraved" id="board-title"></h2>
+          <p class="remark" id="board-text"></p>
+          <div class="buttons" id="board-buttons"></div>
+          <ul class="rows scroll" id="offers"></ul>
+        </section>
+
+        <footer id="footer">
+          <div class="cloud"></div>
+          <p id="meal-line"></p>
+          <p id="leave">
+            <span class="remark" data-t="footer"></span>
+            <kbd>Esc</kbd>
+            <button class="button quiet" id="close" type="button" data-t="close"></button>
+          </p>
+        </footer>
+      </div>
+    </main>
+
+    <script src="kit/base.js"></script>
+    <script src="kit/text.js"></script>
+    <script src="kit/shapes.js"></script>
+    <script src="kit/sparks.js"></script>
+    <script src="kit/parts.js"></script>
+    <script src="preview.js"></script>
+    <script src="vessels.js"></script>
+    <script src="needs.js"></script>
+  </body>
+</html>
